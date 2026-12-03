@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this code or data, please cite it as below."
+title: "Supplemental data and code for Chiral Phases Exponentially Suppress the Low-Energy Weight of Stabilizer States"
+version: 1.0.0
+date-released: 2026-12-03
+license: MIT
+authors:
+  - family-names: Lu
+    given-names: Yanhong
+    affiliation: "Independent Researcher, Chengdu, Sichuan 610000, China"
+repository-code: "https://github.com/Heinrichx26/chiral-stabilizer-weight"
+keywords:
+  - stabilizer states
+  - chiral phases
+  - quantum phase estimation
+  - Hall conductance
+  - T-gate count

@@ -1,0 +1,17 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "rows": [
+    {
+      "epsilon": 0.0625,
+      "diagonal_coefficient": 0.125,
+      "quadrant_mesh": 96,
+      "excess": 0.0070973015923267,
+      "quadrature_change_fraction": 1.1333590975135875e-10,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.2861452695559939
+    }
+  ],
+  "max_slice_residual": 3.510833468576701e-16,
+  "interpretation": "Numerical checks of finite examples and Fourier identities; the uniform exponent follows from the strip proof."
+}

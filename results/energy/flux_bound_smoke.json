@@ -1,0 +1,7 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "sectors": 6,
+  "max_spectral_residual": 3.552713678800501e-15,
+  "max_norm_ratio": 0.9081002547382897
+}

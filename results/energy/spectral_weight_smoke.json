@@ -1,0 +1,280 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "finite": [
+    {
+      "size": 2,
+      "states": 60,
+      "hamiltonians": 6,
+      "spectral_edges": 6,
+      "maximum_log_tail_ratio": -0.10027561654993947,
+      "maximum_log_laplace_ratio": -0.0016016422102025072,
+      "maximum_dressing_norm_ratio": 0.9725520388652115,
+      "minimum_positive_ground_exponent": 0.005827072755922752
+    }
+  ],
+  "real_example": {
+    "states": 1080,
+    "ground": -0.9999999999999997,
+    "stabilizer": -0.7071067811865468,
+    "real_cat_residual": 0.0,
+    "ground_dimension": 2,
+    "squared_ground_space_overlap": 0.8535533905932737,
+    "real_fidelity": 0.728553390593273,
+    "all_energies": [
+      -1.0,
+      -1.0,
+      1.0,
+      1.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "transverse_field": [
+      {
+        "strength": -0.5,
+        "threshold": -0.7071067811865468,
+        "ground": -1.2061821741261156
+      },
+      {
+        "strength": -0.375,
+        "threshold": -0.7071067811865468,
+        "ground": -1.117711645030672
+      },
+      {
+        "strength": -0.25,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0528837008165834
+      },
+      {
+        "strength": -0.125,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0133076233207787
+      },
+      {
+        "strength": 0.0,
+        "threshold": -0.7071067811865468,
+        "ground": -0.9999999999999998
+      },
+      {
+        "strength": 0.125,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0133076233207792
+      },
+      {
+        "strength": 0.25,
+        "threshold": -0.7071067811865468,
+        "ground": -1.052883700816583
+      },
+      {
+        "strength": 0.375,
+        "threshold": -0.7071067811865468,
+        "ground": -1.1177116450306706
+      },
+      {
+        "strength": 0.5,
+        "threshold": -0.7071067811865468,
+        "ground": -1.2061821741261145
+      }
+    ]
+  },
+  "conjugate_bands": [
+    {
+      "side": 2,
+      "patterns": 16,
+      "all_patterns": true,
+      "twist": [
+        0.41,
+        0.63
+      ],
+      "electronic_ground": -6.0873405553706235,
+      "stabilizer_threshold": -4.0,
+      "gap_per_cell": 0.5218351388426559,
+      "maximum_cut_residual": 0.0,
+      "minimum_wall_margin": 0.0
+    }
+  ],
+  "uniform_sector_cherns": [
+    -1.0,
+    1.0
+  ],
+  "dressed_selection": {
+    "coefficient_norm": 1.8193974368400747,
+    "number_of_paulis": 6,
+    "positive_outcome": [
+      0.7748162605243626,
+      0.22518373947563713
+    ],
+    "selection_errors": [
+      {
+        "copies": 1,
+        "positive_miss": 0.2251837394756374,
+        "negative_false": 0.22518373947563713
+      },
+      {
+        "copies": 3,
+        "positive_miss": 0.12928604311830108,
+        "negative_false": 0.12928604311830078
+      },
+      {
+        "copies": 9,
+        "positive_miss": 0.03207021893654058,
+        "negative_false": 0.03207021893654042
+      },
+      {
+        "copies": 27,
+        "positive_miss": 0.000827276907339896,
+        "negative_false": 0.000827276907339886
+      },
+      {
+        "copies": 81,
+        "positive_miss": 3.069013928369439e-08,
+        "negative_false": 3.069013928369324e-08
+      }
+    ]
+  },
+  "square_weights": [
+    {
+      "side": 3,
+      "modes": 18,
+      "energy_threshold": -9.0,
+      "budget": 36.0,
+      "degree": 4.5
+    }
+  ],
+  "honeycomb": {
+    "deficit_per_spin": 0.3,
+    "total_per_spin": 1.8,
+    "budget_per_spin": 1.3,
+    "degree": 7.0,
+    "asymptotic_rate_floor": 0.004945054945054945,
+    "tolerance": 0.001,
+    "finite_edge": [
+      {
+        "spins": 72,
+        "weight_upper": 0.7004418309066609
+      },
+      {
+        "spins": 200,
+        "weight_upper": 0.3719443662401725
+      },
+      {
+        "spins": 392,
+        "weight_upper": 0.1439252029284526
+      },
+      {
+        "spins": 648,
+        "weight_upper": 0.040583422669196366
+      },
+      {
+        "spins": 968,
+        "weight_upper": 0.008338989885333681
+      },
+      {
+        "spins": 1352,
+        "weight_upper": 0.0012486225619343025
+      }
+    ]
+  },
+  "product_field": [
+    {
+      "size": 1,
+      "ground_overlap": 0.8535533905932737,
+      "spectral_upper": 0.9177902157484242
+    },
+    {
+      "size": 2,
+      "ground_overlap": 0.7285533905932737,
+      "spectral_upper": 0.8423388801235391
+    },
+    {
+      "size": 4,
+      "ground_overlap": 0.5307900429449552,
+      "spectral_upper": 0.709534788967778
+    },
+    {
+      "size": 8,
+      "ground_overlap": 0.28173806968950743,
+      "spectral_upper": 0.5034396167555493
+    },
+    {
+      "size": 16,
+      "ground_overlap": 0.07937633991236974,
+      "spectral_upper": 0.25345144771897427
+    },
+    {
+      "size": 32,
+      "ground_overlap": 0.006300603337884062,
+      "spectral_upper": 0.06423763635084395
+    },
+    {
+      "size": 64,
+      "ground_overlap": 3.969760242135579e-05,
+      "spectral_upper": 0.0041264739239432685
+    },
+    {
+      "size": 128,
+      "ground_overlap": 1.575899638004033e-09,
+      "spectral_upper": 1.7027787044983756e-05
+    }
+  ],
+  "binomial_rates": [
+    {
+      "deficit": 0.002,
+      "binomial": 2.00267335259555e-06,
+      "universal": 2e-06
+    },
+    {
+      "deficit": 0.041800000000000004,
+      "binomial": 0.0008993190209817311,
+      "universal": 0.0008736200000000002
+    },
+    {
+      "deficit": 0.0816,
+      "binomial": 0.0035313695897830726,
+      "universal": 0.0033292800000000004
+    },
+    {
+      "deficit": 0.12140000000000001,
+      "binomial": 0.008075627677740178,
+      "universal": 0.007368980000000001
+    },
+    {
+      "deficit": 0.1612,
+      "binomial": 0.014759324356905197,
+      "universal": 0.012992720000000001
+    },
+    {
+      "deficit": 0.201,
+      "binomial": 0.02388319616616752,
+      "universal": 0.020200500000000003
+    },
+    {
+      "deficit": 0.24080000000000001,
+      "binomial": 0.03586337007166914,
+      "universal": 0.028992320000000002
+    },
+    {
+      "deficit": 0.2806,
+      "binomial": 0.051312977522356,
+      "universal": 0.03936818
+    },
+    {
+      "deficit": 0.3204,
+      "binomial": 0.07122622127281282,
+      "universal": 0.051328080000000005
+    },
+    {
+      "deficit": 0.3602,
+      "binomial": 0.0975073825790715,
+      "universal": 0.06487202
+    },
+    {
+      "deficit": 0.4,
+      "binomial": 0.1355927599585448,
+      "universal": 0.08000000000000002
+    }
+  ],
+  "script_sha256": "2a32454e6c8598bbd805352b3c424af05034a73c75774b87fbc33546d3828e3a"
+}

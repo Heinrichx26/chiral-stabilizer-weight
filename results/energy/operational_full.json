@@ -1,0 +1,173 @@
+{
+  "passed": true,
+  "mode": "full",
+  "finite_energy": {
+    "twists": [
+      0.39,
+      -0.61
+    ],
+    "modes": 8,
+    "cell_count": 4,
+    "matching_per_cell": -1.0,
+    "fock_to_band_residual": 0.0,
+    "band_dispersion_residual": 8.881784197001252e-16,
+    "many_body_spectrum_residual": 4.440892098500626e-15,
+    "symmetric_moment_residual": null,
+    "majorana_operator_residual": 0.0,
+    "gaussian_wick_amplitude": 0.35634289262219765,
+    "gaussian_wick_residual": 2.220446049250313e-16,
+    "dual_witness_amplitude": 0.3563428926221974,
+    "dressed": [
+      {
+        "angle": 0.0,
+        "increase_per_cell": 0.0,
+        "conjugate_increase_per_cell": 0.7126857852443949,
+        "max_density_wick_residual": 1.97758476261356e-16
+      },
+      {
+        "angle": 0.2,
+        "increase_per_cell": 0.007103133311911369,
+        "conjugate_increase_per_cell": 0.7055826519324839,
+        "max_density_wick_residual": 0.0005985349276178241
+      },
+      {
+        "angle": -0.2,
+        "increase_per_cell": 0.007103133311910037,
+        "conjugate_increase_per_cell": 0.705582651932483,
+        "max_density_wick_residual": 0.0005659067180766725
+      },
+      {
+        "angle": 0.41,
+        "increase_per_cell": 0.029533405735676865,
+        "conjugate_increase_per_cell": 0.6831523795087169,
+        "max_density_wick_residual": 0.0023759920335697723
+      },
+      {
+        "angle": 1.5707963267948966,
+        "increase_per_cell": 0.35634289262219654,
+        "conjugate_increase_per_cell": 0.35634289262219787,
+        "max_density_wick_residual": 0.021412742292224264
+      },
+      {
+        "angle": 3.141592653589793,
+        "increase_per_cell": 0.7126857852443949,
+        "conjugate_increase_per_cell": 0.0,
+        "max_density_wick_residual": 0.028381635893330523
+      }
+    ],
+    "hubbard_energy_per_cell": -1.040136490515701,
+    "variational_upper_per_cell": -0.9443777445963002,
+    "hubbard_cold": {
+      "beta": 5.0,
+      "double_occupancy": 0.19067088146454436,
+      "wick_residual": 8.049116928532385e-16,
+      "cases": [
+        {
+          "coupling": -0.4,
+          "measured_quadratic_energy": -1.5023399465761533,
+          "upper_energy": -0.9984057896585274
+        },
+        {
+          "coupling": 0.4,
+          "measured_quadratic_energy": -1.5055430836995654,
+          "upper_energy": -1.300190295546777
+        },
+        {
+          "coupling": 2.0,
+          "measured_quadratic_energy": -1.3024706526624465,
+          "upper_energy": -0.9281495512257147
+        }
+      ]
+    }
+  },
+  "reflection_symmetric_torus": {
+    "twists": [
+      3.141592653589793,
+      3.141592653589793
+    ],
+    "modes": 8,
+    "cell_count": 4,
+    "matching_per_cell": -1.0,
+    "fock_to_band_residual": 1.7763568394002505e-15,
+    "band_dispersion_residual": 8.881784197001252e-16,
+    "many_body_spectrum_residual": 8.881784197001252e-15,
+    "symmetric_moment_residual": 5.551115123125783e-16,
+    "majorana_operator_residual": 0.0,
+    "gaussian_wick_amplitude": 0.5354222207535222,
+    "gaussian_wick_residual": 2.220446049250313e-16,
+    "dual_witness_amplitude": 0.5354222207535224,
+    "dressed": [
+      {
+        "angle": 0.0,
+        "increase_per_cell": -2.220446049250313e-16,
+        "conjugate_increase_per_cell": 1.0708444415070448,
+        "max_density_wick_residual": 1.942890293094024e-16
+      },
+      {
+        "angle": 0.2,
+        "increase_per_cell": 0.010672797159459124,
+        "conjugate_increase_per_cell": 1.060171644347585,
+        "max_density_wick_residual": 0.0008079559943299161
+      },
+      {
+        "angle": -0.2,
+        "increase_per_cell": 0.010672797159459124,
+        "conjugate_increase_per_cell": 1.060171644347585,
+        "max_density_wick_residual": 0.0008079559943299369
+      },
+      {
+        "angle": 0.41,
+        "increase_per_cell": 0.04437535310176011,
+        "conjugate_increase_per_cell": 1.0264690884052865,
+        "max_density_wick_residual": 0.0033005110778920044
+      },
+      {
+        "angle": 1.5707963267948966,
+        "increase_per_cell": 0.5354222207535214,
+        "conjugate_increase_per_cell": 0.5354222207535214,
+        "max_density_wick_residual": 0.02948479410682269
+      },
+      {
+        "angle": 3.141592653589793,
+        "increase_per_cell": 1.0708444415070448,
+        "conjugate_increase_per_cell": -2.220446049250313e-16,
+        "max_density_wick_residual": 0.0364243143749051
+      }
+    ],
+    "hubbard_energy_per_cell": -1.2115136457927185,
+    "variational_upper_per_cell": -1.089947199482521,
+    "hubbard_cold": {
+      "beta": 5.0,
+      "double_occupancy": 0.16672442672941565,
+      "wick_residual": 2.498001805406602e-16,
+      "cases": [
+        {
+          "coupling": -0.4,
+          "measured_quadratic_energy": -1.727172719737922,
+          "upper_energy": -1.2325212523814868
+        },
+        {
+          "coupling": 0.4,
+          "measured_quadratic_energy": -1.7280040321140524,
+          "upper_energy": -1.5576681531332766
+        },
+        {
+          "coupling": 2.0,
+          "measured_quadratic_energy": -1.660101792316085,
+          "upper_energy": -1.2323521985392947
+        }
+      ]
+    }
+  },
+  "topology": {
+    "mesh": 40,
+    "charge": -1.0,
+    "doubled": -2.0
+  },
+  "gate_witness": {
+    "modes": 3,
+    "compressed_spectra": 14802,
+    "largest_violation": 2.2623600760435726e-16,
+    "largest_margin_in_bandwidth_units_for_one_logical": 0.26468791306514194
+  }
+}

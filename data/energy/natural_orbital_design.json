@@ -1,0 +1,4 @@
+{
+  "smoke": {"shapes": [[2, 2]], "twist": [1.0, 1.0], "couplings": [0.0, 2.0], "workers": 2},
+  "full": {"shapes": [[3, 2], [4, 2], [3, 3]], "twist": [0.5, 0.5], "couplings": [0.0, 1.0, 2.0, 3.0, 4.0], "workers": 5}
+}

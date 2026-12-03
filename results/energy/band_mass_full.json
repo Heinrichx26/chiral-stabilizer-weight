@@ -1,0 +1,1218 @@
+{
+  "passed": true,
+  "mode": "full",
+  "mesh": 768,
+  "unit": "electron cell, J=1",
+  "rows": [
+    {
+      "mass": 0.25,
+      "cost": 0.8746620936917813,
+      "quadrature_remainder": 2.7888557719730402e-05,
+      "chern_bound": 0.00016185904018144816
+    },
+    {
+      "mass": 0.2625,
+      "cost": 0.8766127960392767,
+      "quadrature_remainder": 2.682613647326448e-05,
+      "chern_bound": 0.00018737207139004895
+    },
+    {
+      "mass": 0.275,
+      "cost": 0.8786492694965498,
+      "quadrature_remainder": 2.5860298976477283e-05,
+      "chern_bound": 0.00021543438248150756
+    },
+    {
+      "mass": 0.2875,
+      "cost": 0.880770784985182,
+      "quadrature_remainder": 2.4978447348975924e-05,
+      "chern_bound": 0.00024616736773595995
+    },
+    {
+      "mass": 0.3,
+      "cost": 0.8829766288825482,
+      "quadrature_remainder": 2.4170083357099683e-05,
+      "chern_bound": 0.00027969242143354237
+    },
+    {
+      "mass": 0.3125,
+      "cost": 0.8852661025171449,
+      "quadrature_remainder": 2.3426388484573536e-05,
+      "chern_bound": 0.00031613093785439096
+    },
+    {
+      "mass": 0.325,
+      "cost": 0.8876385216855647,
+      "quadrature_remainder": 2.2739900909934016e-05,
+      "chern_bound": 0.0003556043112786416
+    },
+    {
+      "mass": 0.3375,
+      "cost": 0.8900932161899826,
+      "quadrature_remainder": 2.210426426674928e-05,
+      "chern_bound": 0.00039823393598643057
+    },
+    {
+      "mass": 0.35,
+      "cost": 0.8926295293950877,
+      "quadrature_remainder": 2.151403024093488e-05,
+      "chern_bound": 0.00044414120625789363
+    },
+    {
+      "mass": 0.3625,
+      "cost": 0.8952468178034616,
+      "quadrature_remainder": 2.0964502010004233e-05,
+      "chern_bound": 0.0004934475163731674
+    },
+    {
+      "mass": 0.375,
+      "cost": 0.8979444506484642,
+      "quadrature_remainder": 2.045160899446896e-05,
+      "chern_bound": 0.0005462742606123875
+    },
+    {
+      "mass": 0.3875,
+      "cost": 0.9007218095037466,
+      "quadrature_remainder": 1.9971805850903706e-05,
+      "chern_bound": 0.0006027428332556903
+    },
+    {
+      "mass": 0.4,
+      "cost": 0.903578287908555,
+      "quadrature_remainder": 1.952199040381128e-05,
+      "chern_bound": 0.0006629746285832118
+    },
+    {
+      "mass": 0.4125,
+      "cost": 0.9065132910080467,
+      "quadrature_remainder": 1.909943649896688e-05,
+      "chern_bound": 0.0007270910408750877
+    },
+    {
+      "mass": 0.42500000000000004,
+      "cost": 0.9095262352078821,
+      "quadrature_remainder": 1.870173870617215e-05,
+      "chern_bound": 0.000795213464411455
+    },
+    {
+      "mass": 0.4375,
+      "cost": 0.9126165478423967,
+      "quadrature_remainder": 1.8326766501537118e-05,
+      "chern_bound": 0.0008674632934724488
+    },
+    {
+      "mass": 0.45,
+      "cost": 0.9157836668557005,
+      "quadrature_remainder": 1.797262608604848e-05,
+      "chern_bound": 0.0009439619223382058
+    },
+    {
+      "mass": 0.4625,
+      "cost": 0.9190270404950844,
+      "quadrature_remainder": 1.7637628395721384e-05,
+      "chern_bound": 0.0010248307452888619
+    },
+    {
+      "mass": 0.475,
+      "cost": 0.922346127016155,
+      "quadrature_remainder": 1.7320262162779932e-05,
+      "chern_bound": 0.0011101911566045528
+    },
+    {
+      "mass": 0.48750000000000004,
+      "cost": 0.9257403943991453,
+      "quadrature_remainder": 1.7019171121271373e-05,
+      "chern_bound": 0.0012001645505654158
+    },
+    {
+      "mass": 0.5,
+      "cost": 0.9292093200758782,
+      "quadrature_remainder": 1.673313463183824e-05,
+      "chern_bound": 0.0012948723214515853
+    },
+    {
+      "mass": 0.5125,
+      "cost": 0.9202523906668982,
+      "quadrature_remainder": 1.646105114188965e-05,
+      "chern_bound": 0.0013944358635431982
+    },
+    {
+      "mass": 0.525,
+      "cost": 0.911369101728302,
+      "quadrature_remainder": 1.620192400860528e-05,
+      "chern_bound": 0.0014989765711203916
+    },
+    {
+      "mass": 0.5375000000000001,
+      "cost": 0.9025589575078259,
+      "quadrature_remainder": 1.5954849300124833e-05,
+      "chern_bound": 0.0016086158384633006
+    },
+    {
+      "mass": 0.55,
+      "cost": 0.8938214707097829,
+      "quadrature_remainder": 1.571900526021168e-05,
+      "chern_bound": 0.0017234750598520605
+    },
+    {
+      "mass": 0.5625,
+      "cost": 0.8851561622684416,
+      "quadrature_remainder": 1.5493643177628e-05,
+      "chern_bound": 0.0018436756295668079
+    },
+    {
+      "mass": 0.575,
+      "cost": 0.8765625611294863,
+      "quadrature_remainder": 1.5278079446461005e-05,
+      "chern_bound": 0.0019693389418876796
+    },
+    {
+      "mass": 0.5875,
+      "cost": 0.8680402040391969,
+      "quadrature_remainder": 1.5071688640024513e-05,
+      "chern_bound": 0.0021005863910948117
+    },
+    {
+      "mass": 0.6000000000000001,
+      "cost": 0.8595886353410147,
+      "quadrature_remainder": 1.487389745052288e-05,
+      "chern_bound": 0.0022375393714683407
+    },
+    {
+      "mass": 0.6125,
+      "cost": 0.8512074067791748,
+      "quadrature_remainder": 1.4684179370796823e-05,
+      "chern_bound": 0.0023803192772884
+    },
+    {
+      "mass": 0.625,
+      "cost": 0.8428960773091028,
+      "quadrature_remainder": 1.4502050014259808e-05,
+      "chern_bound": 0.0025290475028351277
+    },
+    {
+      "mass": 0.6375,
+      "cost": 0.8346542129142913,
+      "quadrature_remainder": 1.432706298543013e-05,
+      "chern_bound": 0.00268384544238866
+    },
+    {
+      "mass": 0.65,
+      "cost": 0.826481386429378,
+      "quadrature_remainder": 1.4158806226940048e-05,
+      "chern_bound": 0.002844834490229133
+    },
+    {
+      "mass": 0.6625000000000001,
+      "cost": 0.8183771773691719,
+      "quadrature_remainder": 1.3996898780091104e-05,
+      "chern_bound": 0.0030121360406366836
+    },
+    {
+      "mass": 0.675,
+      "cost": 0.8103411717633779,
+      "quadrature_remainder": 1.3840987905347679e-05,
+      "chern_bound": 0.0031858714878914445
+    },
+    {
+      "mass": 0.6875,
+      "cost": 0.802372961996785,
+      "quadrature_remainder": 1.369074651695856e-05,
+      "chern_bound": 0.003366162226273555
+    },
+    {
+      "mass": 0.7,
+      "cost": 0.7944721466546967,
+      "quadrature_remainder": 1.3545870892440481e-05,
+      "chern_bound": 0.003553129650063149
+    },
+    {
+      "mass": 0.7125,
+      "cost": 0.7866383303733914,
+      "quadrature_remainder": 1.3406078623168648e-05,
+      "chern_bound": 0.0037468951535403663
+    },
+    {
+      "mass": 0.7250000000000001,
+      "cost": 0.7788711236954093,
+      "quadrature_remainder": 1.3271106776975158e-05,
+      "chern_bound": 0.003947580130985341
+    },
+    {
+      "mass": 0.7375,
+      "cost": 0.7711701429294746,
+      "quadrature_remainder": 1.3140710247601781e-05,
+      "chern_bound": 0.004155305976678206
+    },
+    {
+      "mass": 0.75,
+      "cost": 0.7635350100148683,
+      "quadrature_remainder": 1.301466026920752e-05,
+      "chern_bound": 0.0043701940848991
+    },
+    {
+      "mass": 0.7625000000000001,
+      "cost": 0.7559653523900768,
+      "quadrature_remainder": 1.2892743076990117e-05,
+      "chern_bound": 0.004592365849928162
+    },
+    {
+      "mass": 0.775,
+      "cost": 0.7484608028655527,
+      "quadrature_remainder": 1.277475869742489e-05,
+      "chern_bound": 0.004821942666045523
+    },
+    {
+      "mass": 0.7875,
+      "cost": 0.7410209995004221,
+      "quadrature_remainder": 1.2660519853718879e-05,
+      "chern_bound": 0.005059045927531321
+    },
+    {
+      "mass": 0.8,
+      "cost": 0.7336455854829944,
+      "quadrature_remainder": 1.254985097387868e-05,
+      "chern_bound": 0.005303797028665695
+    },
+    {
+      "mass": 0.8125,
+      "cost": 0.7263342090149234,
+      "quadrature_remainder": 1.2442587290341256e-05,
+      "chern_bound": 0.005556317363728775
+    },
+    {
+      "mass": 0.8250000000000001,
+      "cost": 0.719086523198886,
+      "quadrature_remainder": 1.233857402145648e-05,
+      "chern_bound": 0.0058167283270007045
+    },
+    {
+      "mass": 0.8375,
+      "cost": 0.7119021859296412,
+      "quadrature_remainder": 1.2237665626269758e-05,
+      "chern_bound": 0.006085151312761612
+    },
+    {
+      "mass": 0.8500000000000001,
+      "cost": 0.7047808597883485,
+      "quadrature_remainder": 1.2139725125059114e-05,
+      "chern_bound": 0.00636170771529164
+    },
+    {
+      "mass": 0.8625,
+      "cost": 0.6977222119400228,
+      "quadrature_remainder": 1.2044623478956026e-05,
+      "chern_bound": 0.006646518928870921
+    },
+    {
+      "mass": 0.875,
+      "cost": 0.690725914034009,
+      "quadrature_remainder": 1.1952239022741599e-05,
+      "chern_bound": 0.00693970634777959
+    },
+    {
+      "mass": 0.8875000000000001,
+      "cost": 0.6837916421073661,
+      "quadrature_remainder": 1.1862456945575466e-05,
+      "chern_bound": 0.007241391366297788
+    },
+    {
+      "mass": 0.9,
+      "cost": 0.6769190764910599,
+      "quadrature_remainder": 1.177516881499728e-05,
+      "chern_bound": 0.0075516953787056465
+    },
+    {
+      "mass": 0.9125000000000001,
+      "cost": 0.6701079017188549,
+      "quadrature_remainder": 1.1690272140051374e-05,
+      "chern_bound": 0.007870739779283304
+    },
+    {
+      "mass": 0.925,
+      "cost": 0.6633578064388177,
+      "quadrature_remainder": 1.1607669969833733e-05,
+      "chern_bound": 0.008198645962310895
+    },
+    {
+      "mass": 0.9375,
+      "cost": 0.6566684833273315,
+      "quadrature_remainder": 1.152727052415523e-05,
+      "chern_bound": 0.008535535322068554
+    },
+    {
+      "mass": 0.9500000000000001,
+      "cost": 0.6500396290055371,
+      "quadrature_remainder": 1.1448986853363004e-05,
+      "chern_bound": 0.008881529252836426
+    },
+    {
+      "mass": 0.9625,
+      "cost": 0.6434709439581175,
+      "quadrature_remainder": 1.137273652466928e-05,
+      "chern_bound": 0.009236749148894635
+    },
+    {
+      "mass": 0.9750000000000001,
+      "cost": 0.6369621324543357,
+      "quadrature_remainder": 1.1298441332608726e-05,
+      "chern_bound": 0.009601316404523327
+    },
+    {
+      "mass": 0.9875,
+      "cost": 0.6305129024712597,
+      "quadrature_remainder": 1.1226027031486415e-05,
+      "chern_bound": 0.009975352414002629
+    },
+    {
+      "mass": 1.0,
+      "cost": 0.6241229656190908,
+      "quadrature_remainder": 1.115542308789216e-05,
+      "chern_bound": 0.010358978571612682
+    },
+    {
+      "mass": 1.0125000000000002,
+      "cost": 0.6177920370685239,
+      "quadrature_remainder": 1.1226027031486415e-05,
+      "chern_bound": 0.009975352414002622
+    },
+    {
+      "mass": 1.025,
+      "cost": 0.611519835480079,
+      "quadrature_remainder": 1.1298441332608726e-05,
+      "chern_bound": 0.009601316404523327
+    },
+    {
+      "mass": 1.0375,
+      "cost": 0.6053060829353252,
+      "quadrature_remainder": 1.1372736524669281e-05,
+      "chern_bound": 0.009236749148894632
+    },
+    {
+      "mass": 1.05,
+      "cost": 0.5991505048699441,
+      "quadrature_remainder": 1.1448986853363004e-05,
+      "chern_bound": 0.008881529252836423
+    },
+    {
+      "mass": 1.0625,
+      "cost": 0.593052830008568,
+      "quadrature_remainder": 1.152727052415523e-05,
+      "chern_bound": 0.008535535322068554
+    },
+    {
+      "mass": 1.0750000000000002,
+      "cost": 0.5870127903013325,
+      "quadrature_remainder": 1.1607669969833737e-05,
+      "chern_bound": 0.008198645962310888
+    },
+    {
+      "mass": 1.0875,
+      "cost": 0.581030120862088,
+      "quadrature_remainder": 1.1690272140051374e-05,
+      "chern_bound": 0.007870739779283304
+    },
+    {
+      "mass": 1.1,
+      "cost": 0.5751045599082178,
+      "quadrature_remainder": 1.177516881499728e-05,
+      "chern_bound": 0.007551695378705643
+    },
+    {
+      "mass": 1.1125,
+      "cost": 0.5692358487020124,
+      "quadrature_remainder": 1.1862456945575468e-05,
+      "chern_bound": 0.007241391366297785
+    },
+    {
+      "mass": 1.125,
+      "cost": 0.5634237314935406,
+      "quadrature_remainder": 1.1952239022741599e-05,
+      "chern_bound": 0.00693970634777959
+    },
+    {
+      "mass": 1.1375000000000002,
+      "cost": 0.5576679554649824,
+      "quadrature_remainder": 1.2044623478956028e-05,
+      "chern_bound": 0.006646518928870915
+    },
+    {
+      "mass": 1.15,
+      "cost": 0.5519682706763684,
+      "quadrature_remainder": 1.2139725125059114e-05,
+      "chern_bound": 0.00636170771529164
+    },
+    {
+      "mass": 1.1625,
+      "cost": 0.546324430012683,
+      "quadrature_remainder": 1.2237665626269758e-05,
+      "chern_bound": 0.00608515131276161
+    },
+    {
+      "mass": 1.175,
+      "cost": 0.5407361891322899,
+      "quadrature_remainder": 1.233857402145648e-05,
+      "chern_bound": 0.005816728327000702
+    },
+    {
+      "mass": 1.1875,
+      "cost": 0.5352033064166402,
+      "quadrature_remainder": 1.2442587290341256e-05,
+      "chern_bound": 0.005556317363728775
+    },
+    {
+      "mass": 1.2000000000000002,
+      "cost": 0.5297255429212158,
+      "quadrature_remainder": 1.254985097387868e-05,
+      "chern_bound": 0.00530379702866569
+    },
+    {
+      "mass": 1.2125,
+      "cost": 0.5243026623276834,
+      "quadrature_remainder": 1.2660519853718879e-05,
+      "chern_bound": 0.0050590459275313224
+    },
+    {
+      "mass": 1.225,
+      "cost": 0.5189344308972064,
+      "quadrature_remainder": 1.2774758697424894e-05,
+      "chern_bound": 0.00482194266604552
+    },
+    {
+      "mass": 1.2375,
+      "cost": 0.513620617424891,
+      "quadrature_remainder": 1.289274307699012e-05,
+      "chern_bound": 0.00459236584992816
+    },
+    {
+      "mass": 1.25,
+      "cost": 0.5083609931953283,
+      "quadrature_remainder": 1.301466026920752e-05,
+      "chern_bound": 0.0043701940848991
+    },
+    {
+      "mass": 1.2625,
+      "cost": 0.5031553319391975,
+      "quadrature_remainder": 1.3140710247601781e-05,
+      "chern_bound": 0.004155305976678206
+    },
+    {
+      "mass": 1.2750000000000001,
+      "cost": 0.4980034097909014,
+      "quadrature_remainder": 1.3271106776975158e-05,
+      "chern_bound": 0.003947580130985336
+    },
+    {
+      "mass": 1.2875,
+      "cost": 0.4929050052472026,
+      "quadrature_remainder": 1.3406078623168648e-05,
+      "chern_bound": 0.0037468951535403645
+    },
+    {
+      "mass": 1.3,
+      "cost": 0.4878598991268315,
+      "quadrature_remainder": 1.3545870892440481e-05,
+      "chern_bound": 0.003553129650063149
+    },
+    {
+      "mass": 1.3125,
+      "cost": 0.4828678745310313,
+      "quadrature_remainder": 1.369074651695856e-05,
+      "chern_bound": 0.003366162226273555
+    },
+    {
+      "mass": 1.325,
+      "cost": 0.47792871680502835,
+      "quadrature_remainder": 1.3840987905347679e-05,
+      "chern_bound": 0.0031858714878914445
+    },
+    {
+      "mass": 1.3375000000000001,
+      "cost": 0.4730422135003778,
+      "quadrature_remainder": 1.399689878009111e-05,
+      "chern_bound": 0.0030121360406366805
+    },
+    {
+      "mass": 1.35,
+      "cost": 0.4682081543381842,
+      "quadrature_remainder": 1.4158806226940051e-05,
+      "chern_bound": 0.0028448344902291317
+    },
+    {
+      "mass": 1.3625,
+      "cost": 0.46342633117315013,
+      "quadrature_remainder": 1.432706298543013e-05,
+      "chern_bound": 0.00268384544238866
+    },
+    {
+      "mass": 1.375,
+      "cost": 0.45869653795844645,
+      "quadrature_remainder": 1.4502050014259808e-05,
+      "chern_bound": 0.0025290475028351277
+    },
+    {
+      "mass": 1.3875,
+      "cost": 0.4540185707113651,
+      "quadrature_remainder": 1.4684179370796823e-05,
+      "chern_bound": 0.0023803192772884
+    },
+    {
+      "mass": 1.4000000000000001,
+      "cost": 0.44939222747974994,
+      "quadrature_remainder": 1.4873897450522881e-05,
+      "chern_bound": 0.002237539371468338
+    },
+    {
+      "mass": 1.4125,
+      "cost": 0.4448173083091671,
+      "quadrature_remainder": 1.5071688640024516e-05,
+      "chern_bound": 0.0021005863910948104
+    },
+    {
+      "mass": 1.425,
+      "cost": 0.4402936152108037,
+      "quadrature_remainder": 1.5278079446461005e-05,
+      "chern_bound": 0.0019693389418876796
+    },
+    {
+      "mass": 1.4375,
+      "cost": 0.4358209521300731,
+      "quadrature_remainder": 1.5493643177628e-05,
+      "chern_bound": 0.0018436756295668079
+    },
+    {
+      "mass": 1.4500000000000002,
+      "cost": 0.4313991249159077,
+      "quadrature_remainder": 1.5719005260211683e-05,
+      "chern_bound": 0.0017234750598520581
+    },
+    {
+      "mass": 1.4625000000000001,
+      "cost": 0.4270279412907152,
+      "quadrature_remainder": 1.5954849300124836e-05,
+      "chern_bound": 0.0016086158384632984
+    },
+    {
+      "mass": 1.475,
+      "cost": 0.4227072108209884,
+      "quadrature_remainder": 1.6201924008605283e-05,
+      "chern_bound": 0.0014989765711203907
+    },
+    {
+      "mass": 1.4875,
+      "cost": 0.418436744888544,
+      "quadrature_remainder": 1.646105114188965e-05,
+      "chern_bound": 0.0013944358635431982
+    },
+    {
+      "mass": 1.5,
+      "cost": 0.41421635666237844,
+      "quadrature_remainder": 1.673313463183824e-05,
+      "chern_bound": 0.0012948723214515853
+    },
+    {
+      "mass": 1.5125000000000002,
+      "cost": 0.4100458610711193,
+      "quadrature_remainder": 1.7019171121271376e-05,
+      "chern_bound": 0.001200164550565414
+    },
+    {
+      "mass": 1.5250000000000001,
+      "cost": 0.4059250747760612,
+      "quadrature_remainder": 1.7320262162779936e-05,
+      "chern_bound": 0.001110191156604552
+    },
+    {
+      "mass": 1.5375,
+      "cost": 0.40185381614476556,
+      "quadrature_remainder": 1.763762839572139e-05,
+      "chern_bound": 0.001024830745288861
+    },
+    {
+      "mass": 1.55,
+      "cost": 0.3978319052252177,
+      "quadrature_remainder": 1.797262608604848e-05,
+      "chern_bound": 0.0009439619223382054
+    },
+    {
+      "mass": 1.5625,
+      "cost": 0.3938591637205111,
+      "quadrature_remainder": 1.8326766501537118e-05,
+      "chern_bound": 0.0008674632934724488
+    },
+    {
+      "mass": 1.5750000000000002,
+      "cost": 0.38993541496406703,
+      "quadrature_remainder": 1.8701738706172156e-05,
+      "chern_bound": 0.0007952134644114539
+    },
+    {
+      "mass": 1.5875000000000001,
+      "cost": 0.3860604838953543,
+      "quadrature_remainder": 1.9099436498966883e-05,
+      "chern_bound": 0.0007270910408750871
+    },
+    {
+      "mass": 1.6,
+      "cost": 0.38223419703610917,
+      "quadrature_remainder": 1.9521990403811282e-05,
+      "chern_bound": 0.0006629746285832113
+    },
+    {
+      "mass": 1.6125,
+      "cost": 0.37845638246703994,
+      "quadrature_remainder": 1.9971805850903706e-05,
+      "chern_bound": 0.00060274283325569
+    },
+    {
+      "mass": 1.625,
+      "cost": 0.3747268698049997,
+      "quadrature_remainder": 2.045160899446896e-05,
+      "chern_bound": 0.0005462742606123875
+    },
+    {
+      "mass": 1.6375000000000002,
+      "cost": 0.3710454901806197,
+      "quadrature_remainder": 2.096450201000424e-05,
+      "chern_bound": 0.0004934475163731667
+    },
+    {
+      "mass": 1.6500000000000001,
+      "cost": 0.3674120762163924,
+      "quadrature_remainder": 2.1514030240934886e-05,
+      "chern_bound": 0.0004441412062578932
+    },
+    {
+      "mass": 1.6625,
+      "cost": 0.36382646200518565,
+      "quadrature_remainder": 2.2104264266749285e-05,
+      "chern_bound": 0.00039823393598643024
+    },
+    {
+      "mass": 1.675,
+      "cost": 0.3602884830891899,
+      "quadrature_remainder": 2.2739900909934023e-05,
+      "chern_bound": 0.00035560431127864146
+    },
+    {
+      "mass": 1.6875,
+      "cost": 0.356797976439271,
+      "quadrature_remainder": 2.3426388484573536e-05,
+      "chern_bound": 0.00031613093785439096
+    },
+    {
+      "mass": 1.7000000000000002,
+      "cost": 0.35335478043473456,
+      "quadrature_remainder": 2.417008335709969e-05,
+      "chern_bound": 0.00027969242143354193
+    },
+    {
+      "mass": 1.7125000000000001,
+      "cost": 0.34995873484348183,
+      "quadrature_remainder": 2.4978447348975927e-05,
+      "chern_bound": 0.0002461673677359596
+    },
+    {
+      "mass": 1.725,
+      "cost": 0.3466096808025494,
+      "quadrature_remainder": 2.5860298976477286e-05,
+      "chern_bound": 0.00021543438248150727
+    },
+    {
+      "mass": 1.7375,
+      "cost": 0.3433074607990292,
+      "quadrature_remainder": 2.6826136473264483e-05,
+      "chern_bound": 0.00018737207139004884
+    },
+    {
+      "mass": 1.75,
+      "cost": 0.340051918651346,
+      "quadrature_remainder": 2.7888557719730402e-05,
+      "chern_bound": 0.00016185904018144816
+    },
+    {
+      "mass": 1.7625000000000002,
+      "cost": 0.3368428994909012,
+      "quadrature_remainder": 2.9062812781613806e-05,
+      "chern_bound": 0.0001387738945755688
+    },
+    {
+      "mass": 1.7750000000000001,
+      "cost": 0.3336802497440601,
+      "quadrature_remainder": 3.0367540628150895e-05,
+      "chern_bound": 0.00011799524029227551
+    },
+    {
+      "mass": 1.7875,
+      "cost": 0.33056381711448024,
+      "quadrature_remainder": 3.1825765868398236e-05,
+      "chern_bound": 9.940168305143173e-05
+    },
+    {
+      "mass": 1.8,
+      "cost": 0.32749345056577384,
+      "quadrature_remainder": 3.346626926367648e-05,
+      "chern_bound": 8.287182857290141e-05
+    },
+    {
+      "mass": 1.8125,
+      "cost": 0.3244690003044912,
+      "quadrature_remainder": 3.532550644499184e-05,
+      "chern_bound": 6.828428257654844e-05
+    },
+    {
+      "mass": 1.8250000000000002,
+      "cost": 0.32149031776342607,
+      "quadrature_remainder": 3.745034893792371e-05,
+      "chern_bound": 5.5517650782236555e-05
+    },
+    {
+      "mass": 1.8375000000000001,
+      "cost": 0.3185572555852245,
+      "quadrature_remainder": 3.9902090275921983e-05,
+      "chern_bound": 4.4450538909830094e-05
+    },
+    {
+      "mass": 1.85,
+      "cost": 0.3156696676062989,
+      "quadrature_remainder": 4.2762455170253303e-05,
+      "chern_bound": 3.496155267919274e-05
+    },
+    {
+      "mass": 1.8625,
+      "cost": 0.31282740884103677,
+      "quadrature_remainder": 4.614288640900849e-05,
+      "chern_bound": 2.6929297810188408e-05
+    },
+    {
+      "mass": 1.875,
+      "cost": 0.310030335466299,
+      "quadrature_remainder": 5.019940389551472e-05,
+      "chern_bound": 2.023238002268102e-05
+    },
+    {
+      "mass": 1.8875000000000002,
+      "cost": 0.3072783048061929,
+      "quadrature_remainder": 5.515736971235576e-05,
+      "chern_bound": 1.4749405036534393e-05
+    },
+    {
+      "mass": 1.9000000000000001,
+      "cost": 0.3045711753171305,
+      "quadrature_remainder": 6.135482698340696e-05,
+      "chern_bound": 1.035897857161264e-05
+    },
+    {
+      "mass": 1.9125,
+      "cost": 0.3019088065731488,
+      "quadrature_remainder": 6.932298633190134e-05,
+      "chern_bound": 6.939706347779569e-06
+    },
+    {
+      "mass": 1.925,
+      "cost": 0.2992910592514926,
+      "quadrature_remainder": 7.994719879656052e-05,
+      "chern_bound": 4.370194084899093e-06
+    },
+    {
+      "mass": 1.9375,
+      "cost": 0.2967177951184561,
+      "quadrature_remainder": 9.482109624708336e-05,
+      "chern_bound": 2.5290475028351275e-06
+    },
+    {
+      "mass": 1.9500000000000002,
+      "cost": 0.2941888770154777,
+      "quadrature_remainder": 0.00011713194242286807,
+      "chern_bound": 1.2948723214515716e-06
+    },
+    {
+      "mass": 1.9625000000000001,
+      "cost": 0.29170416884547357,
+      "quadrature_remainder": 0.0001543166860491754,
+      "chern_bound": 5.462742606123817e-07
+    },
+    {
+      "mass": 1.975,
+      "cost": 0.28926353555941686,
+      "quadrature_remainder": 0.00022868617330179007,
+      "chern_bound": 1.6185904018144645e-07
+    },
+    {
+      "mass": 1.9875,
+      "cost": 0.28686684314408883,
+      "quadrature_remainder": 0.0004517946350596341,
+      "chern_bound": 2.0232380022680807e-08
+    },
+    {
+      "mass": 2.0,
+      "cost": 0.28451395953405445,
+      "quadrature_remainder": 0.008181230868723419,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.0125,
+      "cost": 0.28220454528666483,
+      "quadrature_remainder": 0.00045179463505962613,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.0250000000000004,
+      "cost": 0.27993746879684256,
+      "quadrature_remainder": 0.00022868617330178611,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.0375,
+      "cost": 0.27771144435529704,
+      "quadrature_remainder": 0.00015431668604917455,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.05,
+      "cost": 0.27552524316608196,
+      "quadrature_remainder": 0.00011713194242286807,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.0625,
+      "cost": 0.273377689201042,
+      "quadrature_remainder": 9.482109624708336e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.075,
+      "cost": 0.27126765620922333,
+      "quadrature_remainder": 7.994719879656031e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.0875000000000004,
+      "cost": 0.26919406493897036,
+      "quadrature_remainder": 6.932298633190103e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1,
+      "cost": 0.26715588055362094,
+      "quadrature_remainder": 6.135482698340683e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1125,
+      "cost": 0.2651521102245735,
+      "quadrature_remainder": 5.515736971235576e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.125,
+      "cost": 0.2631818008870801,
+      "quadrature_remainder": 5.019940389551472e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1375,
+      "cost": 0.26124403714554756,
+      "quadrature_remainder": 4.614288640900842e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1500000000000004,
+      "cost": 0.25933793931638505,
+      "quadrature_remainder": 4.2762455170253195e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1625,
+      "cost": 0.25746266159753395,
+      "quadrature_remainder": 3.9902090275921936e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.175,
+      "cost": 0.255617390354852,
+      "quadrature_remainder": 3.745034893792371e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.1875,
+      "cost": 0.2538013425163905,
+      "quadrature_remainder": 3.532550644499184e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.2,
+      "cost": 0.2520137640664175,
+      "quadrature_remainder": 3.3466269263676454e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.2125000000000004,
+      "cost": 0.25025392863174734,
+      "quadrature_remainder": 3.1825765868398175e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.225,
+      "cost": 0.2485211361536055,
+      "quadrature_remainder": 3.036754062815087e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.2375,
+      "cost": 0.2468147116388133,
+      "quadrature_remainder": 2.9062812781613806e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.25,
+      "cost": 0.24513400398462037,
+      "quadrature_remainder": 2.7888557719730402e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.2625,
+      "cost": 0.24347838487198548,
+      "quadrature_remainder": 2.6826136473264462e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.275,
+      "cost": 0.24184724772252197,
+      "quadrature_remainder": 2.5860298976477286e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.2875,
+      "cost": 0.24024000671472612,
+      "quadrature_remainder": 2.497844734897592e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.3000000000000003,
+      "cost": 0.2386560958554611,
+      "quadrature_remainder": 2.4170083357099662e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.3125,
+      "cost": 0.23709496810297415,
+      "quadrature_remainder": 2.3426388484573536e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.325,
+      "cost": 0.23555609453802084,
+      "quadrature_remainder": 2.2739900909934006e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.3375,
+      "cost": 0.23403896357995935,
+      "quadrature_remainder": 2.2104264266749285e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.35,
+      "cost": 0.23254308024486825,
+      "quadrature_remainder": 2.1514030240934876e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.3625000000000003,
+      "cost": 0.23106796544301922,
+      "quadrature_remainder": 2.096450201000422e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.375,
+      "cost": 0.22961315531319348,
+      "quadrature_remainder": 2.045160899446896e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.3875,
+      "cost": 0.22817820059154048,
+      "quadrature_remainder": 1.99718058509037e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4,
+      "cost": 0.22676266601282613,
+      "quadrature_remainder": 1.9521990403811282e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4125,
+      "cost": 0.22536612974210213,
+      "quadrature_remainder": 1.909943649896688e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4250000000000003,
+      "cost": 0.22398818283493194,
+      "quadrature_remainder": 1.8701738706172146e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4375,
+      "cost": 0.22262842872446864,
+      "quadrature_remainder": 1.8326766501537118e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.45,
+      "cost": 0.22128648273378904,
+      "quadrature_remainder": 1.7972626086048477e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4625,
+      "cost": 0.2199619716119967,
+      "quadrature_remainder": 1.763762839572139e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.475,
+      "cost": 0.21865453309271254,
+      "quadrature_remainder": 1.732026216277993e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.4875000000000003,
+      "cost": 0.2173638154736639,
+      "quadrature_remainder": 1.7019171121271366e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5,
+      "cost": 0.21608947721616545,
+      "quadrature_remainder": 1.673313463183824e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5125,
+      "cost": 0.21483118656336853,
+      "quadrature_remainder": 1.6461051141889647e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.525,
+      "cost": 0.21358862117624122,
+      "quadrature_remainder": 1.6201924008605283e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5375,
+      "cost": 0.21236146778627685,
+      "quadrature_remainder": 1.5954849300124833e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5500000000000003,
+      "cost": 0.21114942186402885,
+      "quadrature_remainder": 1.5719005260211676e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5625,
+      "cost": 0.20995218730261067,
+      "quadrature_remainder": 1.5493643177628e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.575,
+      "cost": 0.20876947611534646,
+      "quadrature_remainder": 1.5278079446460998e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5875,
+      "cost": 0.20760100814682492,
+      "quadrature_remainder": 1.5071688640024516e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6,
+      "cost": 0.20644651079664955,
+      "quadrature_remainder": 1.487389745052288e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6125000000000003,
+      "cost": 0.20530571875521364,
+      "quadrature_remainder": 1.4684179370796818e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.625,
+      "cost": 0.2041783737508811,
+      "quadrature_remainder": 1.4502050014259808e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6375,
+      "cost": 0.20306422430798543,
+      "quadrature_remainder": 1.4327062985430124e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6500000000000004,
+      "cost": 0.2019630255150946,
+      "quadrature_remainder": 1.4158806226940044e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6625,
+      "cost": 0.2008745388030202,
+      "quadrature_remainder": 1.3996898780091104e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6750000000000003,
+      "cost": 0.1997985317320934,
+      "quadrature_remainder": 1.3840987905347677e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.6875,
+      "cost": 0.19873477778822757,
+      "quadrature_remainder": 1.369074651695856e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.7,
+      "cost": 0.19768305618735793,
+      "quadrature_remainder": 1.3545870892440476e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.7125000000000004,
+      "cost": 0.1966431516878302,
+      "quadrature_remainder": 1.3406078623168643e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.725,
+      "cost": 0.1956148544103642,
+      "quadrature_remainder": 1.3271106776975158e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.7375000000000003,
+      "cost": 0.1945979596652223,
+      "quadrature_remainder": 1.3140710247601778e-05,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.75,
+      "cost": 0.19359226778624272,
+      "quadrature_remainder": 1.301466026920752e-05,
+      "chern_bound": 0.0
+    }
+  ],
+  "mass_one_cost_micro": [
+    624110,
+    624136
+  ]
+}

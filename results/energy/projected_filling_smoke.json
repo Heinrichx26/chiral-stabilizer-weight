@@ -1,0 +1,17 @@
+{
+  "mode": "smoke",
+  "mesh": 96,
+  "onsite_floor": 0.25084281509104817,
+  "same_ceiling": 0.12269497721930923,
+  "cross_ceiling": 0.17006350552128383,
+  "margin_floor": 0.12814783787173895,
+  "chemical": 0.128,
+  "gates_per_particle": 0.29357798165137616,
+  "one_third_floor": 0.09785932721712538,
+  "finite": [
+    {
+      "side": 4,
+      "vacuum_threshold": 2.6645352591003757e-15
+    }
+  ]
+}

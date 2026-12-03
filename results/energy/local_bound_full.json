@@ -1,0 +1,137 @@
+{
+  "mode": "full",
+  "rows": [
+    {
+      "model": "square",
+      "modulation": [
+        1.0,
+        0.0
+      ],
+      "gap": 0.9999999999999998,
+      "G": [
+        0.5000000001407773,
+        0.5000000001407773
+      ],
+      "cost": 0.624122965619091,
+      "stab": -1.0,
+      "finite_ground": -1.6241050728992354,
+      "bulk_ground": -1.624122965619091,
+      "intracell_stab": -1.0,
+      "intracell_optimal": true,
+      "global_lambda": 0.25000000014077733,
+      "local_lambda": 0.25000000006934414,
+      "global_bound": 0.3183098860045474,
+      "local_bound": 0.318309886095499
+    },
+    {
+      "model": "honeycomb",
+      "modulation": [
+        1.0,
+        0.0
+      ],
+      "gap": 0.8660254037844385,
+      "G": [
+        0.6009252126610941,
+        0.6009252126610941
+      ],
+      "cost": 0.6660744840963759,
+      "stab": -1.0,
+      "finite_ground": -1.6660741938628454,
+      "bulk_ground": -1.666074484096376,
+      "intracell_stab": -1.0,
+      "intracell_optimal": true,
+      "global_lambda": 0.4169751945309736,
+      "local_lambda": 0.3849001796056484,
+      "global_bound": 0.1908446175928015,
+      "local_bound": 0.20674833570480328
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        0.0
+      ],
+      "gap": 0.5,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 0.41421635666237844,
+      "stab": -1.5,
+      "finite_ground": -1.9142031671851751,
+      "bulk_ground": -1.9142163566623784,
+      "intracell_stab": -1.5,
+      "intracell_optimal": true,
+      "global_lambda": 2.0000000005544463,
+      "local_lambda": 2.000000000554446,
+      "global_bound": 0.03978873576194348,
+      "local_bound": 0.039788735761943486
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        1.0
+      ],
+      "gap": 1.0,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 0.595299487310013,
+      "stab": -1.625,
+      "finite_ground": -2.220275861177191,
+      "bulk_ground": -2.220299487310013,
+      "intracell_stab": -1.625,
+      "intracell_optimal": true,
+      "global_lambda": 1.0000000002772231,
+      "local_lambda": 1.000000000277223,
+      "global_bound": 0.07957747152388696,
+      "local_bound": 0.07957747152388697
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        2.0
+      ],
+      "gap": 1.5,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 0.7763826179576472,
+      "stab": -1.75,
+      "finite_ground": -2.5263485551692058,
+      "bulk_ground": -2.526382617957647,
+      "intracell_stab": -1.75,
+      "intracell_optimal": true,
+      "global_lambda": 0.6666666668514821,
+      "local_lambda": 0.6666666668514817,
+      "global_bound": 0.11936620728583044,
+      "local_bound": 0.1193662072858305
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        4.0
+      ],
+      "gap": 1.5,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 1.138548879252916,
+      "stab": -2.0,
+      "finite_ground": -3.138493943153236,
+      "bulk_ground": -3.138548879252916,
+      "intracell_stab": -2.0,
+      "intracell_optimal": true,
+      "global_lambda": 0.6666666668514821,
+      "local_lambda": 0.40000000011088915,
+      "global_bound": 0.11936620728583044,
+      "local_bound": 0.19894367880971744
+    }
+  ]
+}

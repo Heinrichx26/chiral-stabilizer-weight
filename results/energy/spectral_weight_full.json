@@ -1,0 +1,1301 @@
+{
+  "mode": "full",
+  "passed": true,
+  "finite": [
+    {
+      "size": 2,
+      "states": 60,
+      "hamiltonians": 96,
+      "spectral_edges": 97,
+      "maximum_log_tail_ratio": -0.05991915555810998,
+      "maximum_log_laplace_ratio": -0.0016016422102025072,
+      "maximum_dressing_norm_ratio": 0.9778808297963802,
+      "minimum_positive_ground_exponent": 0.002261837420643304
+    },
+    {
+      "size": 3,
+      "states": 1080,
+      "hamiltonians": 96,
+      "spectral_edges": 139,
+      "maximum_log_tail_ratio": -0.029121535489592818,
+      "maximum_log_laplace_ratio": -0.0014470104028524097,
+      "maximum_dressing_norm_ratio": 0.9902446637824939,
+      "minimum_positive_ground_exponent": 0.0005514490642509618
+    }
+  ],
+  "real_example": {
+    "states": 1080,
+    "ground": -0.9999999999999997,
+    "stabilizer": -0.7071067811865468,
+    "real_cat_residual": 0.0,
+    "ground_dimension": 2,
+    "squared_ground_space_overlap": 0.8535533905932737,
+    "real_fidelity": 0.728553390593273,
+    "all_energies": [
+      -1.0,
+      -1.0,
+      1.0,
+      1.0,
+      3.0,
+      3.0,
+      3.0,
+      3.0
+    ],
+    "transverse_field": [
+      {
+        "strength": -0.5,
+        "threshold": -0.7071067811865468,
+        "ground": -1.2061821741261156
+      },
+      {
+        "strength": -0.375,
+        "threshold": -0.7071067811865468,
+        "ground": -1.117711645030672
+      },
+      {
+        "strength": -0.25,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0528837008165834
+      },
+      {
+        "strength": -0.125,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0133076233207787
+      },
+      {
+        "strength": 0.0,
+        "threshold": -0.7071067811865468,
+        "ground": -0.9999999999999998
+      },
+      {
+        "strength": 0.125,
+        "threshold": -0.7071067811865468,
+        "ground": -1.0133076233207792
+      },
+      {
+        "strength": 0.25,
+        "threshold": -0.7071067811865468,
+        "ground": -1.052883700816583
+      },
+      {
+        "strength": 0.375,
+        "threshold": -0.7071067811865468,
+        "ground": -1.1177116450306706
+      },
+      {
+        "strength": 0.5,
+        "threshold": -0.7071067811865468,
+        "ground": -1.2061821741261145
+      }
+    ]
+  },
+  "conjugate_bands": [
+    {
+      "side": 2,
+      "patterns": 16,
+      "all_patterns": true,
+      "twist": [
+        0.41,
+        0.63
+      ],
+      "electronic_ground": -6.0873405553706235,
+      "stabilizer_threshold": -4.0,
+      "gap_per_cell": 0.5218351388426559,
+      "maximum_cut_residual": 0.0,
+      "minimum_wall_margin": 0.0
+    },
+    {
+      "side": 3,
+      "patterns": 512,
+      "all_patterns": true,
+      "twist": [
+        0.41,
+        0.63
+      ],
+      "electronic_ground": -14.416913434340282,
+      "stabilizer_threshold": -9.0,
+      "gap_per_cell": 0.6018792704822535,
+      "maximum_cut_residual": 1.2434497875801753e-14,
+      "minimum_wall_margin": 0.0
+    },
+    {
+      "side": 4,
+      "patterns": 50,
+      "all_patterns": false,
+      "twist": [
+        0.41,
+        0.63
+      ],
+      "electronic_ground": -25.888765836093572,
+      "stabilizer_threshold": -16.0,
+      "gap_per_cell": 0.6180478647558483,
+      "maximum_cut_residual": 2.1316282072803006e-14,
+      "minimum_wall_margin": 0.0
+    }
+  ],
+  "uniform_sector_cherns": [
+    -1.0,
+    1.0
+  ],
+  "dressed_selection": {
+    "coefficient_norm": 1.8193974368400747,
+    "number_of_paulis": 6,
+    "positive_outcome": [
+      0.7748162605243626,
+      0.22518373947563713
+    ],
+    "selection_errors": [
+      {
+        "copies": 1,
+        "positive_miss": 0.2251837394756374,
+        "negative_false": 0.22518373947563713
+      },
+      {
+        "copies": 3,
+        "positive_miss": 0.12928604311830108,
+        "negative_false": 0.12928604311830078
+      },
+      {
+        "copies": 9,
+        "positive_miss": 0.03207021893654058,
+        "negative_false": 0.03207021893654042
+      },
+      {
+        "copies": 27,
+        "positive_miss": 0.000827276907339896,
+        "negative_false": 0.000827276907339886
+      },
+      {
+        "copies": 81,
+        "positive_miss": 3.069013928369439e-08,
+        "negative_false": 3.069013928369324e-08
+      }
+    ]
+  },
+  "square_weights": [
+    {
+      "side": 3,
+      "modes": 18,
+      "energy_threshold": -9.0,
+      "budget": 36.0,
+      "degree": 4.5
+    },
+    {
+      "side": 4,
+      "modes": 32,
+      "energy_threshold": -16.0,
+      "budget": 64.0,
+      "degree": 4.5
+    },
+    {
+      "side": 6,
+      "modes": 72,
+      "energy_threshold": -36.0,
+      "budget": 144.0,
+      "degree": 4.5
+    }
+  ],
+  "honeycomb": {
+    "deficit_per_spin": 0.3,
+    "total_per_spin": 1.8,
+    "budget_per_spin": 1.3,
+    "degree": 7.0,
+    "asymptotic_rate_floor": 0.004945054945054945,
+    "tolerance": 0.001,
+    "finite_edge": [
+      {
+        "spins": 72,
+        "weight_upper": 0.7004418309066609
+      },
+      {
+        "spins": 128,
+        "weight_upper": 0.531013925537147
+      },
+      {
+        "spins": 200,
+        "weight_upper": 0.3719443662401725
+      },
+      {
+        "spins": 288,
+        "weight_upper": 0.24070676617625916
+      },
+      {
+        "spins": 392,
+        "weight_upper": 0.1439252029284526
+      },
+      {
+        "spins": 512,
+        "weight_upper": 0.07951034564667206
+      },
+      {
+        "spins": 648,
+        "weight_upper": 0.040583422669196366
+      },
+      {
+        "spins": 800,
+        "weight_upper": 0.019138678178167036
+      },
+      {
+        "spins": 968,
+        "weight_upper": 0.008338989885333681
+      },
+      {
+        "spins": 1152,
+        "weight_upper": 0.0033570143152216484
+      },
+      {
+        "spins": 1352,
+        "weight_upper": 0.0012486225619343025
+      },
+      {
+        "spins": 1568,
+        "weight_upper": 0.00042908902038144036
+      }
+    ]
+  },
+  "product_field": [
+    {
+      "size": 1,
+      "ground_overlap": 0.8535533905932737,
+      "spectral_upper": 0.9177902157484242
+    },
+    {
+      "size": 2,
+      "ground_overlap": 0.7285533905932737,
+      "spectral_upper": 0.8423388801235391
+    },
+    {
+      "size": 4,
+      "ground_overlap": 0.5307900429449552,
+      "spectral_upper": 0.709534788967778
+    },
+    {
+      "size": 8,
+      "ground_overlap": 0.28173806968950743,
+      "spectral_upper": 0.5034396167555493
+    },
+    {
+      "size": 16,
+      "ground_overlap": 0.07937633991236974,
+      "spectral_upper": 0.25345144771897427
+    },
+    {
+      "size": 32,
+      "ground_overlap": 0.006300603337884062,
+      "spectral_upper": 0.06423763635084395
+    },
+    {
+      "size": 64,
+      "ground_overlap": 3.969760242135579e-05,
+      "spectral_upper": 0.0041264739239432685
+    },
+    {
+      "size": 128,
+      "ground_overlap": 1.575899638004033e-09,
+      "spectral_upper": 1.7027787044983756e-05
+    }
+  ],
+  "binomial_rates": [
+    {
+      "deficit": 0.002,
+      "binomial": 2.00267335259555e-06,
+      "universal": 2e-06
+    },
+    {
+      "deficit": 0.004,
+      "binomial": 8.021440618387462e-06,
+      "universal": 8e-06
+    },
+    {
+      "deficit": 0.006,
+      "binomial": 1.8072544711172055e-05,
+      "universal": 1.8e-05
+    },
+    {
+      "deficit": 0.008,
+      "binomial": 3.217239325108536e-05,
+      "universal": 3.2e-05
+    },
+    {
+      "deficit": 0.01,
+      "binomial": 5.033756098364204e-05,
+      "universal": 5e-05
+    },
+    {
+      "deficit": 0.012,
+      "binomial": 7.258479224669934e-05,
+      "universal": 7.2e-05
+    },
+    {
+      "deficit": 0.014,
+      "binomial": 9.893100348654527e-05,
+      "universal": 9.800000000000001e-05
+    },
+    {
+      "deficit": 0.016,
+      "binomial": 0.0001293932858243297,
+      "universal": 0.000128
+    },
+    {
+      "deficit": 0.018000000000000002,
+      "binomial": 0.00016398890767407165,
+      "universal": 0.00016200000000000003
+    },
+    {
+      "deficit": 0.020000000000000004,
+      "binomial": 0.00020273531741361091,
+      "universal": 0.0002000000000000001
+    },
+    {
+      "deficit": 0.022,
+      "binomial": 0.00024565014610978663,
+      "universal": 0.00024199999999999997
+    },
+    {
+      "deficit": 0.024,
+      "binomial": 0.000292751210299284,
+      "universal": 0.000288
+    },
+    {
+      "deficit": 0.026000000000000002,
+      "binomial": 0.00034405651482647195,
+      "universal": 0.0003380000000000001
+    },
+    {
+      "deficit": 0.028000000000000004,
+      "binomial": 0.00039958425573983873,
+      "universal": 0.0003920000000000001
+    },
+    {
+      "deficit": 0.03,
+      "binomial": 0.00045935282324842744,
+      "universal": 0.00045
+    },
+    {
+      "deficit": 0.032,
+      "binomial": 0.0005233808047398897,
+      "universal": 0.000512
+    },
+    {
+      "deficit": 0.034,
+      "binomial": 0.0005916869878618072,
+      "universal": 0.0005780000000000001
+    },
+    {
+      "deficit": 0.036000000000000004,
+      "binomial": 0.0006642903636677622,
+      "universal": 0.0006480000000000001
+    },
+    {
+      "deficit": 0.038000000000000006,
+      "binomial": 0.0007412101298301544,
+      "universal": 0.0007220000000000002
+    },
+    {
+      "deficit": 0.04,
+      "binomial": 0.0008224656939212604,
+      "universal": 0.0008
+    },
+    {
+      "deficit": 0.042,
+      "binomial": 0.0009080766767646416,
+      "universal": 0.0008820000000000001
+    },
+    {
+      "deficit": 0.044000000000000004,
+      "binomial": 0.000998062915858411,
+      "universal": 0.0009680000000000002
+    },
+    {
+      "deficit": 0.046,
+      "binomial": 0.0010924444688727025,
+      "universal": 0.001058
+    },
+    {
+      "deficit": 0.048,
+      "binomial": 0.0011912416172231224,
+      "universal": 0.001152
+    },
+    {
+      "deficit": 0.05,
+      "binomial": 0.0012944748697222598,
+      "universal": 0.0012500000000000002
+    },
+    {
+      "deficit": 0.052000000000000005,
+      "binomial": 0.0014021649663116045,
+      "universal": 0.0013520000000000003
+    },
+    {
+      "deficit": 0.054000000000000006,
+      "binomial": 0.0015143328818756872,
+      "universal": 0.0014580000000000003
+    },
+    {
+      "deficit": 0.056,
+      "binomial": 0.001630999830141238,
+      "universal": 0.0015680000000000002
+    },
+    {
+      "deficit": 0.058,
+      "binomial": 0.0017521872676632827,
+      "universal": 0.0016820000000000001
+    },
+    {
+      "deficit": 0.060000000000000005,
+      "binomial": 0.0018779168979009692,
+      "universal": 0.0018000000000000004
+    },
+    {
+      "deficit": 0.062,
+      "binomial": 0.002008210675385331,
+      "universal": 0.0019219999999999999
+    },
+    {
+      "deficit": 0.064,
+      "binomial": 0.00214309080998187,
+      "universal": 0.002048
+    },
+    {
+      "deficit": 0.066,
+      "binomial": 0.0022825797712505563,
+      "universal": 0.0021780000000000002
+    },
+    {
+      "deficit": 0.068,
+      "binomial": 0.0024267002929060713,
+      "universal": 0.0023120000000000003
+    },
+    {
+      "deficit": 0.07,
+      "binomial": 0.002575475377381009,
+      "universal": 0.0024500000000000004
+    },
+    {
+      "deficit": 0.07200000000000001,
+      "binomial": 0.0027289283004953875,
+      "universal": 0.0025920000000000006
+    },
+    {
+      "deficit": 0.07400000000000001,
+      "binomial": 0.002887082616235232,
+      "universal": 0.002738000000000001
+    },
+    {
+      "deficit": 0.076,
+      "binomial": 0.0030499621616436184,
+      "universal": 0.002888
+    },
+    {
+      "deficit": 0.078,
+      "binomial": 0.0032175910618275835,
+      "universal": 0.003042
+    },
+    {
+      "deficit": 0.08,
+      "binomial": 0.0033899937350838974,
+      "universal": 0.0032
+    },
+    {
+      "deficit": 0.082,
+      "binomial": 0.0035671948981479337,
+      "universal": 0.0033620000000000004
+    },
+    {
+      "deficit": 0.084,
+      "binomial": 0.0037492195715687834,
+      "universal": 0.0035280000000000003
+    },
+    {
+      "deficit": 0.08600000000000001,
+      "binomial": 0.003936093085214802,
+      "universal": 0.0036980000000000008
+    },
+    {
+      "deficit": 0.08800000000000001,
+      "binomial": 0.004127841083913137,
+      "universal": 0.003872000000000001
+    },
+    {
+      "deficit": 0.09,
+      "binomial": 0.004324489533227879,
+      "universal": 0.00405
+    },
+    {
+      "deficit": 0.092,
+      "binomial": 0.004526064725380738,
+      "universal": 0.004232
+    },
+    {
+      "deficit": 0.094,
+      "binomial": 0.0047325932853187515,
+      "universal": 0.004418
+    },
+    {
+      "deficit": 0.096,
+      "binomial": 0.004944102176933737,
+      "universal": 0.004608
+    },
+    {
+      "deficit": 0.098,
+      "binomial": 0.005160618709437927,
+      "universal": 0.004802000000000001
+    },
+    {
+      "deficit": 0.1,
+      "binomial": 0.005382170543901246,
+      "universal": 0.005000000000000001
+    },
+    {
+      "deficit": 0.10200000000000001,
+      "binomial": 0.005608785699954853,
+      "universal": 0.005202000000000001
+    },
+    {
+      "deficit": 0.10400000000000001,
+      "binomial": 0.005840492562666805,
+      "universal": 0.005408000000000001
+    },
+    {
+      "deficit": 0.10600000000000001,
+      "binomial": 0.006077319889594583,
+      "universal": 0.0056180000000000015
+    },
+    {
+      "deficit": 0.108,
+      "binomial": 0.006319296818021271,
+      "universal": 0.0058319999999999995
+    },
+    {
+      "deficit": 0.11,
+      "binomial": 0.006566452872380529,
+      "universal": 0.00605
+    },
+    {
+      "deficit": 0.112,
+      "binomial": 0.00681881797187691,
+      "universal": 0.006272000000000001
+    },
+    {
+      "deficit": 0.114,
+      "binomial": 0.0070764224383081595,
+      "universal": 0.006498
+    },
+    {
+      "deficit": 0.116,
+      "binomial": 0.007339297004095642,
+      "universal": 0.0067280000000000005
+    },
+    {
+      "deficit": 0.11800000000000001,
+      "binomial": 0.00760747282053062,
+      "universal": 0.006962000000000001
+    },
+    {
+      "deficit": 0.12000000000000001,
+      "binomial": 0.007880981466243053,
+      "universal": 0.0072000000000000015
+    },
+    {
+      "deficit": 0.122,
+      "binomial": 0.008159854955901033,
+      "universal": 0.007442
+    },
+    {
+      "deficit": 0.124,
+      "binomial": 0.00844412574914797,
+      "universal": 0.0076879999999999995
+    },
+    {
+      "deficit": 0.126,
+      "binomial": 0.008733826759786636,
+      "universal": 0.007938
+    },
+    {
+      "deficit": 0.128,
+      "binomial": 0.009028991365217995,
+      "universal": 0.008192
+    },
+    {
+      "deficit": 0.13,
+      "binomial": 0.009329653416144043,
+      "universal": 0.008450000000000001
+    },
+    {
+      "deficit": 0.132,
+      "binomial": 0.009635847246543601,
+      "universal": 0.008712000000000001
+    },
+    {
+      "deficit": 0.134,
+      "binomial": 0.009947607683931145,
+      "universal": 0.008978000000000002
+    },
+    {
+      "deficit": 0.136,
+      "binomial": 0.010264970059908576,
+      "universal": 0.009248000000000001
+    },
+    {
+      "deficit": 0.138,
+      "binomial": 0.010587970221020357,
+      "universal": 0.009522000000000001
+    },
+    {
+      "deficit": 0.14,
+      "binomial": 0.01091664453992338,
+      "universal": 0.009800000000000001
+    },
+    {
+      "deficit": 0.14200000000000002,
+      "binomial": 0.011251029926882289,
+      "universal": 0.010082000000000002
+    },
+    {
+      "deficit": 0.14400000000000002,
+      "binomial": 0.011591163841603178,
+      "universal": 0.010368000000000002
+    },
+    {
+      "deficit": 0.14600000000000002,
+      "binomial": 0.011937084305417421,
+      "universal": 0.010658000000000003
+    },
+    {
+      "deficit": 0.148,
+      "binomial": 0.012288829913829354,
+      "universal": 0.010951999999999998
+    },
+    {
+      "deficit": 0.15,
+      "binomial": 0.012646439849440402,
+      "universal": 0.01125
+    },
+    {
+      "deficit": 0.152,
+      "binomial": 0.013009953895265311,
+      "universal": 0.011552
+    },
+    {
+      "deficit": 0.154,
+      "binomial": 0.013379412448454323,
+      "universal": 0.011858
+    },
+    {
+      "deficit": 0.156,
+      "binomial": 0.013754856534437573,
+      "universal": 0.012168
+    },
+    {
+      "deficit": 0.158,
+      "binomial": 0.014136327821507373,
+      "universal": 0.012482
+    },
+    {
+      "deficit": 0.16,
+      "binomial": 0.014523868635856321,
+      "universal": 0.0128
+    },
+    {
+      "deficit": 0.162,
+      "binomial": 0.014917521977088462,
+      "universal": 0.013122
+    },
+    {
+      "deficit": 0.164,
+      "binomial": 0.015317331534222621,
+      "universal": 0.013448000000000002
+    },
+    {
+      "deficit": 0.166,
+      "binomial": 0.01572334170220769,
+      "universal": 0.013778000000000002
+    },
+    {
+      "deficit": 0.168,
+      "binomial": 0.016135597598969723,
+      "universal": 0.014112000000000001
+    },
+    {
+      "deficit": 0.17,
+      "binomial": 0.016554145083013623,
+      "universal": 0.014450000000000003
+    },
+    {
+      "deficit": 0.17200000000000001,
+      "binomial": 0.016979030771601115,
+      "universal": 0.014792000000000003
+    },
+    {
+      "deficit": 0.17400000000000002,
+      "binomial": 0.017410302059529655,
+      "universal": 0.015138000000000002
+    },
+    {
+      "deficit": 0.17600000000000002,
+      "binomial": 0.01784800713853607,
+      "universal": 0.015488000000000004
+    },
+    {
+      "deficit": 0.178,
+      "binomial": 0.01829219501735279,
+      "universal": 0.015842
+    },
+    {
+      "deficit": 0.18,
+      "binomial": 0.018742915542442805,
+      "universal": 0.0162
+    },
+    {
+      "deficit": 0.182,
+      "binomial": 0.01920021941944325,
+      "universal": 0.016562
+    },
+    {
+      "deficit": 0.184,
+      "binomial": 0.019664158235348006,
+      "universal": 0.016928
+    },
+    {
+      "deficit": 0.186,
+      "binomial": 0.02013478448146068,
+      "universal": 0.017298
+    },
+    {
+      "deficit": 0.188,
+      "binomial": 0.020612151577152862,
+      "universal": 0.017672
+    },
+    {
+      "deficit": 0.19,
+      "binomial": 0.021096313894462426,
+      "universal": 0.01805
+    },
+    {
+      "deficit": 0.192,
+      "binomial": 0.021587326783570032,
+      "universal": 0.018432
+    },
+    {
+      "deficit": 0.194,
+      "binomial": 0.022085246599192074,
+      "universal": 0.018818
+    },
+    {
+      "deficit": 0.196,
+      "binomial": 0.022590130727933422,
+      "universal": 0.019208000000000003
+    },
+    {
+      "deficit": 0.198,
+      "binomial": 0.023102037616642715,
+      "universal": 0.019602
+    },
+    {
+      "deficit": 0.2,
+      "binomial": 0.023621026801816845,
+      "universal": 0.020000000000000004
+    },
+    {
+      "deficit": 0.202,
+      "binomial": 0.024147158940104184,
+      "universal": 0.020402000000000003
+    },
+    {
+      "deficit": 0.20400000000000001,
+      "binomial": 0.02468049583995717,
+      "universal": 0.020808000000000004
+    },
+    {
+      "deficit": 0.20600000000000002,
+      "binomial": 0.025221100494490063,
+      "universal": 0.021218000000000004
+    },
+    {
+      "deficit": 0.20800000000000002,
+      "binomial": 0.025769037115599303,
+      "universal": 0.021632000000000005
+    },
+    {
+      "deficit": 0.21000000000000002,
+      "binomial": 0.026324371169407966,
+      "universal": 0.022050000000000004
+    },
+    {
+      "deficit": 0.212,
+      "binomial": 0.026887169413097982,
+      "universal": 0.022472
+    },
+    {
+      "deficit": 0.214,
+      "binomial": 0.027457499933200805,
+      "universal": 0.022897999999999998
+    },
+    {
+      "deficit": 0.216,
+      "binomial": 0.028035432185417472,
+      "universal": 0.023327999999999998
+    },
+    {
+      "deficit": 0.218,
+      "binomial": 0.028621037036046883,
+      "universal": 0.023762
+    },
+    {
+      "deficit": 0.22,
+      "binomial": 0.029214386805102,
+      "universal": 0.0242
+    },
+    {
+      "deficit": 0.222,
+      "binomial": 0.029815555311203862,
+      "universal": 0.024642
+    },
+    {
+      "deficit": 0.224,
+      "binomial": 0.030424617918343055,
+      "universal": 0.025088000000000003
+    },
+    {
+      "deficit": 0.226,
+      "binomial": 0.031041651584609302,
+      "universal": 0.025538
+    },
+    {
+      "deficit": 0.228,
+      "binomial": 0.031666734912991254,
+      "universal": 0.025992
+    },
+    {
+      "deficit": 0.23,
+      "binomial": 0.032299948204359975,
+      "universal": 0.02645
+    },
+    {
+      "deficit": 0.232,
+      "binomial": 0.0329413735127534,
+      "universal": 0.026912000000000002
+    },
+    {
+      "deficit": 0.234,
+      "binomial": 0.03359109470308803,
+      "universal": 0.027378000000000003
+    },
+    {
+      "deficit": 0.23600000000000002,
+      "binomial": 0.03424919751143362,
+      "universal": 0.027848000000000005
+    },
+    {
+      "deficit": 0.23800000000000002,
+      "binomial": 0.03491576960799273,
+      "universal": 0.028322000000000003
+    },
+    {
+      "deficit": 0.24000000000000002,
+      "binomial": 0.0355909006629412,
+      "universal": 0.028800000000000006
+    },
+    {
+      "deficit": 0.242,
+      "binomial": 0.036274682415291394,
+      "universal": 0.029282
+    },
+    {
+      "deficit": 0.244,
+      "binomial": 0.03696720874495592,
+      "universal": 0.029768
+    },
+    {
+      "deficit": 0.246,
+      "binomial": 0.03766857574819738,
+      "universal": 0.030258
+    },
+    {
+      "deficit": 0.248,
+      "binomial": 0.038378881816668146,
+      "universal": 0.030751999999999998
+    },
+    {
+      "deficit": 0.25,
+      "binomial": 0.039098227720254286,
+      "universal": 0.03125
+    },
+    {
+      "deficit": 0.252,
+      "binomial": 0.03982671669395596,
+      "universal": 0.031752
+    },
+    {
+      "deficit": 0.254,
+      "binomial": 0.04056445452905376,
+      "universal": 0.032258
+    },
+    {
+      "deficit": 0.256,
+      "binomial": 0.04131154966882674,
+      "universal": 0.032768
+    },
+    {
+      "deficit": 0.258,
+      "binomial": 0.042068113309112365,
+      "universal": 0.033282
+    },
+    {
+      "deficit": 0.26,
+      "binomial": 0.04283425950401613,
+      "universal": 0.033800000000000004
+    },
+    {
+      "deficit": 0.262,
+      "binomial": 0.043610105277106875,
+      "universal": 0.034322000000000005
+    },
+    {
+      "deficit": 0.264,
+      "binomial": 0.0443957707384557,
+      "universal": 0.034848000000000004
+    },
+    {
+      "deficit": 0.266,
+      "binomial": 0.045191379207910255,
+      "universal": 0.03537800000000001
+    },
+    {
+      "deficit": 0.268,
+      "binomial": 0.045997057345023636,
+      "universal": 0.035912000000000006
+    },
+    {
+      "deficit": 0.27,
+      "binomial": 0.04681293528609304,
+      "universal": 0.03645
+    },
+    {
+      "deficit": 0.272,
+      "binomial": 0.04763914678880264,
+      "universal": 0.036992000000000004
+    },
+    {
+      "deficit": 0.274,
+      "binomial": 0.04847582938500295,
+      "universal": 0.03753800000000001
+    },
+    {
+      "deficit": 0.276,
+      "binomial": 0.0493231245422102,
+      "universal": 0.038088000000000004
+    },
+    {
+      "deficit": 0.278,
+      "binomial": 0.050181177834454194,
+      "universal": 0.03864200000000001
+    },
+    {
+      "deficit": 0.28,
+      "binomial": 0.051050139123162974,
+      "universal": 0.039200000000000006
+    },
+    {
+      "deficit": 0.28200000000000003,
+      "binomial": 0.051930162748830284,
+      "universal": 0.039762000000000006
+    },
+    {
+      "deficit": 0.28400000000000003,
+      "binomial": 0.0528214077342836,
+      "universal": 0.04032800000000001
+    },
+    {
+      "deficit": 0.28600000000000003,
+      "binomial": 0.053724038000442766,
+      "universal": 0.04089800000000001
+    },
+    {
+      "deficit": 0.28800000000000003,
+      "binomial": 0.05463822259554336,
+      "universal": 0.04147200000000001
+    },
+    {
+      "deficit": 0.29000000000000004,
+      "binomial": 0.05556413593889329,
+      "universal": 0.04205000000000001
+    },
+    {
+      "deficit": 0.292,
+      "binomial": 0.05650195808033054,
+      "universal": 0.042631999999999996
+    },
+    {
+      "deficit": 0.294,
+      "binomial": 0.057451874976669724,
+      "universal": 0.04321799999999999
+    },
+    {
+      "deficit": 0.296,
+      "binomial": 0.05841407878654997,
+      "universal": 0.04380799999999999
+    },
+    {
+      "deficit": 0.298,
+      "binomial": 0.05938876818523966,
+      "universal": 0.044402
+    },
+    {
+      "deficit": 0.3,
+      "binomial": 0.060376148701118924,
+      "universal": 0.045
+    },
+    {
+      "deficit": 0.302,
+      "binomial": 0.06137643307573558,
+      "universal": 0.045602
+    },
+    {
+      "deficit": 0.304,
+      "binomial": 0.06238984164953744,
+      "universal": 0.046208
+    },
+    {
+      "deficit": 0.306,
+      "binomial": 0.06341660277561156,
+      "universal": 0.046818
+    },
+    {
+      "deficit": 0.308,
+      "binomial": 0.06445695326401743,
+      "universal": 0.047432
+    },
+    {
+      "deficit": 0.31,
+      "binomial": 0.06551113885959839,
+      "universal": 0.04805
+    },
+    {
+      "deficit": 0.312,
+      "binomial": 0.06657941475648269,
+      "universal": 0.048672
+    },
+    {
+      "deficit": 0.314,
+      "binomial": 0.06766204615286645,
+      "universal": 0.049298
+    },
+    {
+      "deficit": 0.316,
+      "binomial": 0.06875930885009732,
+      "universal": 0.049928
+    },
+    {
+      "deficit": 0.318,
+      "binomial": 0.06987148990057493,
+      "universal": 0.050562
+    },
+    {
+      "deficit": 0.32,
+      "binomial": 0.07099888830954043,
+      "universal": 0.0512
+    },
+    {
+      "deficit": 0.322,
+      "binomial": 0.07214181579647982,
+      "universal": 0.051842000000000006
+    },
+    {
+      "deficit": 0.324,
+      "binomial": 0.07330059762260813,
+      "universal": 0.052488
+    },
+    {
+      "deficit": 0.326,
+      "binomial": 0.07447557349176102,
+      "universal": 0.053138000000000005
+    },
+    {
+      "deficit": 0.328,
+      "binomial": 0.07566709853302281,
+      "universal": 0.053792000000000006
+    },
+    {
+      "deficit": 0.33,
+      "binomial": 0.07687554437457353,
+      "universal": 0.054450000000000005
+    },
+    {
+      "deficit": 0.332,
+      "binomial": 0.07810130031959471,
+      "universal": 0.05511200000000001
+    },
+    {
+      "deficit": 0.334,
+      "binomial": 0.07934477463665182,
+      "universal": 0.05577800000000001
+    },
+    {
+      "deficit": 0.336,
+      "binomial": 0.08060639597883723,
+      "universal": 0.056448000000000005
+    },
+    {
+      "deficit": 0.338,
+      "binomial": 0.08188661494814321,
+      "universal": 0.057122000000000006
+    },
+    {
+      "deficit": 0.34,
+      "binomial": 0.08318590582413446,
+      "universal": 0.05780000000000001
+    },
+    {
+      "deficit": 0.342,
+      "binomial": 0.08450476847907423,
+      "universal": 0.058482000000000006
+    },
+    {
+      "deficit": 0.34400000000000003,
+      "binomial": 0.08584373050534026,
+      "universal": 0.05916800000000001
+    },
+    {
+      "deficit": 0.34600000000000003,
+      "binomial": 0.087203349585392,
+      "universal": 0.05985800000000001
+    },
+    {
+      "deficit": 0.34800000000000003,
+      "binomial": 0.08858421613987194,
+      "universal": 0.06055200000000001
+    },
+    {
+      "deficit": 0.35000000000000003,
+      "binomial": 0.0899869562958848,
+      "universal": 0.06125000000000001
+    },
+    {
+      "deficit": 0.35200000000000004,
+      "binomial": 0.09141223522535848,
+      "universal": 0.061952000000000014
+    },
+    {
+      "deficit": 0.354,
+      "binomial": 0.09286076091303244,
+      "universal": 0.06265799999999999
+    },
+    {
+      "deficit": 0.356,
+      "binomial": 0.09433328842549532,
+      "universal": 0.063368
+    },
+    {
+      "deficit": 0.358,
+      "binomial": 0.09583062476743687,
+      "universal": 0.064082
+    },
+    {
+      "deficit": 0.36,
+      "binomial": 0.09735363442969858,
+      "universal": 0.0648
+    },
+    {
+      "deficit": 0.362,
+      "binomial": 0.09890324575688601,
+      "universal": 0.065522
+    },
+    {
+      "deficit": 0.364,
+      "binomial": 0.10048045829172175,
+      "universal": 0.066248
+    },
+    {
+      "deficit": 0.366,
+      "binomial": 0.10208635129093613,
+      "universal": 0.066978
+    },
+    {
+      "deficit": 0.368,
+      "binomial": 0.10372209365606407,
+      "universal": 0.067712
+    },
+    {
+      "deficit": 0.37,
+      "binomial": 0.10538895558584076,
+      "universal": 0.06845
+    },
+    {
+      "deficit": 0.372,
+      "binomial": 0.10708832234029503,
+      "universal": 0.069192
+    },
+    {
+      "deficit": 0.374,
+      "binomial": 0.1088217106177963,
+      "universal": 0.069938
+    },
+    {
+      "deficit": 0.376,
+      "binomial": 0.11059078819626436,
+      "universal": 0.070688
+    },
+    {
+      "deficit": 0.378,
+      "binomial": 0.11239739769482224,
+      "universal": 0.071442
+    },
+    {
+      "deficit": 0.38,
+      "binomial": 0.11424358559678599,
+      "universal": 0.0722
+    },
+    {
+      "deficit": 0.382,
+      "binomial": 0.11613163807642705,
+      "universal": 0.072962
+    },
+    {
+      "deficit": 0.384,
+      "binomial": 0.118064125748724,
+      "universal": 0.073728
+    },
+    {
+      "deficit": 0.386,
+      "binomial": 0.12004396030666856,
+      "universal": 0.07449800000000001
+    },
+    {
+      "deficit": 0.388,
+      "binomial": 0.12207446727782495,
+      "universal": 0.075272
+    },
+    {
+      "deficit": 0.39,
+      "binomial": 0.12415948107995305,
+      "universal": 0.07605
+    },
+    {
+      "deficit": 0.392,
+      "binomial": 0.12630347163820071,
+      "universal": 0.07683200000000001
+    },
+    {
+      "deficit": 0.394,
+      "binomial": 0.12851171686842602,
+      "universal": 0.077618
+    },
+    {
+      "deficit": 0.396,
+      "binomial": 0.13079054390065398,
+      "universal": 0.078408
+    },
+    {
+      "deficit": 0.398,
+      "binomial": 0.13314767715324133,
+      "universal": 0.07920200000000001
+    },
+    {
+      "deficit": 0.4,
+      "binomial": 0.1355927599585448,
+      "universal": 0.08000000000000002
+    }
+  ],
+  "script_sha256": "2a32454e6c8598bbd805352b3c424af05034a73c75774b87fbc33546d3828e3a"
+}

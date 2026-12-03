@@ -1,0 +1,544 @@
+{
+  "mode": "full",
+  "passed": true,
+  "intervals": {
+    "moment": [
+      -0.49822095,
+      -0.48415658
+    ],
+    "curvature": [
+      0.25440124,
+      0.26153205
+    ],
+    "metric_floor": 0.344367
+  },
+  "paths": [
+    {
+      "parameter": 0.0,
+      "trivial": 0.0,
+      "topological": 0.6241229656190908
+    },
+    {
+      "parameter": 0.01,
+      "trivial": 1.840067257265268e-05,
+      "topological": 0.624136673371664
+    },
+    {
+      "parameter": 0.02,
+      "trivial": 7.360154866359329e-05,
+      "topological": 0.6241777962535786
+    },
+    {
+      "parameter": 0.03,
+      "trivial": 0.0001655992038461341,
+      "topological": 0.6242463331374302
+    },
+    {
+      "parameter": 0.04,
+      "trivial": 0.0002943879322565345,
+      "topological": 0.6243422821442453
+    },
+    {
+      "parameter": 0.05,
+      "trivial": 0.0004599597488634435,
+      "topological": 0.6244656406435335
+    },
+    {
+      "parameter": 0.06,
+      "trivial": 0.0006623043926417896,
+      "topological": 0.6246164052533592
+    },
+    {
+      "parameter": 0.07,
+      "trivial": 0.0009014093306477994,
+      "topological": 0.6247945718404345
+    },
+    {
+      "parameter": 0.08,
+      "trivial": 0.0011772597629908837,
+      "topological": 0.6250001355202324
+    },
+    {
+      "parameter": 0.09,
+      "trivial": 0.001489838628697208,
+      "topological": 0.6252330906571207
+    },
+    {
+      "parameter": 0.1,
+      "trivial": 0.0018391266124588384,
+      "topological": 0.6254934308645169
+    },
+    {
+      "parameter": 0.11,
+      "trivial": 0.0022251021522614513,
+      "topological": 0.6257811490050624
+    },
+    {
+      "parameter": 0.12,
+      "trivial": 0.0026477414478827113,
+      "topological": 0.6260962371908192
+    },
+    {
+      "parameter": 0.13,
+      "trivial": 0.003107018470252523,
+      "topological": 0.6264386867834855
+    },
+    {
+      "parameter": 0.14,
+      "trivial": 0.003602904971665524,
+      "topological": 0.6268084883946327
+    },
+    {
+      "parameter": 0.15,
+      "trivial": 0.004135370496835345,
+      "topological": 0.6272056318859628
+    },
+    {
+      "parameter": 0.16,
+      "trivial": 0.004704382394779326,
+      "topological": 0.6276301063695864
+    },
+    {
+      "parameter": 0.17,
+      "trivial": 0.0053099058315216,
+      "topological": 0.6280819002083212
+    },
+    {
+      "parameter": 0.18,
+      "trivial": 0.005951903803601652,
+      "topological": 0.6285610010160108
+    },
+    {
+      "parameter": 0.19,
+      "trivial": 0.006630337152374778,
+      "topological": 0.6290673956578644
+    },
+    {
+      "parameter": 0.2,
+      "trivial": 0.007345164579090034,
+      "topological": 0.6296010702508175
+    },
+    {
+      "parameter": 0.21,
+      "trivial": 0.008096342660730681,
+      "topological": 0.630162010163911
+    },
+    {
+      "parameter": 0.22,
+      "trivial": 0.008883825866601414,
+      "topological": 0.6307502000186943
+    },
+    {
+      "parameter": 0.23,
+      "trivial": 0.009707566575645976,
+      "topological": 0.6313656236896452
+    },
+    {
+      "parameter": 0.24,
+      "trivial": 0.010567515094478286,
+      "topological": 0.6320082643046129
+    },
+    {
+      "parameter": 0.25,
+      "trivial": 0.011463619676109458,
+      "topological": 0.6326781042452804
+    },
+    {
+      "parameter": 0.26,
+      "trivial": 0.012395826539352678,
+      "topological": 0.6333751251476472
+    },
+    {
+      "parameter": 0.27,
+      "trivial": 0.013364079888887357,
+      "topological": 0.6340993079025332
+    },
+    {
+      "parameter": 0.28,
+      "trivial": 0.014368321935963446,
+      "topological": 0.6348506326561024
+    },
+    {
+      "parameter": 0.29,
+      "trivial": 0.015408492919726426,
+      "topological": 0.6356290788104072
+    },
+    {
+      "parameter": 0.3,
+      "trivial": 0.01648453112914304,
+      "topological": 0.636434625023953
+    },
+    {
+      "parameter": 0.31,
+      "trivial": 0.017596372925507427,
+      "topological": 0.6372672492122835
+    },
+    {
+      "parameter": 0.32,
+      "trivial": 0.018743952765507027,
+      "topological": 0.6381269285485858
+    },
+    {
+      "parameter": 0.33,
+      "trivial": 0.01992720322482735,
+      "topological": 0.6390136394643169
+    },
+    {
+      "parameter": 0.34,
+      "trivial": 0.021146055022274228,
+      "topological": 0.6399273576498489
+    },
+    {
+      "parameter": 0.35000000000000003,
+      "trivial": 0.022400437044392228,
+      "topological": 0.6408680580551361
+    },
+    {
+      "parameter": 0.36,
+      "trivial": 0.023690276370557484,
+      "topological": 0.641835714890402
+    },
+    {
+      "parameter": 0.37,
+      "trivial": 0.025015498298523044,
+      "topological": 0.6428303016268456
+    },
+    {
+      "parameter": 0.38,
+      "trivial": 0.0263760263703948,
+      "topological": 0.6438517909973689
+    },
+    {
+      "parameter": 0.39,
+      "trivial": 0.027771782399015926,
+      "topological": 0.644900154997325
+    },
+    {
+      "parameter": 0.4,
+      "trivial": 0.029202686494737604,
+      "topological": 0.6459753648852851
+    },
+    {
+      "parameter": 0.41000000000000003,
+      "trivial": 0.030668657092553835,
+      "topological": 0.6470773911838271
+    },
+    {
+      "parameter": 0.42,
+      "trivial": 0.032169610979578156,
+      "topological": 0.6482062036803433
+    },
+    {
+      "parameter": 0.43,
+      "trivial": 0.03370546332284012,
+      "topological": 0.649361771427869
+    },
+    {
+      "parameter": 0.44,
+      "trivial": 0.03527612769737922,
+      "topological": 0.6505440627459305
+    },
+    {
+      "parameter": 0.45,
+      "trivial": 0.03688151611461442,
+      "topological": 0.6517530452214142
+    },
+    {
+      "parameter": 0.46,
+      "trivial": 0.03852153905096728,
+      "topological": 0.6529886857094547
+    },
+    {
+      "parameter": 0.47000000000000003,
+      "trivial": 0.040196105476716856,
+      "topological": 0.654250950334344
+    },
+    {
+      "parameter": 0.48,
+      "trivial": 0.0419051228850647,
+      "topological": 0.6555398044904596
+    },
+    {
+      "parameter": 0.49,
+      "trivial": 0.04364849732138873,
+      "topological": 0.6568552128432139
+    },
+    {
+      "parameter": 0.5,
+      "trivial": 0.045426133412664486,
+      "topological": 0.6581971393300224
+    },
+    {
+      "parameter": 0.51,
+      "trivial": 0.04723793439703297,
+      "topological": 0.6595655471612927
+    },
+    {
+      "parameter": 0.52,
+      "trivial": 0.049083802153494394,
+      "topological": 0.6609603988214325
+    },
+    {
+      "parameter": 0.53,
+      "trivial": 0.05096363723170724,
+      "topological": 0.6623816560698794
+    },
+    {
+      "parameter": 0.54,
+      "trivial": 0.052877338881872765,
+      "topological": 0.6638292799421477
+    },
+    {
+      "parameter": 0.55,
+      "trivial": 0.05482480508468496,
+      "topological": 0.6653032307508977
+    },
+    {
+      "parameter": 0.56,
+      "trivial": 0.0568059325813266,
+      "topological": 0.6668034680870235
+    },
+    {
+      "parameter": 0.5700000000000001,
+      "trivial": 0.05882061690349245,
+      "topological": 0.6683299508207606
+    },
+    {
+      "parameter": 0.58,
+      "trivial": 0.06086875240342065,
+      "topological": 0.6698826371028138
+    },
+    {
+      "parameter": 0.59,
+      "trivial": 0.06295023228391437,
+      "topological": 0.6714614843655045
+    },
+    {
+      "parameter": 0.6,
+      "trivial": 0.06506494862833545,
+      "topological": 0.6730664493239372
+    },
+    {
+      "parameter": 0.61,
+      "trivial": 0.06721279243055281,
+      "topological": 0.6746974879771869
+    },
+    {
+      "parameter": 0.62,
+      "trivial": 0.06939365362482865,
+      "topological": 0.6763545556095051
+    },
+    {
+      "parameter": 0.63,
+      "trivial": 0.07160742111562561,
+      "topological": 0.6780376067915455
+    },
+    {
+      "parameter": 0.64,
+      "trivial": 0.07385398280731906,
+      "topological": 0.6797465953816098
+    },
+    {
+      "parameter": 0.65,
+      "trivial": 0.0761332256337986,
+      "topological": 0.6814814745269123
+    },
+    {
+      "parameter": 0.66,
+      "trivial": 0.07844503558794366,
+      "topological": 0.6832421966648653
+    },
+    {
+      "parameter": 0.67,
+      "trivial": 0.08078929775095872,
+      "topological": 0.6850287135243817
+    },
+    {
+      "parameter": 0.68,
+      "trivial": 0.0831658963215533,
+      "topological": 0.6868409761271993
+    },
+    {
+      "parameter": 0.6900000000000001,
+      "trivial": 0.08557471464495381,
+      "topological": 0.6886789347892235
+    },
+    {
+      "parameter": 0.7000000000000001,
+      "trivial": 0.08801563524173325,
+      "topological": 0.690542539121889
+    },
+    {
+      "parameter": 0.71,
+      "trivial": 0.09048853983644642,
+      "topological": 0.6924317380335417
+    },
+    {
+      "parameter": 0.72,
+      "trivial": 0.09299330938605815,
+      "topological": 0.6943464797308394
+    },
+    {
+      "parameter": 0.73,
+      "trivial": 0.09552982410815292,
+      "topological": 0.6962867117201708
+    },
+    {
+      "parameter": 0.74,
+      "trivial": 0.09809796350891448,
+      "topological": 0.698252380809096
+    },
+    {
+      "parameter": 0.75,
+      "trivial": 0.1006976064108647,
+      "topological": 0.700243433107804
+    },
+    {
+      "parameter": 0.76,
+      "trivial": 0.10332863098035128,
+      "topological": 0.7022598140305902
+    },
+    {
+      "parameter": 0.77,
+      "trivial": 0.10599091475477464,
+      "topological": 0.7043014682973531
+    },
+    {
+      "parameter": 0.78,
+      "trivial": 0.10868433466954455,
+      "topological": 0.7063683399351096
+    },
+    {
+      "parameter": 0.79,
+      "trivial": 0.11140876708475761,
+      "topological": 0.7084603722795297
+    },
+    {
+      "parameter": 0.8,
+      "trivial": 0.11416408781158716,
+      "topological": 0.7105775079764899
+    },
+    {
+      "parameter": 0.81,
+      "trivial": 0.1169501721383781,
+      "topological": 0.7127196889836455
+    },
+    {
+      "parameter": 0.8200000000000001,
+      "trivial": 0.11976689485643859,
+      "topological": 0.7148868565720222
+    },
+    {
+      "parameter": 0.8300000000000001,
+      "trivial": 0.12261413028552189,
+      "topological": 0.7170789513276258
+    },
+    {
+      "parameter": 0.84,
+      "trivial": 0.1254917522989921,
+      "topological": 0.7192959131530712
+    },
+    {
+      "parameter": 0.85,
+      "trivial": 0.1283996343486673,
+      "topological": 0.7215376812692301
+    },
+    {
+      "parameter": 0.86,
+      "trivial": 0.13133764948933446,
+      "topological": 0.7238041942168972
+    },
+    {
+      "parameter": 0.87,
+      "trivial": 0.13430567040293115,
+      "topological": 0.7260953898584751
+    },
+    {
+      "parameter": 0.88,
+      "trivial": 0.13730356942238914,
+      "topological": 0.7284112053796779
+    },
+    {
+      "parameter": 0.89,
+      "trivial": 0.14033121855513542,
+      "topological": 0.7307515772912532
+    },
+    {
+      "parameter": 0.9,
+      "trivial": 0.1433884895062466,
+      "topological": 0.7331164414307229
+    },
+    {
+      "parameter": 0.91,
+      "trivial": 0.14647525370125333,
+      "topological": 0.735505732964142
+    },
+    {
+      "parameter": 0.92,
+      "trivial": 0.14959138230859131,
+      "topological": 0.737919386387876
+    },
+    {
+      "parameter": 0.93,
+      "trivial": 0.1527367462616961,
+      "topological": 0.7403573355303974
+    },
+    {
+      "parameter": 0.9400000000000001,
+      "trivial": 0.1559112162807394,
+      "topological": 0.7428195135540986
+    },
+    {
+      "parameter": 0.9500000000000001,
+      "trivial": 0.15911466289400422,
+      "topological": 0.7453058529571254
+    },
+    {
+      "parameter": 0.96,
+      "trivial": 0.16234695645889818,
+      "topological": 0.7478162855752272
+    },
+    {
+      "parameter": 0.97,
+      "trivial": 0.16560796718260185,
+      "topological": 0.7503507425836256
+    },
+    {
+      "parameter": 0.98,
+      "trivial": 0.16889756514235282,
+      "topological": 0.7529091544989013
+    },
+    {
+      "parameter": 0.99,
+      "trivial": 0.17221562030536341,
+      "topological": 0.7554914511808996
+    },
+    {
+      "parameter": 1.0,
+      "trivial": 0.175562002548372,
+      "topological": 0.758097561834652
+    }
+  ],
+  "renyi": {
+    "cells": 4,
+    "modes": 8,
+    "threshold": -1.0,
+    "deficit": 0.7320508075688774,
+    "weight": 3.0,
+    "m2": 1.8889232176817017,
+    "floor": 0.028398829198926,
+    "fraction": 0.015034401045575706,
+    "twists": [
+      3.141592653589793,
+      3.141592653589793
+    ]
+  },
+  "circuit": {
+    "side": 512,
+    "bits": 42,
+    "rotations_per_cell": 114.0,
+    "t_per_cell": 268128.0,
+    "phase_readings": 71,
+    "deficit_floor": 0.6200445688943763
+  }
+}

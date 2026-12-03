@@ -1,0 +1,2468 @@
+{
+  "checked_utc": "2026-12-03T02:58:13.237579+00:00",
+  "main_keys": [
+    "abrams",
+    "lintong",
+    "lee",
+    "cafqa",
+    "toric",
+    "vardhan",
+    "leone",
+    "collura",
+    "ellison",
+    "korbany",
+    "zhang",
+    "bravyi",
+    "beverland",
+    "coble",
+    "aradenergy",
+    "anshuenergy",
+    "modkim",
+    "niu",
+    "halltorus",
+    "hallstate",
+    "haah",
+    "commhall",
+    "thermalhall",
+    "sharpe",
+    "serlin",
+    "gong",
+    "heshengchen",
+    "sun",
+    "herasymenko",
+    "jahn",
+    "brouder",
+    "onishi",
+    "ozawa",
+    "qi",
+    "giuliani",
+    "jian",
+    "kitaevspin",
+    "lamma",
+    "stripy"
+  ],
+  "supplement_keys": [
+    "haah",
+    "mirror",
+    "commhall",
+    "thermalhall",
+    "vardhan",
+    "hallstate",
+    "modkim",
+    "modrobust",
+    "weiliu",
+    "aradenergy",
+    "anshuenergy",
+    "bravyifidelity",
+    "kitaevspin",
+    "stripy",
+    "ion",
+    "parkmoon",
+    "sun",
+    "liu",
+    "herasymenko",
+    "qi",
+    "giuliani",
+    "haldane",
+    "soluyanov",
+    "piani",
+    "bravyi",
+    "derby",
+    "beverland",
+    "niu",
+    "budich",
+    "jiang",
+    "kivlichan",
+    "hamming",
+    "gidney",
+    "dawson",
+    "zieglerbulk",
+    "ziegler",
+    "fukui",
+    "howard",
+    "seddon",
+    "jian",
+    "bellissard"
+  ],
+  "records": {
+    "haah": {
+      "identifier": "10.1063/5.0021068",
+      "title": "Classification of translation invariant topological Pauli stabilizer codes for prime dimensional qudits on two-dimensional lattices",
+      "authors": [
+        {
+          "given": "Jeongwan",
+          "family": "Haah"
+        }
+      ],
+      "cited_year": 2021,
+      "dates": {
+        "published-print": [
+          2021,
+          1,
+          1
+        ],
+        "published-online": [
+          2021,
+          1,
+          5
+        ],
+        "published": [
+          2021,
+          1,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1063/5.0021068",
+      "journal": "Journal of Mathematical Physics",
+      "volume": "62",
+      "pages": null,
+      "article_number": "012201",
+      "publisher_url": "https://pubs.aip.org/jmp/article/62/1/012201/388788/Classification-of-translation-invariant"
+    },
+    "mirror": {
+      "identifier": "2606.20472",
+      "source": "https://arxiv.org/abs/2606.20472",
+      "title": "Many-body chirality of topological stabilizer states",
+      "authors": [
+        "Ellison, Tyler D.",
+        "Lee, Dongjin",
+        "Li, Zhi",
+        "Moharramipour, Amin",
+        "Panahi, Yasamin",
+        "Yoshida, Beni"
+      ],
+      "cited_year": 2026,
+      "submission_date": "2026/06/18",
+      "journal_reference": [],
+      "doi": []
+    },
+    "commhall": {
+      "identifier": "10.1007/s00220-019-03444-1",
+      "title": "Local Commuting Projector Hamiltonians and the Quantum Hall Effect",
+      "authors": [
+        {
+          "given": "Anton",
+          "family": "Kapustin"
+        },
+        {
+          "given": "Lukasz",
+          "family": "Fidkowski"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-print": [
+          2020,
+          1
+        ],
+        "published-online": [
+          2019,
+          5,
+          9
+        ],
+        "published": [
+          2019,
+          5,
+          9
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1007/s00220-019-03444-1",
+      "journal": "Communications in Mathematical Physics",
+      "volume": "373",
+      "pages": "763-769",
+      "article_number": null,
+      "publisher_url": "http://link.springer.com/10.1007/s00220-019-03444-1"
+    },
+    "thermalhall": {
+      "identifier": "10.1103/PhysRevB.101.045137",
+      "title": "Thermal Hall conductance and a relative topological invariant of gapped two-dimensional systems",
+      "authors": [
+        {
+          "given": "Anton",
+          "family": "Kapustin"
+        },
+        {
+          "given": "Lev",
+          "family": "Spodyneiko"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-online": [
+          2020,
+          1,
+          31
+        ],
+        "published": [
+          2020,
+          1,
+          31
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.101.045137",
+      "journal": "Physical Review B",
+      "volume": "101",
+      "pages": null,
+      "article_number": "045137",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.101.045137"
+    },
+    "vardhan": {
+      "identifier": "10.21468/SciPostPhys.20.3.066",
+      "title": "Chirality, magic, and quantum correlations in multipartite quantum states",
+      "authors": [
+        {
+          "given": "Shreya",
+          "family": "Vardhan"
+        },
+        {
+          "given": "Bowen",
+          "family": "Shi"
+        },
+        {
+          "given": "Isaac H.",
+          "family": "Kim"
+        },
+        {
+          "given": "Yijian",
+          "family": "Zou"
+        }
+      ],
+      "cited_year": 2026,
+      "dates": {
+        "published-online": [
+          2026,
+          3,
+          2
+        ],
+        "published": [
+          2026,
+          3,
+          2
+        ],
+        "accepted": [
+          2026,
+          2,
+          5
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.21468/SciPostPhys.20.3.066",
+      "journal": "SciPost Physics",
+      "volume": "20",
+      "pages": null,
+      "article_number": "066",
+      "publisher_url": "https://scipost.org/10.21468/SciPostPhys.20.3.066"
+    },
+    "hallstate": {
+      "identifier": "10.1063/5.0022944",
+      "title": "Hall conductance and the statistics of flux insertions in gapped interacting lattice systems",
+      "authors": [
+        {
+          "given": "Anton",
+          "family": "Kapustin"
+        },
+        {
+          "given": "Nikita",
+          "family": "Sopenko"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-print": [
+          2020,
+          10,
+          1
+        ],
+        "published-online": [
+          2020,
+          10,
+          1
+        ],
+        "published": [
+          2020,
+          10,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1063/5.0022944",
+      "journal": "Journal of Mathematical Physics",
+      "volume": "61",
+      "pages": null,
+      "article_number": "101901",
+      "publisher_url": "https://pubs.aip.org/jmp/article/61/10/101901/619582/Hall-conductance-and-the-statistics-of-flux"
+    },
+    "modkim": {
+      "identifier": "10.1103/PhysRevLett.128.176402",
+      "title": "Chiral Central Charge from a Single Bulk Wave Function",
+      "authors": [
+        {
+          "given": "Isaac H.",
+          "family": "Kim"
+        },
+        {
+          "given": "Bowen",
+          "family": "Shi"
+        },
+        {
+          "given": "Kohtaro",
+          "family": "Kato"
+        },
+        {
+          "given": "Victor V.",
+          "family": "Albert"
+        }
+      ],
+      "cited_year": 2022,
+      "dates": {
+        "published-online": [
+          2022,
+          4,
+          28
+        ],
+        "published": [
+          2022,
+          4,
+          28
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.128.176402",
+      "journal": "Physical Review Letters",
+      "volume": "128",
+      "pages": null,
+      "article_number": "176402",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.128.176402"
+    },
+    "modrobust": {
+      "identifier": "2609.09019",
+      "source": "https://arxiv.org/abs/2609.09019",
+      "title": "Modular commutator as a robust topological invariant and approximate Markovianity",
+      "authors": [
+        "Yang, Tai Hsuan"
+      ],
+      "cited_year": 2026,
+      "submission_date": "2026/09/08",
+      "journal_reference": [],
+      "doi": []
+    },
+    "weiliu": {
+      "identifier": "2503.04566",
+      "source": "https://arxiv.org/abs/2503.04566",
+      "title": "Long-range nonstabilizerness and quantum codes, phases, and complexity",
+      "authors": [
+        "Wei, Fuchuan",
+        "Liu, Zi-Wen"
+      ],
+      "cited_year": 2025,
+      "submission_date": "2025/03/06",
+      "journal_reference": [],
+      "doi": []
+    },
+    "aradenergy": {
+      "identifier": "10.1088/1742-5468/2016/03/033301",
+      "title": "Connecting global and local energy distributions in quantum spin models on a lattice",
+      "authors": [
+        {
+          "given": "Itai",
+          "family": "Arad"
+        },
+        {
+          "given": "Tomotaka",
+          "family": "Kuwahara"
+        },
+        {
+          "given": "Zeph",
+          "family": "Landau"
+        }
+      ],
+      "cited_year": 2016,
+      "dates": {
+        "published-online": [
+          2016,
+          3,
+          2
+        ],
+        "published": [
+          2016,
+          3,
+          2
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1088/1742-5468/2016/03/033301",
+      "journal": "Journal of Statistical Mechanics: Theory and Experiment",
+      "volume": "2016",
+      "pages": "033301",
+      "article_number": null,
+      "publisher_url": "https://iopscience.iop.org/article/10.1088/1742-5468/2016/03/033301"
+    },
+    "anshuenergy": {
+      "identifier": "10.1088/1367-2630/18/8/083011",
+      "title": "Concentration bounds for quantum states with finite correlation length on quantum spin lattice systems",
+      "authors": [
+        {
+          "given": "Anurag",
+          "family": "Anshu"
+        }
+      ],
+      "cited_year": 2016,
+      "dates": {
+        "published-online": [
+          2016,
+          8,
+          8
+        ],
+        "published": [
+          2016,
+          8,
+          8
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1088/1367-2630/18/8/083011",
+      "journal": "New Journal of Physics",
+      "volume": "18",
+      "pages": "083011",
+      "article_number": null,
+      "publisher_url": "https://iopscience.iop.org/article/10.1088/1367-2630/18/8/083011"
+    },
+    "bravyifidelity": {
+      "identifier": "10.22331/q-2019-09-02-181",
+      "title": "Simulation of quantum circuits by low-rank stabilizer decompositions",
+      "authors": [
+        {
+          "given": "Sergey",
+          "family": "Bravyi"
+        },
+        {
+          "given": "Dan",
+          "family": "Browne"
+        },
+        {
+          "given": "Padraic",
+          "family": "Calpin"
+        },
+        {
+          "given": "Earl",
+          "family": "Campbell"
+        },
+        {
+          "given": "David",
+          "family": "Gosset"
+        },
+        {
+          "given": "Mark",
+          "family": "Howard"
+        }
+      ],
+      "cited_year": 2019,
+      "dates": {
+        "published-online": [
+          2019,
+          9,
+          2
+        ],
+        "published": [
+          2019,
+          9,
+          2
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2019-09-02-181",
+      "journal": "Quantum",
+      "volume": "3",
+      "pages": "181",
+      "article_number": "181",
+      "publisher_url": "https://quantum-journal.org/papers/q-2019-09-02-181/"
+    },
+    "kitaevspin": {
+      "identifier": "10.1016/j.aop.2005.10.005",
+      "title": "Anyons in an exactly solved model and beyond",
+      "authors": [
+        {
+          "given": "Alexei",
+          "family": "Kitaev"
+        }
+      ],
+      "cited_year": 2006,
+      "dates": {
+        "published-print": [
+          2006,
+          1
+        ],
+        "published": [
+          2006,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1016/j.aop.2005.10.005",
+      "journal": "Annals of Physics",
+      "volume": "321",
+      "pages": "2-111",
+      "article_number": null,
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0003491605002381"
+    },
+    "stripy": {
+      "identifier": "10.1103/PhysRevLett.105.027204",
+      "title": "Kitaev-Heisenberg Model on a Honeycomb Lattice: Possible Exotic Phases in Iridium Oxides<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:msub><mml:mi>A</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi>IrO</mml:mi><mml:mn>3</mml:mn></mml:msub></mml:math>",
+      "authors": [
+        {
+          "given": "Jiří",
+          "family": "Chaloupka"
+        },
+        {
+          "given": "George",
+          "family": "Jackeli"
+        },
+        {
+          "given": "Giniyat",
+          "family": "Khaliullin"
+        }
+      ],
+      "cited_year": 2010,
+      "dates": {
+        "published-online": [
+          2010,
+          7,
+          9
+        ],
+        "published": [
+          2010,
+          7,
+          9
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.105.027204",
+      "journal": "Physical Review Letters",
+      "volume": "105",
+      "pages": null,
+      "article_number": "027204",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.105.027204"
+    },
+    "ion": {
+      "identifier": "10.1103/wj7x-kwdg",
+      "title": "Probing chiral topological order of the Kitaev honeycomb on a trapped ion processor",
+      "authors": [
+        {
+          "given": "Ammar",
+          "family": "Ali"
+        },
+        {
+          "given": "Joe",
+          "family": "Gibbs"
+        },
+        {
+          "given": "Keerthi",
+          "family": "Kumaran"
+        },
+        {
+          "given": "Varadharajan",
+          "family": "Muruganandam"
+        },
+        {
+          "given": "Bo",
+          "family": "Xiao"
+        },
+        {
+          "given": "Paul",
+          "family": "Kairys"
+        },
+        {
+          "given": "Gábor B.",
+          "family": "Halász"
+        },
+        {
+          "given": "Arnab",
+          "family": "Banerjee"
+        },
+        {
+          "given": "Phillip C.",
+          "family": "Lotshaw"
+        }
+      ],
+      "cited_year": 2026,
+      "dates": {
+        "published-online": [
+          2026,
+          10,
+          20
+        ],
+        "published": [
+          2026,
+          10,
+          20
+        ],
+        "accepted": [
+          2026,
+          10,
+          20
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/wj7x-kwdg",
+      "journal": "PRX Quantum",
+      "volume": null,
+      "pages": null,
+      "article_number": null,
+      "publisher_url": "https://link.aps.org/doi/10.1103/wj7x-kwdg"
+    },
+    "parkmoon": {
+      "identifier": "10.1103/ybft-6cb4",
+      "title": "Digital quantum simulation of the Kitaev quantum spin liquid",
+      "authors": [
+        {
+          "given": "Seongjun",
+          "family": "Park"
+        },
+        {
+          "given": "Eun-Gook",
+          "family": "Moon"
+        }
+      ],
+      "cited_year": 2025,
+      "dates": {
+        "published-online": [
+          2025,
+          11,
+          19
+        ],
+        "published": [
+          2025,
+          11,
+          19
+        ],
+        "accepted": [
+          2025,
+          9,
+          15
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/ybft-6cb4",
+      "journal": "Physical Review B",
+      "volume": "112",
+      "pages": null,
+      "article_number": "205123",
+      "publisher_url": "https://link.aps.org/doi/10.1103/ybft-6cb4"
+    },
+    "sun": {
+      "identifier": "10.22331/q-2025-06-24-1782",
+      "title": "Stabilizer ground states for simulating quantum many-body physics: theory, algorithms, and applications",
+      "authors": [
+        {
+          "given": "Jiace",
+          "family": "Sun"
+        },
+        {
+          "given": "Lixue",
+          "family": "Cheng"
+        },
+        {
+          "given": "Shi-Xin",
+          "family": "Zhang"
+        }
+      ],
+      "cited_year": 2025,
+      "dates": {
+        "published-online": [
+          2025,
+          6,
+          24
+        ],
+        "published": [
+          2025,
+          6,
+          24
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2025-06-24-1782",
+      "journal": "Quantum",
+      "volume": "9",
+      "pages": "1782",
+      "article_number": "1782",
+      "publisher_url": "https://quantum-journal.org/papers/q-2025-06-24-1782/"
+    },
+    "liu": {
+      "identifier": "2607.26154",
+      "source": "https://arxiv.org/abs/2607.26154",
+      "title": "Graph Theoretic Approach to Quantum Nonstabilizerness",
+      "authors": [
+        "Liu, Yingjian",
+        "Gasull, Albert",
+        "Hu, Mengyao",
+        "Zhang, Ruiyun",
+        "Baccari, Flavio",
+        "Tura, Jordi"
+      ],
+      "cited_year": 2026,
+      "submission_date": "2026/07/28",
+      "journal_reference": [],
+      "doi": []
+    },
+    "herasymenko": {
+      "identifier": "10.22331/q-2023-08-10-1081",
+      "title": "Optimizing sparse fermionic Hamiltonians",
+      "authors": [
+        {
+          "given": "Yaroslav",
+          "family": "Herasymenko"
+        },
+        {
+          "given": "Maarten",
+          "family": "Stroeks"
+        },
+        {
+          "given": "Jonas",
+          "family": "Helsen"
+        },
+        {
+          "given": "Barbara",
+          "family": "Terhal"
+        }
+      ],
+      "cited_year": 2023,
+      "dates": {
+        "published-online": [
+          2023,
+          8,
+          10
+        ],
+        "published": [
+          2023,
+          8,
+          10
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2023-08-10-1081",
+      "journal": "Quantum",
+      "volume": "7",
+      "pages": "1081",
+      "article_number": "1081",
+      "publisher_url": "https://quantum-journal.org/papers/q-2023-08-10-1081/"
+    },
+    "qi": {
+      "identifier": "10.1103/PhysRevB.74.085308",
+      "title": "Topological quantization of the spin Hall effect in two-dimensional paramagnetic semiconductors",
+      "authors": [
+        {
+          "given": "Xiao-Liang",
+          "family": "Qi"
+        },
+        {
+          "given": "Yong-Shi",
+          "family": "Wu"
+        },
+        {
+          "given": "Shou-Cheng",
+          "family": "Zhang"
+        }
+      ],
+      "cited_year": 2006,
+      "dates": {
+        "published-online": [
+          2006,
+          8,
+          10
+        ],
+        "published": [
+          2006,
+          8,
+          10
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.74.085308",
+      "journal": "Physical Review B",
+      "volume": "74",
+      "pages": null,
+      "article_number": "085308",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.74.085308"
+    },
+    "giuliani": {
+      "identifier": "10.1007/s00220-016-2714-8",
+      "title": "Universality of the Hall Conductivity in Interacting Electron Systems",
+      "authors": [
+        {
+          "given": "Alessandro",
+          "family": "Giuliani"
+        },
+        {
+          "given": "Vieri",
+          "family": "Mastropietro"
+        },
+        {
+          "given": "Marcello",
+          "family": "Porta"
+        }
+      ],
+      "cited_year": 2017,
+      "dates": {
+        "published-print": [
+          2017,
+          2
+        ],
+        "published-online": [
+          2016,
+          8,
+          4
+        ],
+        "published": [
+          2016,
+          8,
+          4
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1007/s00220-016-2714-8",
+      "journal": "Communications in Mathematical Physics",
+      "volume": "349",
+      "pages": "1107-1161",
+      "article_number": null,
+      "publisher_url": "http://link.springer.com/10.1007/s00220-016-2714-8"
+    },
+    "haldane": {
+      "identifier": "10.1103/PhysRevLett.61.2015",
+      "title": "Model for a Quantum Hall Effect without Landau Levels: Condensed-Matter Realization of the \"Parity Anomaly\"",
+      "authors": [
+        {
+          "given": "F. D. M.",
+          "family": "Haldane"
+        }
+      ],
+      "cited_year": 1988,
+      "dates": {
+        "published-online": [
+          1988,
+          10,
+          31
+        ],
+        "published": [
+          1988,
+          10,
+          31
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.61.2015",
+      "journal": "Physical Review Letters",
+      "volume": "61",
+      "pages": "2015-2018",
+      "article_number": null,
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.61.2015"
+    },
+    "soluyanov": {
+      "identifier": "10.1103/PhysRevB.83.035108",
+      "title": "Wannier representation of\n                    <mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">\n                      <mml:mrow>\n                        <mml:msub>\n                          <mml:mi mathvariant=\"double-struck\">Z</mml:mi>\n                          <mml:mrow>\n                            <mml:mn>2</mml:mn>\n                          </mml:mrow>\n                        </mml:msub>\n                      </mml:mrow>\n                    </mml:math>\n                    topological insulators",
+      "authors": [
+        {
+          "given": "Alexey A.",
+          "family": "Soluyanov"
+        },
+        {
+          "given": "David",
+          "family": "Vanderbilt"
+        }
+      ],
+      "cited_year": 2011,
+      "dates": {
+        "published-online": [
+          2011,
+          1,
+          13
+        ],
+        "published": [
+          2011,
+          1,
+          13
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.83.035108",
+      "journal": "Physical Review B",
+      "volume": "83",
+      "pages": null,
+      "article_number": "035108",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.83.035108"
+    },
+    "piani": {
+      "identifier": "10.1103/PhysRevLett.103.160504",
+      "title": "Relative Entropy of Entanglement and Restricted Measurements",
+      "authors": [
+        {
+          "given": "M.",
+          "family": "Piani"
+        }
+      ],
+      "cited_year": 2009,
+      "dates": {
+        "published-online": [
+          2009,
+          10,
+          14
+        ],
+        "published": [
+          2009,
+          10,
+          14
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.103.160504",
+      "journal": "Physical Review Letters",
+      "volume": "103",
+      "pages": null,
+      "article_number": "160504",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.103.160504"
+    },
+    "bravyi": {
+      "identifier": "10.1103/PhysRevA.71.022316",
+      "title": "Universal quantum computation with ideal Clifford gates and noisy ancillas",
+      "authors": [
+        {
+          "given": "Sergey",
+          "family": "Bravyi"
+        },
+        {
+          "given": "Alexei",
+          "family": "Kitaev"
+        }
+      ],
+      "cited_year": 2005,
+      "dates": {
+        "published-online": [
+          2005,
+          2,
+          22
+        ],
+        "published": [
+          2005,
+          2,
+          22
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevA.71.022316",
+      "journal": "Physical Review A",
+      "volume": "71",
+      "pages": null,
+      "article_number": "022316",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevA.71.022316"
+    },
+    "derby": {
+      "identifier": "10.1103/PhysRevB.104.035118",
+      "title": "Compact fermion to qubit mappings",
+      "authors": [
+        {
+          "given": "Charles",
+          "family": "Derby"
+        },
+        {
+          "given": "Joel",
+          "family": "Klassen"
+        },
+        {
+          "given": "Johannes",
+          "family": "Bausch"
+        },
+        {
+          "given": "Toby",
+          "family": "Cubitt"
+        }
+      ],
+      "cited_year": 2021,
+      "dates": {
+        "published-online": [
+          2021,
+          7,
+          8
+        ],
+        "published": [
+          2021,
+          7,
+          8
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.104.035118",
+      "journal": "Physical Review B",
+      "volume": "104",
+      "pages": null,
+      "article_number": "035118",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.104.035118"
+    },
+    "beverland": {
+      "identifier": "10.1088/2058-9565/ab8963",
+      "title": "Lower bounds on the non-Clifford resources for quantum computations",
+      "authors": [
+        {
+          "given": "Michael",
+          "family": "Beverland"
+        },
+        {
+          "given": "Earl",
+          "family": "Campbell"
+        },
+        {
+          "given": "Mark",
+          "family": "Howard"
+        },
+        {
+          "given": "Vadym",
+          "family": "Kliuchnikov"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-print": [
+          2020,
+          7,
+          1
+        ],
+        "published-online": [
+          2020,
+          5,
+          28
+        ],
+        "published": [
+          2020,
+          5,
+          28
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1088/2058-9565/ab8963",
+      "journal": "Quantum Science and Technology",
+      "volume": "5",
+      "pages": "035009",
+      "article_number": null,
+      "publisher_url": "https://iopscience.iop.org/article/10.1088/2058-9565/ab8963"
+    },
+    "niu": {
+      "identifier": "10.1103/PhysRevB.31.3372",
+      "title": "Quantized Hall conductance as a topological invariant",
+      "authors": [
+        {
+          "given": "Qian",
+          "family": "Niu"
+        },
+        {
+          "given": "D. J.",
+          "family": "Thouless"
+        },
+        {
+          "given": "Yong-Shi",
+          "family": "Wu"
+        }
+      ],
+      "cited_year": 1985,
+      "dates": {
+        "published-online": [
+          1985,
+          3,
+          15
+        ],
+        "published": [
+          1985,
+          3,
+          15
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.31.3372",
+      "journal": "Physical Review B",
+      "volume": "31",
+      "pages": "3372-3377",
+      "article_number": null,
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.31.3372"
+    },
+    "budich": {
+      "identifier": "10.1103/PhysRevB.91.165140",
+      "title": "Topology of density matrices",
+      "authors": [
+        {
+          "given": "Jan Carl",
+          "family": "Budich"
+        },
+        {
+          "given": "Sebastian",
+          "family": "Diehl"
+        }
+      ],
+      "cited_year": 2015,
+      "dates": {
+        "published-online": [
+          2015,
+          4,
+          30
+        ],
+        "published": [
+          2015,
+          4,
+          30
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.91.165140",
+      "journal": "Physical Review B",
+      "volume": "91",
+      "pages": null,
+      "article_number": "165140",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.91.165140"
+    },
+    "jiang": {
+      "identifier": "10.1103/PhysRevApplied.9.044036",
+      "title": "Quantum Algorithms to Simulate Many-Body Physics of Correlated Fermions",
+      "authors": [
+        {
+          "given": "Zhang",
+          "family": "Jiang"
+        },
+        {
+          "given": "Kevin J.",
+          "family": "Sung"
+        },
+        {
+          "given": "Kostyantyn",
+          "family": "Kechedzhi"
+        },
+        {
+          "given": "Vadim N.",
+          "family": "Smelyanskiy"
+        },
+        {
+          "given": "Sergio",
+          "family": "Boixo"
+        }
+      ],
+      "cited_year": 2018,
+      "dates": {
+        "published-online": [
+          2018,
+          4,
+          26
+        ],
+        "published": [
+          2018,
+          4,
+          26
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevApplied.9.044036",
+      "journal": "Physical Review Applied",
+      "volume": "9",
+      "pages": null,
+      "article_number": "044036",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevApplied.9.044036"
+    },
+    "kivlichan": {
+      "identifier": "10.1103/PhysRevLett.120.110501",
+      "title": "Quantum Simulation of Electronic Structure with Linear Depth and Connectivity",
+      "authors": [
+        {
+          "given": "Ian D.",
+          "family": "Kivlichan"
+        },
+        {
+          "given": "Jarrod",
+          "family": "McClean"
+        },
+        {
+          "given": "Nathan",
+          "family": "Wiebe"
+        },
+        {
+          "given": "Craig",
+          "family": "Gidney"
+        },
+        {
+          "given": "Alán",
+          "family": "Aspuru-Guzik"
+        },
+        {
+          "given": "Garnet Kin-Lic",
+          "family": "Chan"
+        },
+        {
+          "given": "Ryan",
+          "family": "Babbush"
+        }
+      ],
+      "cited_year": 2018,
+      "dates": {
+        "published-online": [
+          2018,
+          3,
+          13
+        ],
+        "published": [
+          2018,
+          3,
+          13
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.120.110501",
+      "journal": "Physical Review Letters",
+      "volume": "120",
+      "pages": null,
+      "article_number": "110501",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.120.110501"
+    },
+    "hamming": {
+      "identifier": "10.22331/q-2020-07-16-296",
+      "title": "Improved Fault-Tolerant Quantum Simulation of Condensed-Phase Correlated Electrons via Trotterization",
+      "authors": [
+        {
+          "given": "Ian D.",
+          "family": "Kivlichan"
+        },
+        {
+          "given": "Craig",
+          "family": "Gidney"
+        },
+        {
+          "given": "Dominic W.",
+          "family": "Berry"
+        },
+        {
+          "given": "Nathan",
+          "family": "Wiebe"
+        },
+        {
+          "given": "Jarrod",
+          "family": "McClean"
+        },
+        {
+          "given": "Wei",
+          "family": "Sun"
+        },
+        {
+          "given": "Zhang",
+          "family": "Jiang"
+        },
+        {
+          "given": "Nicholas",
+          "family": "Rubin"
+        },
+        {
+          "given": "Austin",
+          "family": "Fowler"
+        },
+        {
+          "given": "Alán",
+          "family": "Aspuru-Guzik"
+        },
+        {
+          "given": "Hartmut",
+          "family": "Neven"
+        },
+        {
+          "given": "Ryan",
+          "family": "Babbush"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-online": [
+          2020,
+          7,
+          16
+        ],
+        "published": [
+          2020,
+          7,
+          16
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2020-07-16-296",
+      "journal": "Quantum",
+      "volume": "4",
+      "pages": "296",
+      "article_number": "296",
+      "publisher_url": "https://quantum-journal.org/papers/q-2020-07-16-296/"
+    },
+    "gidney": {
+      "identifier": "10.22331/q-2018-06-18-74",
+      "title": "Halving the cost of quantum addition",
+      "authors": [
+        {
+          "given": "Craig",
+          "family": "Gidney"
+        }
+      ],
+      "cited_year": 2018,
+      "dates": {
+        "published-online": [
+          2018,
+          6,
+          18
+        ],
+        "published": [
+          2018,
+          6,
+          18
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2018-06-18-74",
+      "journal": "Quantum",
+      "volume": "2",
+      "pages": "74",
+      "article_number": "74",
+      "publisher_url": "https://quantum-journal.org/papers/q-2018-06-18-74/"
+    },
+    "dawson": {
+      "identifier": "10.26421/QIC6.1-6",
+      "title": "The Solovay-Kitaev algorithm",
+      "authors": [
+        {
+          "given": "C.M.",
+          "family": "Dawson"
+        },
+        {
+          "given": "M.A.",
+          "family": "Nielsen"
+        }
+      ],
+      "cited_year": 2006,
+      "dates": {
+        "published-print": [
+          2006,
+          1
+        ],
+        "published-online": [
+          2006,
+          1
+        ],
+        "published": [
+          2006,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.26421/QIC6.1-6",
+      "journal": "Quantum Information and Computation",
+      "volume": "6",
+      "pages": "81-95",
+      "article_number": null,
+      "publisher_url": "http://www.rintonpress.com/journals/doi/QIC6.1-6.html"
+    },
+    "zieglerbulk": {
+      "identifier": "10.1016/j.aop.2022.168763",
+      "title": "Large-<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\" id=\"d1e2875\" altimg=\"si671.svg\"><mml:mi>N</mml:mi></mml:math> Chern insulators: Lattice field theory and quantum simulation approaches to correlation effects in the quantum anomalous Hall effect",
+      "authors": [
+        {
+          "given": "L.",
+          "family": "Ziegler"
+        },
+        {
+          "given": "E.",
+          "family": "Tirrito"
+        },
+        {
+          "given": "M.",
+          "family": "Lewenstein"
+        },
+        {
+          "given": "S.",
+          "family": "Hands"
+        },
+        {
+          "given": "A.",
+          "family": "Bermudez"
+        }
+      ],
+      "cited_year": 2022,
+      "dates": {
+        "published-print": [
+          2022,
+          4
+        ],
+        "published": [
+          2022,
+          4
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1016/j.aop.2022.168763",
+      "journal": "Annals of Physics",
+      "volume": "439",
+      "pages": "168763",
+      "article_number": "168763",
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0003491622000057"
+    },
+    "ziegler": {
+      "identifier": "10.1103/PhysRevResearch.4.L042012",
+      "title": "Correlated Chern insulators in two-dimensional Raman lattices: A cold-atom regularization of strongly coupled four-Fermi field theories",
+      "authors": [
+        {
+          "given": "L.",
+          "family": "Ziegler"
+        },
+        {
+          "given": "E.",
+          "family": "Tirrito"
+        },
+        {
+          "given": "M.",
+          "family": "Lewenstein"
+        },
+        {
+          "given": "S.",
+          "family": "Hands"
+        },
+        {
+          "given": "A.",
+          "family": "Bermudez"
+        }
+      ],
+      "cited_year": 2022,
+      "dates": {
+        "published-online": [
+          2022,
+          10,
+          20
+        ],
+        "published": [
+          2022,
+          10,
+          20
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevResearch.4.L042012",
+      "journal": "Physical Review Research",
+      "volume": "4",
+      "pages": null,
+      "article_number": "L042012",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevResearch.4.L042012"
+    },
+    "fukui": {
+      "identifier": "10.1143/JPSJ.74.1674",
+      "title": "Chern Numbers in Discretized Brillouin Zone: Efficient Method of Computing (Spin) Hall Conductances",
+      "authors": [
+        {
+          "given": "Takahiro",
+          "family": "Fukui"
+        },
+        {
+          "given": "Yasuhiro",
+          "family": "Hatsugai"
+        },
+        {
+          "given": "Hiroshi",
+          "family": "Suzuki"
+        }
+      ],
+      "cited_year": 2005,
+      "dates": {
+        "published-print": [
+          2005,
+          6
+        ],
+        "published": [
+          2005,
+          6
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1143/JPSJ.74.1674",
+      "journal": "Journal of the Physical Society of Japan",
+      "volume": "74",
+      "pages": "1674-1677",
+      "article_number": null,
+      "publisher_url": "https://journals.jps.jp/doi/10.1143/JPSJ.74.1674"
+    },
+    "howard": {
+      "identifier": "10.1103/PhysRevLett.118.090501",
+      "title": "Application of a Resource Theory for Magic States to Fault-Tolerant Quantum Computing",
+      "authors": [
+        {
+          "given": "Mark",
+          "family": "Howard"
+        },
+        {
+          "given": "Earl",
+          "family": "Campbell"
+        }
+      ],
+      "cited_year": 2017,
+      "dates": {
+        "published-online": [
+          2017,
+          3,
+          3
+        ],
+        "published": [
+          2017,
+          3,
+          3
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.118.090501",
+      "journal": "Physical Review Letters",
+      "volume": "118",
+      "pages": null,
+      "article_number": "090501",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.118.090501"
+    },
+    "seddon": {
+      "identifier": "10.1103/PRXQuantum.2.010345",
+      "title": "Quantifying Quantum Speedups: Improved Classical Simulation From Tighter Magic Monotones",
+      "authors": [
+        {
+          "given": "James R.",
+          "family": "Seddon"
+        },
+        {
+          "given": "Bartosz",
+          "family": "Regula"
+        },
+        {
+          "given": "Hakop",
+          "family": "Pashayan"
+        },
+        {
+          "given": "Yingkai",
+          "family": "Ouyang"
+        },
+        {
+          "given": "Earl T.",
+          "family": "Campbell"
+        }
+      ],
+      "cited_year": 2021,
+      "dates": {
+        "published-online": [
+          2021,
+          3,
+          18
+        ],
+        "published": [
+          2021,
+          3,
+          18
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PRXQuantum.2.010345",
+      "journal": "PRX Quantum",
+      "volume": "2",
+      "pages": null,
+      "article_number": "010345",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PRXQuantum.2.010345"
+    },
+    "jian": {
+      "identifier": "10.1002/pssr.201206394",
+      "title": "Momentum‐space instantons and maximally localized flat‐band topological Hamiltonians",
+      "authors": [
+        {
+          "given": "Chao‐Ming",
+          "family": "Jian"
+        },
+        {
+          "given": "Zheng‐Cheng",
+          "family": "Gu"
+        },
+        {
+          "given": "Xiao‐Liang",
+          "family": "Qi"
+        }
+      ],
+      "cited_year": 2013,
+      "dates": {
+        "published-print": [
+          2013,
+          2
+        ],
+        "published-online": [
+          2012,
+          11,
+          22
+        ],
+        "published": [
+          2012,
+          11,
+          22
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1002/pssr.201206394",
+      "journal": "physica status solidi (RRL) – Rapid Research Letters",
+      "volume": "7",
+      "pages": "154-156",
+      "article_number": null,
+      "publisher_url": "https://onlinelibrary.wiley.com/doi/10.1002/pssr.201206394"
+    },
+    "bellissard": {
+      "identifier": "10.1063/1.530758",
+      "title": "The noncommutative geometry of the quantum Hall effect",
+      "authors": [
+        {
+          "given": "J.",
+          "family": "Bellissard"
+        },
+        {
+          "given": "A.",
+          "family": "van Elst"
+        },
+        {
+          "given": "H.",
+          "family": "Schulz- Baldes"
+        }
+      ],
+      "cited_year": 1994,
+      "dates": {
+        "published-print": [
+          1994,
+          10,
+          1
+        ],
+        "published": [
+          1994,
+          10,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1063/1.530758",
+      "journal": "Journal of Mathematical Physics",
+      "volume": "35",
+      "pages": "5373-5451",
+      "article_number": null,
+      "publisher_url": "https://pubs.aip.org/jmp/article/35/10/5373/228972/The-noncommutative-geometry-of-the-quantum-Hall"
+    },
+    "abrams": {
+      "identifier": "10.1103/PhysRevLett.83.5162",
+      "title": "Quantum Algorithm Providing Exponential Speed Increase for Finding Eigenvalues and Eigenvectors",
+      "authors": [
+        {
+          "given": "Daniel S.",
+          "family": "Abrams"
+        },
+        {
+          "given": "Seth",
+          "family": "Lloyd"
+        }
+      ],
+      "cited_year": 1999,
+      "dates": {
+        "published-online": [
+          1999,
+          12,
+          13
+        ],
+        "published": [
+          1999,
+          12,
+          13
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.83.5162",
+      "journal": "Physical Review Letters",
+      "volume": "83",
+      "pages": "5162-5165",
+      "article_number": null,
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.83.5162"
+    },
+    "lintong": {
+      "identifier": "10.22331/q-2020-12-14-372",
+      "title": "Near-optimal ground state preparation",
+      "authors": [
+        {
+          "given": "Lin",
+          "family": "Lin"
+        },
+        {
+          "given": "Yu",
+          "family": "Tong"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-online": [
+          2020,
+          12,
+          14
+        ],
+        "published": [
+          2020,
+          12,
+          14
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2020-12-14-372",
+      "journal": "Quantum",
+      "volume": "4",
+      "pages": "372",
+      "article_number": "372",
+      "publisher_url": "https://quantum-journal.org/papers/q-2020-12-14-372/"
+    },
+    "lee": {
+      "identifier": "10.1038/s41467-023-37587-6",
+      "title": "Evaluating the evidence for exponential quantum advantage in ground-state quantum chemistry",
+      "authors": [
+        {
+          "given": "Seunghoon",
+          "family": "Lee"
+        },
+        {
+          "given": "Joonho",
+          "family": "Lee"
+        },
+        {
+          "given": "Huanchen",
+          "family": "Zhai"
+        },
+        {
+          "given": "Yu",
+          "family": "Tong"
+        },
+        {
+          "given": "Alexander M.",
+          "family": "Dalzell"
+        },
+        {
+          "given": "Ashutosh",
+          "family": "Kumar"
+        },
+        {
+          "given": "Phillip",
+          "family": "Helms"
+        },
+        {
+          "given": "Johnnie",
+          "family": "Gray"
+        },
+        {
+          "given": "Zhi-Hao",
+          "family": "Cui"
+        },
+        {
+          "given": "Wenyuan",
+          "family": "Liu"
+        },
+        {
+          "given": "Michael",
+          "family": "Kastoryano"
+        },
+        {
+          "given": "Ryan",
+          "family": "Babbush"
+        },
+        {
+          "given": "John",
+          "family": "Preskill"
+        },
+        {
+          "given": "David R.",
+          "family": "Reichman"
+        },
+        {
+          "given": "Earl T.",
+          "family": "Campbell"
+        },
+        {
+          "given": "Edward F.",
+          "family": "Valeev"
+        },
+        {
+          "given": "Lin",
+          "family": "Lin"
+        },
+        {
+          "given": "Garnet Kin-Lic",
+          "family": "Chan"
+        }
+      ],
+      "cited_year": 2023,
+      "dates": {
+        "published-online": [
+          2023,
+          4,
+          7
+        ],
+        "published": [
+          2023,
+          4,
+          7
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1038/s41467-023-37587-6",
+      "journal": "Nature Communications",
+      "volume": "14",
+      "pages": null,
+      "article_number": "1952",
+      "publisher_url": "https://www.nature.com/articles/s41467-023-37587-6"
+    },
+    "cafqa": {
+      "identifier": "10.1145/3567955.3567958",
+      "title": "CAFQA: A Classical Simulation Bootstrap for Variational Quantum Algorithms",
+      "authors": [
+        {
+          "given": "Gokul Subramanian",
+          "family": "Ravi"
+        },
+        {
+          "given": "Pranav",
+          "family": "Gokhale"
+        },
+        {
+          "given": "Yi",
+          "family": "Ding"
+        },
+        {
+          "given": "William",
+          "family": "Kirby"
+        },
+        {
+          "given": "Kaitlin",
+          "family": "Smith"
+        },
+        {
+          "given": "Jonathan M.",
+          "family": "Baker"
+        },
+        {
+          "given": "Peter J.",
+          "family": "Love"
+        },
+        {
+          "given": "Henry",
+          "family": "Hoffmann"
+        },
+        {
+          "given": "Kenneth R.",
+          "family": "Brown"
+        },
+        {
+          "given": "Frederic T.",
+          "family": "Chong"
+        }
+      ],
+      "cited_year": 2022,
+      "dates": {
+        "published-print": [
+          2022,
+          12,
+          19
+        ],
+        "published-online": [
+          2022,
+          12,
+          21
+        ],
+        "published": [
+          2022,
+          12,
+          19
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1145/3567955.3567958",
+      "journal": "Proceedings of the 28th ACM International Conference on Architectural Support for Programming Languages and Operating Systems, Volume 1",
+      "volume": null,
+      "pages": "15-29",
+      "article_number": null,
+      "publisher_url": "https://dl.acm.org/doi/10.1145/3567955.3567958"
+    },
+    "toric": {
+      "identifier": "10.1016/S0003-4916(02)00018-0",
+      "title": "Fault-tolerant quantum computation by anyons",
+      "authors": [
+        {
+          "given": "A.Yu.",
+          "family": "Kitaev"
+        }
+      ],
+      "cited_year": 2003,
+      "dates": {
+        "published-print": [
+          2003,
+          1
+        ],
+        "published": [
+          2003,
+          1
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1016/S0003-4916(02)00018-0",
+      "journal": "Annals of Physics",
+      "volume": "303",
+      "pages": "2-30",
+      "article_number": null,
+      "publisher_url": "https://linkinghub.elsevier.com/retrieve/pii/S0003491602000180"
+    },
+    "leone": {
+      "identifier": "10.1103/PhysRevLett.128.050402",
+      "title": "Stabilizer Rényi Entropy",
+      "authors": [
+        {
+          "given": "Lorenzo",
+          "family": "Leone"
+        },
+        {
+          "given": "Salvatore F. E.",
+          "family": "Oliviero"
+        },
+        {
+          "given": "Alioscia",
+          "family": "Hamma"
+        }
+      ],
+      "cited_year": 2022,
+      "dates": {
+        "published-online": [
+          2022,
+          2,
+          4
+        ],
+        "published": [
+          2022,
+          2,
+          4
+        ],
+        "accepted": [
+          2022,
+          1,
+          11
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.128.050402",
+      "journal": "Physical Review Letters",
+      "volume": "128",
+      "pages": null,
+      "article_number": "050402",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.128.050402"
+    },
+    "collura": {
+      "identifier": "10.22331/q-2026-03-23-2036",
+      "title": "The non-stabilizerness of fermionic Gaussian states",
+      "authors": [
+        {
+          "given": "Mario",
+          "family": "Collura"
+        },
+        {
+          "given": "Jacopo De",
+          "family": "Nardis"
+        },
+        {
+          "given": "Vincenzo",
+          "family": "Alba"
+        },
+        {
+          "given": "Guglielmo",
+          "family": "Lami"
+        }
+      ],
+      "cited_year": 2026,
+      "dates": {
+        "published-online": [
+          2026,
+          3,
+          23
+        ],
+        "published": [
+          2026,
+          3,
+          23
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2026-03-23-2036",
+      "journal": "Quantum",
+      "volume": "10",
+      "pages": "2036",
+      "article_number": "2036",
+      "publisher_url": "https://quantum-journal.org/papers/q-2026-03-23-2036/"
+    },
+    "ellison": {
+      "identifier": "10.22331/q-2021-12-28-612",
+      "title": "Symmetry-protected sign problem and magic in quantum phases of matter",
+      "authors": [
+        {
+          "given": "Tyler D.",
+          "family": "Ellison"
+        },
+        {
+          "given": "Kohtaro",
+          "family": "Kato"
+        },
+        {
+          "given": "Zi-Wen",
+          "family": "Liu"
+        },
+        {
+          "given": "Timothy H.",
+          "family": "Hsieh"
+        }
+      ],
+      "cited_year": 2021,
+      "dates": {
+        "published-online": [
+          2021,
+          12,
+          28
+        ],
+        "published": [
+          2021,
+          12,
+          28
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.22331/q-2021-12-28-612",
+      "journal": "Quantum",
+      "volume": "5",
+      "pages": "612",
+      "article_number": "612",
+      "publisher_url": "https://quantum-journal.org/papers/q-2021-12-28-612/"
+    },
+    "korbany": {
+      "identifier": "10.1103/1hlj-h6t9",
+      "title": "Long-Range Nonstabilizerness and Phases of Matter",
+      "authors": [
+        {
+          "given": "David Aram",
+          "family": "Korbany"
+        },
+        {
+          "given": "Michael J.",
+          "family": "Gullans"
+        },
+        {
+          "given": "Lorenzo",
+          "family": "Piroli"
+        }
+      ],
+      "cited_year": 2025,
+      "dates": {
+        "published-online": [
+          2025,
+          10,
+          16
+        ],
+        "published": [
+          2025,
+          10,
+          16
+        ],
+        "accepted": [
+          2025,
+          9,
+          5
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/1hlj-h6t9",
+      "journal": "Physical Review Letters",
+      "volume": "135",
+      "pages": null,
+      "article_number": "160404",
+      "publisher_url": "https://link.aps.org/doi/10.1103/1hlj-h6t9"
+    },
+    "zhang": {
+      "identifier": "2605.15150",
+      "source": "https://arxiv.org/abs/2605.15150",
+      "title": "Extensive long-range magic in non-Abelian topological orders",
+      "authors": [
+        "Zhang, Yuzhen",
+        "Kim, Isaac H.",
+        "Bao, Yimu",
+        "Vijay, Sagar"
+      ],
+      "cited_year": 2026,
+      "submission_date": "2026/05/14",
+      "journal_reference": [],
+      "doi": []
+    },
+    "coble": {
+      "identifier": "2310.01347",
+      "source": "https://arxiv.org/abs/2310.01347",
+      "title": "Hamiltonians whose low-energy states require $\\Omega(n)$ T gates",
+      "authors": [
+        "Coble, Nolan J.",
+        "Coudron, Matthew",
+        "Nelson, Jon",
+        "Nezhadi, Seyed Sajjad"
+      ],
+      "cited_year": 2023,
+      "submission_date": "2023/10/02",
+      "journal_reference": [],
+      "doi": []
+    },
+    "halltorus": {
+      "identifier": "10.1007/s00220-014-2167-x",
+      "title": "Quantization of Hall Conductance for Interacting Electrons on a Torus",
+      "authors": [
+        {
+          "given": "Matthew B.",
+          "family": "Hastings"
+        },
+        {
+          "given": "Spyridon",
+          "family": "Michalakis"
+        }
+      ],
+      "cited_year": 2015,
+      "dates": {
+        "published-print": [
+          2015,
+          2
+        ],
+        "published-online": [
+          2014,
+          9,
+          21
+        ],
+        "published": [
+          2014,
+          9,
+          21
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1007/s00220-014-2167-x",
+      "journal": "Communications in Mathematical Physics",
+      "volume": "334",
+      "pages": "433-471",
+      "article_number": null,
+      "publisher_url": "http://link.springer.com/10.1007/s00220-014-2167-x"
+    },
+    "sharpe": {
+      "identifier": "10.1126/science.aaw3780",
+      "title": "Emergent ferromagnetism near three-quarters filling in twisted bilayer graphene",
+      "authors": [
+        {
+          "given": "Aaron L.",
+          "family": "Sharpe"
+        },
+        {
+          "given": "Eli J.",
+          "family": "Fox"
+        },
+        {
+          "given": "Arthur W.",
+          "family": "Barnard"
+        },
+        {
+          "given": "Joe",
+          "family": "Finney"
+        },
+        {
+          "given": "Kenji",
+          "family": "Watanabe"
+        },
+        {
+          "given": "Takashi",
+          "family": "Taniguchi"
+        },
+        {
+          "given": "M. A.",
+          "family": "Kastner"
+        },
+        {
+          "given": "David",
+          "family": "Goldhaber-Gordon"
+        }
+      ],
+      "cited_year": 2019,
+      "dates": {
+        "published-print": [
+          2019,
+          8,
+          9
+        ],
+        "published": [
+          2019,
+          8,
+          9
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1126/science.aaw3780",
+      "journal": "Science",
+      "volume": "365",
+      "pages": "605-608",
+      "article_number": null,
+      "publisher_url": "https://www.science.org/doi/10.1126/science.aaw3780"
+    },
+    "serlin": {
+      "identifier": "10.1126/science.aay5533",
+      "title": "Intrinsic quantized anomalous Hall effect in a moiré heterostructure",
+      "authors": [
+        {
+          "given": "M.",
+          "family": "Serlin"
+        },
+        {
+          "given": "C. L.",
+          "family": "Tschirhart"
+        },
+        {
+          "given": "H.",
+          "family": "Polshyn"
+        },
+        {
+          "given": "Y.",
+          "family": "Zhang"
+        },
+        {
+          "given": "J.",
+          "family": "Zhu"
+        },
+        {
+          "given": "K.",
+          "family": "Watanabe"
+        },
+        {
+          "given": "T.",
+          "family": "Taniguchi"
+        },
+        {
+          "given": "L.",
+          "family": "Balents"
+        },
+        {
+          "given": "A. F.",
+          "family": "Young"
+        }
+      ],
+      "cited_year": 2020,
+      "dates": {
+        "published-print": [
+          2020,
+          2,
+          21
+        ],
+        "published": [
+          2020,
+          2,
+          21
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1126/science.aay5533",
+      "journal": "Science",
+      "volume": "367",
+      "pages": "900-903",
+      "article_number": null,
+      "publisher_url": "https://www.science.org/doi/10.1126/science.aay5533"
+    },
+    "gong": {
+      "identifier": "10.1038/srep06317",
+      "title": "Emergent Chiral Spin Liquid: Fractional Quantum Hall Effect in a Kagome Heisenberg Model",
+      "authors": [
+        {
+          "given": "Shou-Shu",
+          "family": "Gong"
+        },
+        {
+          "given": "Wei",
+          "family": "Zhu"
+        },
+        {
+          "given": "D. N.",
+          "family": "Sheng"
+        }
+      ],
+      "cited_year": 2014,
+      "dates": {
+        "published-online": [
+          2014,
+          9,
+          10
+        ],
+        "published": [
+          2014,
+          9,
+          10
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1038/srep06317",
+      "journal": "Scientific Reports",
+      "volume": "4",
+      "pages": null,
+      "article_number": "6317",
+      "publisher_url": "https://www.nature.com/articles/srep06317"
+    },
+    "heshengchen": {
+      "identifier": "10.1103/PhysRevLett.112.137202",
+      "title": "Chiral Spin Liquid in a Frustrated Anisotropic Kagome Heisenberg Model",
+      "authors": [
+        {
+          "given": "Yin-Chen",
+          "family": "He"
+        },
+        {
+          "given": "D. N.",
+          "family": "Sheng"
+        },
+        {
+          "given": "Yan",
+          "family": "Chen"
+        }
+      ],
+      "cited_year": 2014,
+      "dates": {
+        "published-online": [
+          2014,
+          4,
+          4
+        ],
+        "published": [
+          2014,
+          4,
+          4
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.112.137202",
+      "journal": "Physical Review Letters",
+      "volume": "112",
+      "pages": null,
+      "article_number": "137202",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.112.137202"
+    },
+    "jahn": {
+      "identifier": "10.1103/PhysRevResearch.1.033079",
+      "title": "Majorana dimers and holographic quantum error-correcting codes",
+      "authors": [
+        {
+          "given": "A.",
+          "family": "Jahn"
+        },
+        {
+          "given": "M.",
+          "family": "Gluza"
+        },
+        {
+          "given": "F.",
+          "family": "Pastawski"
+        },
+        {
+          "given": "J.",
+          "family": "Eisert"
+        }
+      ],
+      "cited_year": 2019,
+      "dates": {
+        "published-online": [
+          2019,
+          11,
+          6
+        ],
+        "published": [
+          2019,
+          11,
+          6
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevResearch.1.033079",
+      "journal": "Physical Review Research",
+      "volume": "1",
+      "pages": null,
+      "article_number": "033079",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevResearch.1.033079"
+    },
+    "brouder": {
+      "identifier": "10.1103/PhysRevLett.98.046402",
+      "title": "Exponential Localization of Wannier Functions in Insulators",
+      "authors": [
+        {
+          "given": "Christian",
+          "family": "Brouder"
+        },
+        {
+          "given": "Gianluca",
+          "family": "Panati"
+        },
+        {
+          "given": "Matteo",
+          "family": "Calandra"
+        },
+        {
+          "given": "Christophe",
+          "family": "Mourougane"
+        },
+        {
+          "given": "Nicola",
+          "family": "Marzari"
+        }
+      ],
+      "cited_year": 2007,
+      "dates": {
+        "published-online": [
+          2007,
+          1,
+          25
+        ],
+        "published": [
+          2007,
+          1,
+          25
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevLett.98.046402",
+      "journal": "Physical Review Letters",
+      "volume": "98",
+      "pages": null,
+      "article_number": "046402",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevLett.98.046402"
+    },
+    "onishi": {
+      "identifier": "10.1103/PhysRevX.14.011052",
+      "title": "Fundamental Bound on Topological Gap",
+      "authors": [
+        {
+          "given": "Yugo",
+          "family": "Onishi"
+        },
+        {
+          "given": "Liang",
+          "family": "Fu"
+        }
+      ],
+      "cited_year": 2024,
+      "dates": {
+        "published-online": [
+          2024,
+          3,
+          21
+        ],
+        "published": [
+          2024,
+          3,
+          21
+        ],
+        "accepted": [
+          2023,
+          12,
+          15
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevX.14.011052",
+      "journal": "Physical Review X",
+      "volume": "14",
+      "pages": null,
+      "article_number": "011052",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevX.14.011052"
+    },
+    "ozawa": {
+      "identifier": "10.1103/PhysRevB.104.045103",
+      "title": "Relations between topology and the quantum metric for Chern insulators",
+      "authors": [
+        {
+          "given": "Tomoki",
+          "family": "Ozawa"
+        },
+        {
+          "given": "Bruno",
+          "family": "Mera"
+        }
+      ],
+      "cited_year": 2021,
+      "dates": {
+        "published-online": [
+          2021,
+          7,
+          2
+        ],
+        "published": [
+          2021,
+          7,
+          2
+        ]
+      },
+      "source": "https://api.crossref.org/works/10.1103/PhysRevB.104.045103",
+      "journal": "Physical Review B",
+      "volume": "104",
+      "pages": null,
+      "article_number": "045103",
+      "publisher_url": "https://link.aps.org/doi/10.1103/PhysRevB.104.045103"
+    },
+    "lamma": {
+      "identifier": "2608.25929",
+      "source": "https://arxiv.org/abs/2608.25929",
+      "title": "Magic of Kitaev spin liquids",
+      "authors": [
+        "Lamma, Eleonora",
+        "Bauer, Tim",
+        "Dalmonte, Marcello",
+        "Collura, Mario"
+      ],
+      "cited_year": 2026,
+      "submission_date": "2026/08/26",
+      "journal_reference": [],
+      "doi": []
+    }
+  }
+}

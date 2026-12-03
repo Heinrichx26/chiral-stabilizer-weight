@@ -1,0 +1,39 @@
+{
+  "coefficient_denominator": 1048576,
+  "interval_decimal_unit": 1e-09,
+  "rows": [
+    {
+      "width": 1.0,
+      "chebyshev_range": 16,
+      "construction_grid": 128,
+      "evaluation_grid": 96,
+      "gap_lower": 0.933559018,
+      "upper_bound_all_positive_energies": 1.062293537,
+      "squared_dispersion_uniform_residual": "275881981579591909/2147483648000000000",
+      "gap_mesh": 0.9721746475944356,
+      "velocity_mesh": 5.599820897918716,
+      "velocity_certified_lower": 1.950025558,
+      "velocity_certified_upper": 25.452373504638672,
+      "exact_inversion_y_numerators": [
+        -1047335,
+        1053053,
+        1053053,
+        1048641
+      ],
+      "degree_certified_interval": [
+        0.498070088,
+        1.498637976
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -0.9999999999999999,
+      "max_offsite_weight": 0.06277942657470703,
+      "stabilizer_energy_per_cell_exact": -0.4727921485900879,
+      "excess_certified_interval": [
+        0.02718704,
+        0.027192697
+      ],
+      "excess_mesh": 0.027188083134518204,
+      "smooth_operator_difference_mesh": 0.04619367911798442
+    }
+  ]
+}

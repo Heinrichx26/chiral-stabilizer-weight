@@ -1,0 +1,39 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "side": 256,
+  "energy_target": 0.6193666,
+  "temporary_and_branch_error": 1.1102230246251565e-16,
+  "phased_weight_erase_error": 1.5700924586837752e-16,
+  "butterfly_error": 1.5700924586837752e-16,
+  "fourier_matrix_error": 1.415262216750919e-15,
+  "open_block_energy_error": 2.220446049250313e-16,
+  "ideal_block_margin_floor": 0.61955077,
+  "ideal_block_margin_sample": 0.6196973648087163,
+  "synthesized_margin_floor": 0.61949077,
+  "stage_costs": [
+    2.0,
+    2.0,
+    2.5,
+    4.25,
+    5.125,
+    5.5625,
+    5.78125,
+    5.890625
+  ],
+  "initialization_t_density": 8,
+  "asymptotic_t_upper": 74.21875,
+  "exact_upper": "2375/32",
+  "arbitrary_rotation_upper": 44.03125,
+  "rotation_stages": [
+    2.0,
+    2.0,
+    2.5,
+    2.75,
+    2.875,
+    2.9375,
+    2.96875,
+    2.984375
+  ],
+  "projector_count_floor": 0.988143
+}

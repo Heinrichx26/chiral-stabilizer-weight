@@ -1,0 +1,108 @@
+{
+  "passed": true,
+  "mode": "full",
+  "side": 8,
+  "cases": [
+    {
+      "variant": "onsite",
+      "branch": "internal",
+      "per_cell": -0.8970779395940962,
+      "matching_residual": 1.9984014443252818e-15
+    },
+    {
+      "variant": "displaced_real",
+      "branch": "interorbital",
+      "per_cell": -1.00081022407615,
+      "matching_residual": 1.7763568394002505e-15
+    },
+    {
+      "variant": "displaced_imaginary",
+      "branch": "interorbital",
+      "per_cell": -0.9967085937648311,
+      "matching_residual": 2.3314683517128287e-15
+    },
+    {
+      "variant": "internal_chain",
+      "branch": "internal",
+      "per_cell": -1.0432005477344641,
+      "matching_residual": 4.440892098500626e-16
+    },
+    {
+      "variant": "onsite",
+      "branch": "internal",
+      "per_cell": -0.9531871709947078,
+      "matching_residual": 4.440892098500626e-16
+    },
+    {
+      "variant": "displaced_real",
+      "branch": "interorbital",
+      "per_cell": -0.9911542843040464,
+      "matching_residual": 1.1102230246251565e-15
+    },
+    {
+      "variant": "displaced_imaginary",
+      "branch": "interorbital",
+      "per_cell": -1.0299674430596126,
+      "matching_residual": 2.220446049250313e-15
+    },
+    {
+      "variant": "internal_chain",
+      "branch": "internal",
+      "per_cell": -0.9869769496295122,
+      "matching_residual": 1.1102230246251565e-15
+    },
+    {
+      "variant": "onsite",
+      "branch": "internal",
+      "per_cell": -0.8730629357024011,
+      "matching_residual": 1.1102230246251565e-15
+    },
+    {
+      "variant": "displaced_real",
+      "branch": "interorbital",
+      "per_cell": -1.0018169025643697,
+      "matching_residual": 1.5543122344752192e-15
+    },
+    {
+      "variant": "displaced_imaginary",
+      "branch": "interorbital",
+      "per_cell": -0.9829016116773753,
+      "matching_residual": 1.2212453270876722e-15
+    },
+    {
+      "variant": "internal_chain",
+      "branch": "internal",
+      "per_cell": -1.0097358526496858,
+      "matching_residual": 1.5543122344752192e-15
+    },
+    {
+      "variant": "onsite",
+      "branch": "internal",
+      "per_cell": -0.9489758701185829,
+      "matching_residual": 1.6653345369377348e-15
+    },
+    {
+      "variant": "displaced_real",
+      "branch": "interorbital",
+      "per_cell": -0.9873243475212983,
+      "matching_residual": 1.1102230246251565e-15
+    },
+    {
+      "variant": "displaced_imaginary",
+      "branch": "interorbital",
+      "per_cell": -1.018478090058041,
+      "matching_residual": 1.5543122344752192e-15
+    },
+    {
+      "variant": "internal_chain",
+      "branch": "internal",
+      "per_cell": -0.9785898909069728,
+      "matching_residual": 2.220446049250313e-16
+    }
+  ],
+  "doubled_axial": {
+    "electron_excess": 0.03879458520901391,
+    "majorana_excess": 0.019397292604507843,
+    "factor_two_residual": 1.7763568394002505e-15
+  }
+}

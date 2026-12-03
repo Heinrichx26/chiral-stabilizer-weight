@@ -1,0 +1,143 @@
+{
+  "mode": "full",
+  "passed": true,
+  "rows": [
+    {
+      "epsilon": 0.0625,
+      "diagonal_coefficient": 0.0625,
+      "quadrant_mesh": 512,
+      "excess": 0.007352154719198078,
+      "quadrature_change_fraction": 0.0,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.2964203037696508
+    },
+    {
+      "epsilon": 0.015625,
+      "diagonal_coefficient": 0.0625,
+      "quadrant_mesh": 512,
+      "excess": 0.0010890973864696853,
+      "quadrature_change_fraction": 1.991010511924836e-16,
+      "chern": -0.9999999999999999,
+      "cost_over_epsilon_four_thirds": 0.2788089309362394
+    },
+    {
+      "epsilon": 0.00390625,
+      "diagonal_coefficient": 0.0625,
+      "quadrant_mesh": 512,
+      "excess": 0.00016363363493767207,
+      "quadrature_change_fraction": 7.476137748611976e-10,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.2659862571391394
+    },
+    {
+      "epsilon": 0.0009765625,
+      "diagonal_coefficient": 0.0625,
+      "quadrant_mesh": 512,
+      "excess": 2.505078922665623e-05,
+      "quadrature_change_fraction": 1.3734623722768844e-06,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.25855604050447467
+    },
+    {
+      "epsilon": 0.000244140625,
+      "diagonal_coefficient": 0.0625,
+      "quadrant_mesh": 512,
+      "excess": 3.886362635225654e-06,
+      "quadrature_change_fraction": 0.00011456685335521033,
+      "chern": -0.9999999999999999,
+      "cost_over_epsilon_four_thirds": 0.25469666166214827
+    },
+    {
+      "epsilon": 0.0625,
+      "diagonal_coefficient": 0.25,
+      "quadrant_mesh": 512,
+      "excess": 0.0066957129188425675,
+      "quadrature_change_fraction": 1.2953986356666217e-16,
+      "chern": -1.0000000000000002,
+      "cost_over_epsilon_four_thirds": 0.2699542288160893
+    },
+    {
+      "epsilon": 0.015625,
+      "diagonal_coefficient": 0.25,
+      "quadrant_mesh": 512,
+      "excess": 0.0009980083500944498,
+      "quadrature_change_fraction": 2.1727316657879614e-16,
+      "chern": -1.0000000000000002,
+      "cost_over_epsilon_four_thirds": 0.2554901376241791
+    },
+    {
+      "epsilon": 0.00390625,
+      "diagonal_coefficient": 0.25,
+      "quadrant_mesh": 512,
+      "excess": 0.00015012055348079438,
+      "quadrature_change_fraction": 8.071565442115691e-10,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.24402076110588033
+    },
+    {
+      "epsilon": 0.0009765625,
+      "diagonal_coefficient": 0.25,
+      "quadrant_mesh": 512,
+      "excess": 2.2973386106207894e-05,
+      "quadrature_change_fraction": 1.4984697229418344e-06,
+      "chern": -1.0000000000000002,
+      "cost_over_epsilon_four_thirds": 0.23711459526716397
+    },
+    {
+      "epsilon": 0.000244140625,
+      "diagonal_coefficient": 0.25,
+      "quadrant_mesh": 512,
+      "excess": 3.562246474720116e-06,
+      "quadrature_change_fraction": 0.00012428446240724013,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.23345538496725735
+    },
+    {
+      "epsilon": 0.0625,
+      "diagonal_coefficient": 0.5,
+      "quadrant_mesh": 512,
+      "excess": 0.006136175721879051,
+      "quadrature_change_fraction": 0.0,
+      "chern": -1.0000000000000002,
+      "cost_over_epsilon_four_thirds": 0.2473951026511771
+    },
+    {
+      "epsilon": 0.015625,
+      "diagonal_coefficient": 0.5,
+      "quadrant_mesh": 512,
+      "excess": 0.000920806323543686,
+      "quadrature_change_fraction": 2.3548973215409643e-16,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.23572641882718356
+    },
+    {
+      "epsilon": 0.00390625,
+      "diagonal_coefficient": 0.5,
+      "quadrant_mesh": 512,
+      "excess": 0.00013874918673715937,
+      "quadrature_change_fraction": 8.617937947484244e-10,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.22553661950597
+    },
+    {
+      "epsilon": 0.0009765625,
+      "diagonal_coefficient": 0.5,
+      "quadrant_mesh": 512,
+      "excess": 2.1231301878986243e-05,
+      "quadrature_change_fraction": 1.6198295812648913e-06,
+      "chern": -1.0,
+      "cost_over_epsilon_four_thirds": 0.21913406794962803
+    },
+    {
+      "epsilon": 0.000244140625,
+      "diagonal_coefficient": 0.5,
+      "quadrant_mesh": 512,
+      "excess": 3.2908139111962385e-06,
+      "quadrature_change_fraction": 0.0001335361527128211,
+      "chern": -1.0000000000000002,
+      "cost_over_epsilon_four_thirds": 0.21566678048415655
+    }
+  ],
+  "max_slice_residual": 9.155133597044475e-16,
+  "interpretation": "Numerical checks of finite examples and Fourier identities; the uniform exponent follows from the strip proof."
+}

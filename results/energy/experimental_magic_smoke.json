@@ -1,0 +1,394 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "ion": {
+    "source_arxiv": "2507.08939v3",
+    "doi": "10.1103/wj7x-kwdg",
+    "source_sha256": "2078557979179327ee2f3d3a347197fb7baf158cad188549c821704e1bf36470",
+    "figure": "2(b), Raw XX, YY, ZZ",
+    "page": 5,
+    "spins": 22,
+    "edges": 27,
+    "faces": [
+      [
+        5,
+        6,
+        8,
+        3,
+        9,
+        4
+      ],
+      [
+        9,
+        3,
+        0,
+        1,
+        12,
+        10
+      ],
+      [
+        8,
+        7,
+        13,
+        2,
+        0,
+        3
+      ],
+      [
+        12,
+        1,
+        19,
+        20,
+        21,
+        11
+      ],
+      [
+        0,
+        2,
+        17,
+        18,
+        19,
+        1
+      ],
+      [
+        13,
+        14,
+        15,
+        16,
+        17,
+        2
+      ]
+    ],
+    "edges_sorted": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        1,
+        19
+      ],
+      [
+        2,
+        13
+      ],
+      [
+        2,
+        17
+      ],
+      [
+        3,
+        8
+      ],
+      [
+        3,
+        9
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        4,
+        9
+      ],
+      [
+        5,
+        6
+      ],
+      [
+        6,
+        8
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        7,
+        13
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        10,
+        12
+      ],
+      [
+        11,
+        12
+      ],
+      [
+        11,
+        21
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        14,
+        15
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        16,
+        17
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        18,
+        19
+      ],
+      [
+        19,
+        20
+      ],
+      [
+        20,
+        21
+      ]
+    ],
+    "maximum_matching": [
+      [
+        0,
+        2
+      ],
+      [
+        1,
+        12
+      ],
+      [
+        4,
+        5
+      ],
+      [
+        7,
+        8
+      ],
+      [
+        9,
+        10
+      ],
+      [
+        11,
+        21
+      ],
+      [
+        13,
+        14
+      ],
+      [
+        15,
+        16
+      ],
+      [
+        17,
+        18
+      ],
+      [
+        19,
+        20
+      ]
+    ],
+    "bipartition_sizes": [
+      10,
+      12
+    ],
+    "threshold": 10,
+    "raw_components": [
+      4.253277845928282,
+      4.7999732380473885,
+      4.306594280248465
+    ],
+    "reported_standard_errors": [
+      0.17230009954417985,
+      0.16636744818623495,
+      0.17957622962233658
+    ],
+    "observed_sum": 13.359845364224135,
+    "anticommutation_weight": 4,
+    "shots_per_observable": 300,
+    "color_edges": {
+      "XX": [
+        [
+          0,
+          1
+        ],
+        [
+          2,
+          13
+        ],
+        [
+          3,
+          8
+        ],
+        [
+          4,
+          5
+        ],
+        [
+          9,
+          10
+        ],
+        [
+          11,
+          12
+        ],
+        [
+          15,
+          16
+        ],
+        [
+          17,
+          18
+        ],
+        [
+          19,
+          20
+        ]
+      ],
+      "YY": [
+        [
+          0,
+          2
+        ],
+        [
+          1,
+          12
+        ],
+        [
+          3,
+          9
+        ],
+        [
+          5,
+          6
+        ],
+        [
+          7,
+          8
+        ],
+        [
+          13,
+          14
+        ],
+        [
+          16,
+          17
+        ],
+        [
+          18,
+          19
+        ],
+        [
+          20,
+          21
+        ]
+      ],
+      "ZZ": [
+        [
+          0,
+          3
+        ],
+        [
+          1,
+          19
+        ],
+        [
+          2,
+          17
+        ],
+        [
+          4,
+          9
+        ],
+        [
+          6,
+          8
+        ],
+        [
+          7,
+          13
+        ],
+        [
+          10,
+          12
+        ],
+        [
+          11,
+          21
+        ],
+        [
+          14,
+          15
+        ]
+      ]
+    },
+    "grouping_square_sum": 243,
+    "signed_linear_witnesses": 8,
+    "allocation_free_square_sum_upper": 270,
+    "allocation_free_lower": 10.327377354894526,
+    "allocation_free_gates_lower": 0.08184433872363162,
+    "confidence": 0.95,
+    "statistical_margin": 2.867364919342984,
+    "digitization_margin": 0.01,
+    "energy_sum_lower": 10.482480444881151,
+    "gates_point": 0.8399613410560338,
+    "gates_lower": 0.12062011122028782,
+    "uniform_energy_bias_allowance": 0.017869646106709308,
+    "assumptions": [
+      "Independent repetitions and independently acquired compatible-setting batches.",
+      "Trusted Pauli measurement; systematic readout bias is not included in the shot bound.",
+      "Color-batch limit: 300 observations of each of three nine-bond settings; arbitrary within-shot correlations.",
+      "Allocation-free limit: 300 uses per bond, independent shots of arbitrary compatible subsets.",
+      "Each displayed magnitude is the absolute value of the corresponding color energy sum.",
+      "All eight signs of the three color totals are covered simultaneously."
+    ]
+  },
+  "superconducting": [
+    {
+      "platform": "IBM Heron",
+      "spins": 8,
+      "measured_energy": -6.1083,
+      "reported_uncertainty": 0.1613,
+      "threshold": -4.0,
+      "excess_per_spin": 0.2635375,
+      "uncertainty_per_spin": 0.0201625,
+      "source_arxiv": "2506.09156v2",
+      "doi": "10.1103/ybft-6cb4"
+    },
+    {
+      "platform": "IBM Heron",
+      "spins": 12,
+      "measured_energy": -3.018,
+      "reported_uncertainty": 0.2769,
+      "threshold": -6.0,
+      "excess_per_spin": -0.24850000000000003,
+      "uncertainty_per_spin": 0.023075,
+      "source_arxiv": "2506.09156v2",
+      "doi": "10.1103/ybft-6cb4"
+    }
+  ],
+  "extracted_sha256": "f1a2313a57a7a35a84c63b146e32e53bc74d93c27d1cdb32a48d610227ed0a1c"
+}

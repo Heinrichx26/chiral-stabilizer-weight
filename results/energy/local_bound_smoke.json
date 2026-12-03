@@ -1,0 +1,71 @@
+{
+  "mode": "smoke",
+  "rows": [
+    {
+      "model": "square",
+      "modulation": [
+        1.0,
+        0.0
+      ],
+      "gap": 0.9999999999999999,
+      "G": [
+        0.5000000001364058,
+        0.5000000001364058
+      ],
+      "cost": 0.6241229656190908,
+      "stab": -1.0,
+      "finite_ground": -1.6233369477894612,
+      "bulk_ground": -1.6241229656190908,
+      "intracell_stab": -1.0,
+      "intracell_optimal": true,
+      "global_lambda": 0.25000000013640583,
+      "local_lambda": 0.250000000076204,
+      "global_bound": 0.3183098860101134,
+      "local_bound": 0.31830988608676475
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        0.0
+      ],
+      "gap": 0.5,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 0.41421635666237844,
+      "stab": -1.5,
+      "finite_ground": -1.9133989681601102,
+      "bulk_ground": -1.9142163566623784,
+      "intracell_stab": -1.5,
+      "intracell_optimal": true,
+      "global_lambda": 2.0000000005544463,
+      "local_lambda": 2.0000000005544463,
+      "global_bound": 0.03978873576194348,
+      "local_bound": 0.03978873576194348
+    },
+    {
+      "model": "square",
+      "modulation": [
+        1.5,
+        2.0
+      ],
+      "gap": 1.5,
+      "G": [
+        1.0000000001386116,
+        1.0000000001386116
+      ],
+      "cost": 0.7763826179576467,
+      "stab": -1.75,
+      "finite_ground": -2.524406198540254,
+      "bulk_ground": -2.5263826179576467,
+      "intracell_stab": -1.75,
+      "intracell_optimal": true,
+      "global_lambda": 0.6666666668514821,
+      "local_lambda": 0.6666666668514819,
+      "global_bound": 0.11936620728583044,
+      "local_bound": 0.11936620728583047
+    }
+  ]
+}

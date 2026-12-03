@@ -1,0 +1,21 @@
+{
+  "mode": "full",
+  "mesh": 768,
+  "onsite_floor": 0.2543567832687378,
+  "same_ceiling": 0.11680617551088758,
+  "cross_ceiling": 0.16654955364880505,
+  "margin_floor": 0.13755060775785022,
+  "chemical": 0.137,
+  "gates_per_particle": 0.3174971031286211,
+  "one_third_floor": 0.10583236770954037,
+  "finite": [
+    {
+      "side": 6,
+      "vacuum_threshold": 1.4210854715202004e-14
+    },
+    {
+      "side": 8,
+      "vacuum_threshold": -2.1316282072803006e-14
+    }
+  ]
+}

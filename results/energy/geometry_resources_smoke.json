@@ -1,0 +1,84 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "intervals": {
+    "moment": [
+      -0.56844852,
+      -0.4183405
+    ],
+    "curvature": [
+      0.21960954,
+      0.29571575
+    ],
+    "metric_floor": 0.304559
+  },
+  "paths": [
+    {
+      "parameter": 0.0,
+      "trivial": 0.0,
+      "topological": 0.6241229656190908
+    },
+    {
+      "parameter": 0.125,
+      "trivial": 0.002872801956831828,
+      "topological": 0.6262640423804873
+    },
+    {
+      "parameter": 0.25,
+      "trivial": 0.011463619676109458,
+      "topological": 0.6326781042452804
+    },
+    {
+      "parameter": 0.375,
+      "trivial": 0.025691353912950243,
+      "topological": 0.6433376852158603
+    },
+    {
+      "parameter": 0.5,
+      "trivial": 0.045426133412664486,
+      "topological": 0.6581971393300224
+    },
+    {
+      "parameter": 0.625,
+      "trivial": 0.07049643106604646,
+      "topological": 0.6771928361239851
+    },
+    {
+      "parameter": 0.75,
+      "trivial": 0.10069760641086471,
+      "topological": 0.700243433107804
+    },
+    {
+      "parameter": 0.875,
+      "trivial": 0.13580089314160734,
+      "topological": 0.7272502240864024
+    },
+    {
+      "parameter": 1.0,
+      "trivial": 0.17556200254837204,
+      "topological": 0.758097561834652
+    }
+  ],
+  "renyi": {
+    "cells": 4,
+    "modes": 8,
+    "threshold": -1.0,
+    "deficit": 0.7320508075688774,
+    "weight": 3.0,
+    "m2": 1.8889232176817017,
+    "floor": 0.028398829198926,
+    "fraction": 0.015034401045575706,
+    "twists": [
+      3.141592653589793,
+      3.141592653589793
+    ]
+  },
+  "circuit": {
+    "side": 512,
+    "bits": 42,
+    "rotations_per_cell": 114.0,
+    "t_per_cell": 268128.0,
+    "phase_readings": 71,
+    "deficit_floor": 0.6200445688943763
+  }
+}

@@ -1,0 +1,11 @@
+{
+  "mode": "full",
+  "passed": true,
+  "check": {
+    "qubits": 3,
+    "states": 1080,
+    "local_circuits": 16,
+    "conjugate_state_fidelity_residual": 6.661338147750939e-15,
+    "charge_commutator_norm": 0.0
+  }
+}

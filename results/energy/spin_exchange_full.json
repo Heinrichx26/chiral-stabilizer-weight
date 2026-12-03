@@ -1,0 +1,84 @@
+{
+  "mode": "full",
+  "passed": true,
+  "geometry": {
+    "torus_side": 6,
+    "spins": 72,
+    "transverse_bonds": 216,
+    "fluxes": 36,
+    "every_transverse_term_flips_flux": true,
+    "largest_commuting_transverse_star": 2,
+    "anticommuting_terms": {
+      "bonds": [
+        [
+          4,
+          12
+        ]
+      ],
+      "corners": [
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    "transverse_degree": 6,
+    "product_signs": [
+      {
+        "exchange_sign": 1,
+        "aligned": 36,
+        "transverse": -72
+      },
+      {
+        "exchange_sign": -1,
+        "aligned": 36,
+        "transverse": 72
+      }
+    ]
+  },
+  "cluster": {
+    "spins": 6,
+    "closed": true,
+    "maximal_commuting_subsets": 116,
+    "energies": [
+      {
+        "exchange": -0.1,
+        "corner": 0.1,
+        "energy": -4.412313743626866,
+        "stabilizer_minimum": -3.300000000000003,
+        "analytic_stabilizer_floor": -3.9000000000000004
+      },
+      {
+        "exchange": 0.0,
+        "corner": 0.1,
+        "energy": -4.0000000000000036,
+        "stabilizer_minimum": -3.0000000000000036,
+        "analytic_stabilizer_floor": -3.0
+      },
+      {
+        "exchange": 0.1,
+        "corner": 0.1,
+        "energy": -3.6151724252528936,
+        "stabilizer_minimum": -2.700000000000007,
+        "analytic_stabilizer_floor": -3.3000000000000003
+      },
+      {
+        "exchange": 0.25,
+        "corner": 0.1,
+        "energy": -3.1291950506011807,
+        "stabilizer_minimum": -2.500000000000001,
+        "analytic_stabilizer_floor": -3.75
+      }
+    ]
+  },
+  "couplings": {
+    "bond": 1.0,
+    "corner": 0.1,
+    "heisenberg": 0.1
+  },
+  "size_independent_energy_floor": 0.15849611900000002,
+  "gate_energy_coefficient": 7.0,
+  "exact_stabilizer_energy_per_spin": -0.55,
+  "gates_per_spin_at_ground_energy_density": 0.022642302714285717,
+  "script_sha256": "d7dfeaa432aaf53aa5e4e33b33f0c274e304000c990b488f7dfa14c3a99d0008"
+}

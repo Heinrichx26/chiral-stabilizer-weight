@@ -1,0 +1,17 @@
+{
+  "date": "2026-11-30",
+  "energy_unit": "J=1",
+  "lattice_spacing": 1,
+  "energies": "per primitive two-Majorana cell, H=i/4 sum h_ij c_i c_j",
+  "definitions": "ell=2-cos(k_x)-cos(k_y), d=(t sin(k_x), ell^p-m, t sin(k_y)), positive single-particle energy=|d|",
+  "families": ["axial_nearest", "two_step", "two_step_log"],
+  "parameters": {
+    "axial_nearest": "p=1, m=t=delta^(2/3)",
+    "two_step": "p=2, m=delta, t=delta^(3/4)",
+    "two_step_log": "p=2, m=delta sqrt[1+ln(1/delta)], t=delta/m^(1/4)"
+  },
+  "smoke": {"delta_powers_of_two": [-4], "quadrant_midpoint_sides": [96, 192], "degree_sides": [40, 64], "matching_torus_side": 6},
+  "full": {"delta_powers_of_two": [-4, -6, -8, -9, -10], "quadrant_midpoint_sides": [512, 1024], "degree_sides": [64, 128], "matching_torus_side": 8},
+  "acceptance": {"integral_mesh_change_relative": 0.001, "maximum_torus_spectral_residual_J": 1e-11, "maximum_torus_matching_residual_J": 1e-11, "max_abs_degree_deviation_from_one": 1e-9, "effective_strength_tolerance_J": 1e-11},
+  "numerical_error": "Quadrature change is an empirical discretization diagnostic. Floating-point polynomial stationary-point enumeration uses the exact analytic one-dimensional extrema reduction. Numerical values do not set or fit the exponents."
+}

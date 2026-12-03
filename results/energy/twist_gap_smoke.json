@@ -1,0 +1,17 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "mesh": 24,
+  "couplings": [
+    -0.125,
+    0.0,
+    0.125
+  ],
+  "sampled_gaps": [
+    1.9365384843136155,
+    1.9999999999999662,
+    1.9068679920945488
+  ],
+  "min_gap_floor": 0.73466,
+  "max_residual_estimate": 3.298550507780046e-11
+}

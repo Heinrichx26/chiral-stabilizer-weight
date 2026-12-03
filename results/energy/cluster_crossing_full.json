@@ -1,0 +1,36 @@
+{
+  "mode": "full",
+  "passed": true,
+  "bracket": [
+    3.4641,
+    3.46411
+  ],
+  "root": 3.4641016151377535,
+  "sectors": [
+    3,
+    4
+  ],
+  "next_gap": 1.086299496504279,
+  "differences": [
+    -6.266661198850443e-07,
+    3.253284190485317e-06
+  ],
+  "exact_inertia": {
+    "denominator": 100000,
+    "endpoint": 346410,
+    "shift": 100000,
+    "counts": [
+      0,
+      0,
+      0,
+      1,
+      1
+    ]
+  },
+  "determinant": "16*u**4*(u + 2)**4*(u + 4)**2*(u**2 - 12)",
+  "fully_polarized": [
+    -4,
+    -1
+  ],
+  "isolated_real_roots": 1
+}

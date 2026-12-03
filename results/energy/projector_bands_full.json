@@ -1,0 +1,128 @@
+{
+  "mode": "full",
+  "passed": true,
+  "models": [
+    {
+      "model": "square",
+      "mesh": 768,
+      "physical_cost": 0.6241229656190908,
+      "cost_interval": [
+        0.624100654771915,
+        0.6241452764662665
+      ],
+      "gap_interval": [
+        1.0,
+        1.0000000000009999
+      ],
+      "projector_slope_sampled": [
+        0.5000000000000001,
+        0.5000000000000001
+      ],
+      "projector_slope_upper": [
+        0.5,
+        0.5
+      ],
+      "projection_floor": 0.01599587764401774,
+      "adapted_chern_floor": 0.09323080714451418,
+      "dominant_bonds_absent": true,
+      "previous_chern_floor": 0.010358978571612686,
+      "metric_floor": 0.291375,
+      "metric_moment_upper": 0.3090967227589797,
+      "dimensionless_flat_floor": 0.5087135665374756,
+      "degree": 0.9999999999999999,
+      "flat_floor": 0.508713,
+      "flat_max_center": 0.491169157185747,
+      "flat_coefficient_error": 0.00011727627677735911,
+      "tail_upper": 0.05234801810855074,
+      "flat_fraction_floor": 0.8150554352989559,
+      "threshold": -1.0
+    },
+    {
+      "model": "honeycomb",
+      "mesh": 768,
+      "physical_cost": 0.6660744840963757,
+      "cost_interval": [
+        0.6660521732492,
+        0.6660967949435515
+      ],
+      "gap_interval": [
+        0.8657741844722397,
+        0.8660254037854385
+      ],
+      "projector_slope_sampled": [
+        0.6009252125773316,
+        0.6009252125773316
+      ],
+      "projector_slope_upper": [
+        0.6377407515865869,
+        0.6377407515865869
+      ],
+      "projection_floor": 0.008512642119099027,
+      "adapted_chern_floor": 0.04961531423021365,
+      "dominant_bonds_absent": true,
+      "previous_chern_floor": 0.005512812692245961,
+      "metric_floor": 0.297231,
+      "metric_moment_upper": 0.30300710049003426,
+      "dimensionless_flat_floor": 0.4951839196301647,
+      "degree": 1.0000000000000002,
+      "flat_floor": 0.428717,
+      "flat_max_center": 0.5046988040930579,
+      "flat_coefficient_error": 0.00011727627677735911,
+      "tail_upper": 0.05537612859560344,
+      "flat_fraction_floor": 0.6436256761096287,
+      "threshold": -1.0
+    }
+  ],
+  "finite": {
+    "side": 6,
+    "unsigned_square_bandwidth": 5.0,
+    "signed_square_bandwidth": 3.000000000000001,
+    "all_sector_floor": 0.24774664,
+    "finite_flat_cost": 0.49503669092089325,
+    "finite_honeycomb_cost": 0.6661007120250788,
+    "spectral_checks": [
+      [
+        0.8660254037844377,
+        0.6661007120250788
+      ],
+      [
+        0.18815746506529807,
+        2.9180119010700514
+      ]
+    ],
+    "polynomial_flattening": [
+      {
+        "iteration": 0,
+        "gap": 0.8660254037844387,
+        "projector_error": 3.702932357523831e-15,
+        "cost": 0.6661007120250788,
+        "lower": 0.42871435014287845,
+        "upper": 1.4851100727626805
+      },
+      {
+        "iteration": 2,
+        "gap": 0.8660254037844372,
+        "projector_error": 2.997447915507167e-15,
+        "cost": 0.5620636336920475,
+        "lower": 0.42871435014287845,
+        "upper": 0.7215327317204375
+      },
+      {
+        "iteration": 4,
+        "gap": 0.8660254037844377,
+        "projector_error": 3.2427216962203608e-15,
+        "cost": 0.4502264914789783,
+        "lower": 0.42871435014287845,
+        "upper": 0.457822403464536
+      },
+      {
+        "iteration": 7,
+        "gap": 0.8660254037844369,
+        "projector_error": 3.558181334122319e-15,
+        "cost": 0.4287143517295815,
+        "lower": 0.42871435014287845,
+        "upper": 0.42871435193099644
+      }
+    ]
+  }
+}

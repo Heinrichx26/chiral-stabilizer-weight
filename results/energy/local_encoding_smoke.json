@@ -1,0 +1,13 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "physical_qubits": 4,
+  "fermion_modes": 4,
+  "parity_sector": "even",
+  "loop_sector": 1,
+  "terms": 20,
+  "physical_stabilizer_states": 16,
+  "hamiltonians": 2,
+  "spectrum_max_residual": 1.7763568394002505e-15,
+  "physical_stabilizer_min_slack": 1.1113461662742208
+}

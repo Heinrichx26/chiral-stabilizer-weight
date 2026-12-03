@@ -1,0 +1,101 @@
+{
+  "mode": "full",
+  "projected_stabilizers": {
+    "modes": 3,
+    "stabilizer_states": 1080,
+    "trials": 128,
+    "max_residual": 4.440892098500626e-16
+  },
+  "lattices": [
+    {
+      "side": 3,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 2.220446049250313e-15,
+      "ground_energy_per_cell": -0.7989350844248254
+    },
+    {
+      "side": 4,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 1.7763568394002505e-15,
+      "ground_energy_per_cell": -0.8085148481335833
+    },
+    {
+      "side": 5,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 6.217248937900877e-15,
+      "ground_energy_per_cell": -0.810933756178648
+    },
+    {
+      "side": 6,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 2.6645352591003757e-15,
+      "ground_energy_per_cell": -0.8116684738947307
+    },
+    {
+      "side": 8,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 6.8833827526759706e-15,
+      "ground_energy_per_cell": -0.8120058963353177
+    }
+  ],
+  "bulk_ground_estimate": -0.8120614828095454,
+  "bulk_stabilizer_energy": -0.5,
+  "beta_crossing_estimate": 0.822687773219851,
+  "temperature_crossing_estimate": 1.215527971305786,
+  "interval_checks": [
+    {
+      "beta": 0.6,
+      "mesh": 96,
+      "mean_quadrature": "[0.7958894479072662946628505592534914810044, 0.7958894479072662946628505592534951793918]",
+      "lower_bound": "[0.7304396009574789355282121554351685035492, 0.7304396009574789355282121554351685035492]",
+      "upper_bound": "[0.861339294857053653797488963071818156847, 0.861339294857053653797488963071818156847]",
+      "below_stabilizer_energy": false,
+      "above_stabilizer_energy": true
+    },
+    {
+      "beta": 0.7,
+      "mesh": 96,
+      "mean_quadrature": "[0.8941519871694199271777598885965573077063, 0.894151987169419927177759888596561275423]",
+      "lower_bound": "[0.8287021402196325680431214847782343302511, 0.8287021402196325680431214847782343302511]",
+      "upper_bound": "[0.9596018341192072863123982924148842528782, 0.9596018341192072863123982924148842528782]",
+      "below_stabilizer_energy": false,
+      "above_stabilizer_energy": true
+    },
+    {
+      "beta": 0.8,
+      "mesh": 96,
+      "mean_quadrature": "[0.9815983624710550651109700080906249609258, 0.9815983624710550651109700080906300586217]",
+      "lower_bound": "[0.9161485155212677059763316042723019834706, 0.9161485155212677059763316042723019834706]",
+      "upper_bound": "[1.047048209420842424245608411908953036077, 1.047048209420842424245608411908953036077]",
+      "below_stabilizer_energy": false,
+      "above_stabilizer_energy": false
+    },
+    {
+      "beta": 0.9,
+      "mesh": 96,
+      "mean_quadrature": "[1.058922678497120356244557020588053371512, 1.058922678497120356244557020588059004857]",
+      "lower_bound": "[0.9934728315473329971099186167697303940567, 0.9934728315473329971099186167697303940567]",
+      "upper_bound": "[1.124372525446907715379195424406381982312, 1.124372525446907715379195424406381982312]",
+      "below_stabilizer_energy": false,
+      "above_stabilizer_energy": false
+    },
+    {
+      "beta": 1.0,
+      "mesh": 96,
+      "mean_quadrature": "[1.126993119454240933440949701902065118189, 1.126993119454240933440949701902071120169]",
+      "lower_bound": "[1.061543272504453574306311298083742140734, 1.061543272504453574306311298083742140734]",
+      "upper_bound": "[1.192442966404028292575588105720394097625, 1.192442966404028292575588105720394097625]",
+      "below_stabilizer_energy": true,
+      "above_stabilizer_energy": false
+    },
+    {
+      "beta": 2.0,
+      "mesh": 96,
+      "mean_quadrature": "[1.481111302814492412257447694637692653741, 1.48111130281449241225744769463769988651]",
+      "lower_bound": "[1.415661455864705053122809290819369676286, 1.415661455864705053122809290819369676286]",
+      "upper_bound": "[1.546561149764279771392086098456022863966, 1.546561149764279771392086098456022863966]",
+      "below_stabilizer_energy": true,
+      "above_stabilizer_energy": false
+    }
+  ]
+}

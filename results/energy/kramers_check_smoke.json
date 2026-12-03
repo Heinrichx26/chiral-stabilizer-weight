@@ -1,0 +1,95 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "models": [
+    {
+      "mesh": 16,
+      "mass": 1.0,
+      "spin_mixing": 0.0,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.5,
+        0.5
+      ],
+      "commutant_dimension": 2,
+      "min_row_weight": 0.4911697980409973,
+      "flat_row_cost": 1.0176604039180055,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.0176604039180055,
+      "symmetry_error": 1.1102230246251565e-15,
+      "theorem_energy_floor": 0.0010132118364233778,
+      "bulk_mesh_excess": 1.2482457101471658
+    },
+    {
+      "mesh": 16,
+      "mass": 1.0,
+      "spin_mixing": 0.7,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.6103277807866851,
+        0.6103277807866851
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.4836419039496879,
+      "flat_row_cost": 1.032716192100624,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.032716192100624,
+      "symmetry_error": 1.1102230246251565e-15,
+      "theorem_energy_floor": 0.0006800079439083071,
+      "bulk_mesh_excess": 1.3303960045851966
+    },
+    {
+      "mesh": 16,
+      "mass": 1.9,
+      "spin_mixing": 0.0,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        4.999999999999996,
+        4.999999999999996
+      ],
+      "commutant_dimension": 2,
+      "min_row_weight": 0.7838383255839765,
+      "flat_row_cost": 0.43232334883204704,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.43232334883204704,
+      "symmetry_error": 8.881784197001252e-16,
+      "theorem_energy_floor": 1.0132118364233806e-06,
+      "bulk_mesh_excess": 0.608945614798623
+    },
+    {
+      "mesh": 16,
+      "mass": 1.9,
+      "spin_mixing": 0.7,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        6.103277807866846,
+        6.103277807866846
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.7720081411132538,
+      "flat_row_cost": 0.45598371777349245,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.45598371777349234,
+      "symmetry_error": 8.881784197001252e-16,
+      "theorem_energy_floor": 6.800079439083093e-07,
+      "bulk_mesh_excess": 0.6742754319789643
+    }
+  ],
+  "finite": [
+    {
+      "side": 4,
+      "mass": 1.0,
+      "spin_mixing": 0.7,
+      "threshold": -2.0,
+      "excess": 1.315975014245728
+    },
+    {
+      "side": 4,
+      "mass": 1.9,
+      "spin_mixing": 0.7,
+      "threshold": -3.8000000000000043,
+      "excess": 0.628256020248628
+    }
+  ],
+  "dimer_frame_error": 1.6653345369377348e-16
+}

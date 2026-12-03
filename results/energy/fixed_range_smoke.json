@@ -1,0 +1,171 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "design_sha256": "e43477bf898807c8a1cb4d2d14143cd4cef3cb06fa25dde4070ba3ed979b92bc",
+  "units": "per primitive two-Majorana cell, H=i/4 sum h_ij c_i c_j",
+  "error_interpretation": "Quadrature change is an empirical discretization diagnostic. Floating-point polynomial stationary-point enumeration uses the exact analytic one-dimensional extrema reduction. Numerical values do not set or fit the exponents.",
+  "rows": [
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.0625,
+      "power": 1,
+      "mass": 0.15749013123685915,
+      "transverse": 0.15749013123685915,
+      "exact_stab_J_per_cell": -0.9212549343815705,
+      "ground_J_per_cell_quadrature": -0.9289179093251654,
+      "excess_J_per_cell_quadrature": 0.007662974943594866,
+      "excess_over_derivative": 0.007662974943594866,
+      "normalized_by_gap_power": 0.2145600770872335,
+      "mesh_difference_J_per_cell": 0.0,
+      "relative_mesh_change": 0.0,
+      "single_particle_gap_J": 0.08215544771411193,
+      "minimizing_ell": 0.13606174859440912,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.08215544771411193,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 96,
+          "excess_J_per_cell": 0.007662974943594866,
+          "grid_minimum_positive_energy_J": 0.0823996619254523
+        },
+        {
+          "quadrant_midpoint_side": 192,
+          "excess_J_per_cell": 0.007662974943594866,
+          "grid_minimum_positive_energy_J": 0.08218216832392254
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 40,
+          "degree_d_hat": 0.9999999999999999
+        },
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 6,
+        "graph_vertices": 72,
+        "matching_edges": 36,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.8425098687631407,
+        "largest_displaced_weight_J": 0.5787450656184296,
+        "finite_exact_stab_energy_J_per_cell": -0.9212549343815698,
+        "matching_energy_formula_residual_J": 6.661338147750939e-16,
+        "finite_ground_energy_J_per_cell": -0.9305345636639272,
+        "finite_positive_band_gap_J": 0.15749013123685845,
+        "native_vs_bloch_eigenvalue_residual_J": 6.217248937900877e-15
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.0625,
+      "power": 2,
+      "mass": 0.0625,
+      "transverse": 0.125,
+      "exact_stab_J_per_cell": -2.46875,
+      "ground_J_per_cell_quadrature": -2.474146844798196,
+      "excess_J_per_cell_quadrature": 0.005396844798195972,
+      "excess_over_derivative": 0.0008569548314812899,
+      "normalized_by_gap_power": 0.8667840306893023,
+      "mesh_difference_J_per_cell": 0.0,
+      "relative_mesh_change": 0.0,
+      "single_particle_gap_J": 0.0625,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297700415396751,
+      "gap_over_derivative": 0.009924257407862508,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 96,
+          "excess_J_per_cell": 0.005396844798195972,
+          "grid_minimum_positive_energy_J": 0.06256681917084563
+        },
+        {
+          "quadrant_midpoint_side": 192,
+          "excess_J_per_cell": 0.005396844798195972,
+          "grid_minimum_positive_energy_J": 0.06251672604330599
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 40,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 6,
+        "graph_vertices": 72,
+        "matching_edges": 36,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.9375,
+        "largest_displaced_weight_J": 2.0625,
+        "finite_exact_stab_energy_J_per_cell": -2.46875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.4734188848193006,
+        "finite_positive_band_gap_J": 0.06250000000000211,
+        "native_vs_bloch_eigenvalue_residual_J": 1.4210854715202004e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.0625,
+      "power": 2,
+      "mass": 0.12139470621179964,
+      "transverse": 0.10588393682405502,
+      "exact_stab_J_per_cell": -2.4393026468941,
+      "ground_J_per_cell_quadrature": -2.4468413808058647,
+      "excess_J_per_cell_quadrature": 0.0075387339117643365,
+      "excess_over_derivative": 0.001197066627480603,
+      "normalized_by_gap_power": 0.8426782101037658,
+      "mesh_difference_J_per_cell": 1.734723475976807e-18,
+      "relative_mesh_change": 2.3010806539672905e-16,
+      "single_particle_gap_J": 0.07958254022316104,
+      "minimizing_ell": 0.3318234074263601,
+      "max_directional_derivative_J": 6.297672776686353,
+      "gap_over_derivative": 0.012636817288724707,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 96,
+          "excess_J_per_cell": 0.007538733911764335,
+          "grid_minimum_positive_energy_J": 0.07961540256896897
+        },
+        {
+          "quadrant_midpoint_side": 192,
+          "excess_J_per_cell": 0.0075387339117643365,
+          "grid_minimum_positive_energy_J": 0.0796034020207622
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 40,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 6,
+        "graph_vertices": 72,
+        "matching_edges": 36,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.878605293788201,
+        "largest_displaced_weight_J": 2.0529419684120276,
+        "finite_exact_stab_energy_J_per_cell": -2.439302646894101,
+        "matching_energy_formula_residual_J": 8.881784197001252e-16,
+        "finite_ground_energy_J_per_cell": -2.4452942191155684,
+        "finite_positive_band_gap_J": 0.12139470621180024,
+        "native_vs_bloch_eigenvalue_residual_J": 2.220446049250313e-14
+      }
+    }
+  ]
+}

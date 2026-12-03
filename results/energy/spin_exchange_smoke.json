@@ -1,0 +1,70 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "geometry": {
+    "torus_side": 4,
+    "spins": 32,
+    "transverse_bonds": 96,
+    "fluxes": 16,
+    "every_transverse_term_flips_flux": true,
+    "largest_commuting_transverse_star": 2,
+    "anticommuting_terms": {
+      "bonds": [
+        [
+          4,
+          12
+        ]
+      ],
+      "corners": [
+        [
+          6,
+          10
+        ]
+      ]
+    },
+    "transverse_degree": 6,
+    "product_signs": [
+      {
+        "exchange_sign": 1,
+        "aligned": 16,
+        "transverse": -32
+      },
+      {
+        "exchange_sign": -1,
+        "aligned": 16,
+        "transverse": 32
+      }
+    ]
+  },
+  "cluster": {
+    "spins": 4,
+    "closed": false,
+    "maximal_commuting_subsets": 8,
+    "energies": [
+      {
+        "exchange": 0.0,
+        "corner": 0.1,
+        "energy": -2.2360679774997907,
+        "stabilizer_minimum": -2.0,
+        "analytic_stabilizer_floor": -2.0
+      },
+      {
+        "exchange": 0.1,
+        "corner": 0.1,
+        "energy": -2.039043487362067,
+        "stabilizer_minimum": -1.8000000000000005,
+        "analytic_stabilizer_floor": -2.2
+      }
+    ]
+  },
+  "couplings": {
+    "bond": 1.0,
+    "corner": 0.1,
+    "heisenberg": 0.1
+  },
+  "size_independent_energy_floor": 0.12378271399999999,
+  "gate_energy_coefficient": 7.0,
+  "exact_stabilizer_energy_per_spin": -0.55,
+  "gates_per_spin_at_ground_energy_density": 0.017683244857142854,
+  "script_sha256": "d7dfeaa432aaf53aa5e4e33b33f0c274e304000c990b488f7dfa14c3a99d0008"
+}

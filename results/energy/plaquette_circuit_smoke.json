@@ -1,0 +1,28 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "rotations": [
+    [
+      2,
+      1
+    ],
+    [
+      3,
+      0
+    ],
+    [
+      6,
+      5
+    ],
+    [
+      7,
+      4
+    ]
+  ],
+  "deficit_per_active_cell": 0.06066017177982119,
+  "target": 0.0503026,
+  "spectrum_floor": 0.033535,
+  "construction_ceiling": 0.829253,
+  "arbitrary_angle": 0.4636476090008061,
+  "arbitrary_rotation_ceiling": 0.426171
+}

@@ -1,0 +1,72 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "thermal": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "twists": [
+        3.141592653589793,
+        3.141592653589793
+      ],
+      "beta": 5.0,
+      "coupling": 0.0,
+      "energy": -1.7314504433396356,
+      "upper": -1.7314504433396365,
+      "filling": 0.9999999999999997
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "twists": [
+        3.141592653589793,
+        3.141592653589793
+      ],
+      "beta": 5.0,
+      "coupling": 1.0,
+      "energy": -1.711993964882629,
+      "upper": -1.4534792981013631,
+      "filling": 0.9999999999999988
+    }
+  ],
+  "coarser": [
+    {
+      "coupling": 0.0,
+      "mesh": 5,
+      "chern": -1.0000000000000002,
+      "minimum_sampled_gap": 1.9999999999999982,
+      "max_plaquette_phase": 0.4895619808005403,
+      "min_link_magnitude": 0.7836680880809177
+    },
+    {
+      "coupling": 1.0,
+      "mesh": 5,
+      "chern": -1.0,
+      "minimum_sampled_gap": 1.2929513806961825,
+      "max_plaquette_phase": 0.5733595499298686,
+      "min_link_magnitude": 0.7775734284046389
+    }
+  ],
+  "finer": [
+    {
+      "coupling": 0.0,
+      "mesh": 7,
+      "chern": -1.0,
+      "minimum_sampled_gap": 1.9999999999999973,
+      "max_plaquette_phase": 0.2651320873054295,
+      "min_link_magnitude": 0.8826558795387068
+    },
+    {
+      "coupling": 1.0,
+      "mesh": 7,
+      "chern": -1.0000000000000002,
+      "minimum_sampled_gap": 1.2929513806961825,
+      "max_plaquette_phase": 0.31534975466157555,
+      "min_link_magnitude": 0.8786020469889487
+    }
+  ]
+}

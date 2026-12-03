@@ -1,0 +1,91 @@
+{
+  "query": "Chirality, magic, and quantum correlations in multipartite quantum states Vardhan Shi Kim Zou",
+  "retrieved_at": "2026-12-02T04:22:53+00:00",
+  "sources_requested": [
+    "openalex",
+    "crossref"
+  ],
+  "result_count": 4,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Chirality, magic, and quantum correlations in multipartite quantum states",
+      "authors": [
+        "Shreya Vardhan",
+        "Bowen Shi",
+        "Isaac H. Kim",
+        "Yijian Zou"
+      ],
+      "year": 2026,
+      "venue": "SciPost Physics",
+      "doi": "10.21468/scipostphys.20.3.066",
+      "pmid": null,
+      "url": "https://doi.org/10.21468/scipostphys.20.3.066",
+      "open_access_url": null,
+      "citation_count": 1,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Multipartite quantum and classical correlations in symmetric n-qubit mixed states",
+      "authors": [
+        "Gian Luca Giorgi",
+        "Steve Campbell"
+      ],
+      "year": 2016,
+      "venue": "Quantum Information Processing",
+      "doi": "10.1007/s11128-016-1421-x",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/s11128-016-1421-x",
+      "open_access_url": null,
+      "citation_count": 2,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Nonlocality in Multipartite Quantum States",
+      "authors": [
+        "Jordi Tura i Brugués"
+      ],
+      "year": 2016,
+      "venue": "Springer Theses",
+      "doi": "10.1007/978-3-319-49571-2_4",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/978-3-319-49571-2_4",
+      "open_access_url": null,
+      "citation_count": 0,
+      "abstract": null,
+      "document_type": "book-chapter"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Quantum Correlations in Multipartite Quantum Systems",
+      "authors": [
+        "Thiago R. de Oliveira"
+      ],
+      "year": 2017,
+      "venue": "Quantum Science and Technology",
+      "doi": "10.1007/978-3-319-53412-1_5",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/978-3-319-53412-1_5",
+      "open_access_url": null,
+      "citation_count": 1,
+      "abstract": null,
+      "document_type": "book-chapter"
+    }
+  ],
+  "errors": {
+    "openalex": "OpenAlex request failed: HTTP Error 429: Too Many Requests"
+  },
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

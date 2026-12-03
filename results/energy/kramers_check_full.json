@@ -1,0 +1,203 @@
+{
+  "mode": "full",
+  "passed": true,
+  "models": [
+    {
+      "mesh": 96,
+      "mass": 1.0,
+      "spin_mixing": 0.0,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.5,
+        0.5
+      ],
+      "commutant_dimension": 2,
+      "min_row_weight": 0.49116915816324586,
+      "flat_row_cost": 1.0176616836735084,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.0176616836735082,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 0.0010132118364233778,
+      "bulk_mesh_excess": 1.2482459312381815
+    },
+    {
+      "mesh": 96,
+      "mass": 1.0,
+      "spin_mixing": 0.25,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.5153882032022076,
+        0.5153882032022076
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.4901623845897328,
+      "flat_row_cost": 1.0196752308205344,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.0196752308205344,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 0.0009536111401631792,
+      "bulk_mesh_excess": 1.2591069809648556
+    },
+    {
+      "mesh": 96,
+      "mass": 1.0,
+      "spin_mixing": 0.5,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.5590169943749475,
+        0.5590169943749475
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.48722690354828174,
+      "flat_row_cost": 1.0255461929034366,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.0255461929034364,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 0.0008105694691387021,
+      "bulk_mesh_excess": 1.2909780584691357
+    },
+    {
+      "mesh": 96,
+      "mass": 1.0,
+      "spin_mixing": 0.7,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.6103277807866851,
+        0.6103277807866851
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.4836407135762303,
+      "flat_row_cost": 1.0327185728475394,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.0327185728475394,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 0.0006800079439083071,
+      "bulk_mesh_excess": 1.3303963978168425
+    },
+    {
+      "mesh": 96,
+      "mass": 1.0,
+      "spin_mixing": 1.0,
+      "gap_floor": 1.0,
+      "derivative_ceilings": [
+        0.7071067811865476,
+        0.7071067811865476
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.47657416627291,
+      "flat_row_cost": 1.0468516674541801,
+      "node_norm": 1.0,
+      "norm_square_integral": 1.04685166745418,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 0.0005066059182116889,
+      "bulk_mesh_excess": 1.4099603294506253
+    },
+    {
+      "mesh": 96,
+      "mass": 1.9,
+      "spin_mixing": 0.0,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        4.999999999999996,
+        4.999999999999996
+      ],
+      "commutant_dimension": 2,
+      "min_row_weight": 0.7852219051564928,
+      "flat_row_cost": 0.42955618968701437,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.4295561896870141,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 1.0132118364233806e-06,
+      "bulk_mesh_excess": 0.6091423500111537
+    },
+    {
+      "mesh": 96,
+      "mass": 1.9,
+      "spin_mixing": 0.25,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        5.1538820320220715,
+        5.1538820320220715
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.7836106182073186,
+      "flat_row_cost": 0.4327787635853628,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.4327787635853626,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 9.536111401631814e-07,
+      "bulk_mesh_excess": 0.6177248089443994
+    },
+    {
+      "mesh": 96,
+      "mass": 1.9,
+      "spin_mixing": 0.5,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        5.590169943749469,
+        5.590169943749469
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.7790135409621213,
+      "flat_row_cost": 0.44197291807575745,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.44197291807575745,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 8.105694691387045e-07,
+      "bulk_mesh_excess": 0.6430259034156984
+    },
+    {
+      "mesh": 96,
+      "mass": 1.9,
+      "spin_mixing": 0.7,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        6.103277807866846,
+        6.103277807866846
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.7735656627672691,
+      "flat_row_cost": 0.45286867446546175,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.4528686744654615,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 6.800079439083093e-07,
+      "bulk_mesh_excess": 0.6745383083385112
+    },
+    {
+      "mesh": 96,
+      "mass": 1.9,
+      "spin_mixing": 1.0,
+      "gap_floor": 0.10000000000000009,
+      "derivative_ceilings": [
+        7.071067811865469,
+        7.071067811865469
+      ],
+      "commutant_dimension": 1,
+      "min_row_weight": 0.7632222998310707,
+      "flat_row_cost": 0.4735554003378586,
+      "node_norm": 1.0,
+      "norm_square_integral": 0.47355540033785853,
+      "symmetry_error": 1.7763568394002505e-15,
+      "theorem_energy_floor": 5.066059182116902e-07,
+      "bulk_mesh_excess": 0.7387916922185154
+    }
+  ],
+  "finite": [
+    {
+      "side": 6,
+      "mass": 1.0,
+      "spin_mixing": 0.7,
+      "threshold": -2.0,
+      "excess": 1.328726031040265
+    },
+    {
+      "side": 6,
+      "mass": 1.9,
+      "spin_mixing": 0.7,
+      "threshold": -3.8000000000000043,
+      "excess": 0.6639514717300274
+    }
+  ],
+  "dimer_frame_error": 1.6653345369377348e-16
+}

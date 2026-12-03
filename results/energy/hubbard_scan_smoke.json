@@ -1,0 +1,117 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "beta": 5.0,
+  "thermal": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": -2.0,
+      "twists_pi": [
+        0,
+        0
+      ],
+      "beta": 5.0,
+      "energy": -1.370182157546866,
+      "free": -1.4899602647602324,
+      "upper": -0.6292931688070647,
+      "filling": 1.0000000000000002,
+      "fock_dimension": 256,
+      "max_block": 22,
+      "sectors": 30
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": -2.0,
+      "twists_pi": [
+        0,
+        1
+      ],
+      "beta": 5.0,
+      "energy": -1.534753140506687,
+      "free": -1.6113099547443297,
+      "upper": -0.7855417221850333,
+      "filling": 0.9999999999999969,
+      "fock_dimension": 256,
+      "max_block": 22,
+      "sectors": 30
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": -2.0,
+      "twists_pi": [
+        1,
+        0
+      ],
+      "beta": 5.0,
+      "energy": -1.5347531405066865,
+      "free": -1.6113099547443297,
+      "upper": -0.7855417221850333,
+      "filling": 0.9999999999999968,
+      "fock_dimension": 256,
+      "max_block": 22,
+      "sectors": 30
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": -2.0,
+      "twists_pi": [
+        1,
+        1
+      ],
+      "beta": 5.0,
+      "energy": -1.6362792235037726,
+      "free": -1.7314504433396383,
+      "upper": -0.8370208509331332,
+      "filling": 1.0000000000000007,
+      "fock_dimension": 256,
+      "max_block": 22,
+      "sectors": 30
+    }
+  ],
+  "ground": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "twist_pi": [
+        1,
+        1
+      ],
+      "coupling": 0,
+      "energy": -1.7320508075688783,
+      "ground": -1.7320508075688774,
+      "gap": 3.46410161513775,
+      "residual": 6.529883139804535e-15,
+      "dimension": 70
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "twist_pi": [
+        1,
+        1
+      ],
+      "coupling": 2,
+      "energy": -1.6639188348340896,
+      "ground": -1.9776848760366046,
+      "gap": 2.9483508959623954,
+      "residual": 9.585933613054438e-10,
+      "dimension": 70
+    }
+  ]
+}

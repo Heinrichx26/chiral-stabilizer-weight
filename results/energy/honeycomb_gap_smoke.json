@@ -1,0 +1,234 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "moments": [
+    "3/2",
+    "3/2",
+    "45/8"
+  ],
+  "profiles": [
+    {
+      "exchange": "0",
+      "corner": "0",
+      "floor": "12432373/50000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/40",
+      "floor": "124791386487/500000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/20",
+      "floor": "1261814739373/5000000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "3/40",
+      "floor": "642285289991/2500000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/10",
+      "floor": "328904457369/1250000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/8",
+      "floor": "338565400541/1250000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "3/20",
+      "floor": "699870325311/2500000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "7/40",
+      "floor": "725641621417/2500000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/5",
+      "floor": "1508148364067/5000000000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "9/40",
+      "floor": "24525806867/78125000000"
+    },
+    {
+      "exchange": "0",
+      "corner": "1/4",
+      "floor": "1635178390707/5000000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "0",
+      "floor": "61891357/500000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/40",
+      "floor": "624106919511/5000000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/20",
+      "floor": "79938900247/625000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "3/40",
+      "floor": "41539224123/312500000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/10",
+      "floor": "698709467113/5000000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/8",
+      "floor": "370430120899/2500000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "3/20",
+      "floor": "790127834281/5000000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "7/40",
+      "floor": "211394750981/1250000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/5",
+      "floor": "906347778703/5000000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "9/40",
+      "floor": "242915137909/1250000000000"
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/4",
+      "floor": "3252637427/15625000000"
+    }
+  ],
+  "local_spin_checks": {
+    "anticommuting_transverse_triples": 2,
+    "ring_transverse_terms": 12,
+    "corner_spans": [
+      2,
+      1,
+      1,
+      2,
+      1,
+      1
+    ]
+  },
+  "nonzero_exchange_comparison": {
+    "exchange": "1/200",
+    "corner": "1/10",
+    "increment_floor": "72719532461/5000000000000",
+    "true_cost_increase_floor": "1176730490871/200000000000000",
+    "energy_floor_per_spin": "1284740645961/5000000000000",
+    "gate_density_floor": "1284740645961/35000000000000",
+    "anticommutation_weight": "7",
+    "midpoint_check": 0.019154257051485428
+  },
+  "base_floor": "12432373/50000000",
+  "mesh_for_crosscheck": 64,
+  "mass": [
+    {
+      "exchange": "0",
+      "corner": "0",
+      "increment_floor": "0",
+      "true_cost_increase_floor": "0",
+      "energy_floor_per_spin": "12432373/50000000",
+      "gate_density_floor": "12432373/300000000",
+      "anticommutation_weight": "6",
+      "midpoint_check": 0.0
+    },
+    {
+      "exchange": "0",
+      "corner": "1/10",
+      "increment_floor": "18095132369/1250000000000",
+      "true_cost_increase_floor": "18095132369/1250000000000",
+      "energy_floor_per_spin": "328904457369/1250000000000",
+      "gate_density_floor": "328904457369/8750000000000",
+      "anticommutation_weight": "7",
+      "midpoint_check": 0.019081602790918917
+    },
+    {
+      "exchange": "1/10",
+      "corner": "0",
+      "increment_floor": "0",
+      "true_cost_increase_floor": "0",
+      "energy_floor_per_spin": "61891357/500000000",
+      "gate_density_floor": "61891357/3000000000",
+      "anticommutation_weight": "6",
+      "midpoint_check": 0.0
+    },
+    {
+      "exchange": "1/10",
+      "corner": "1/10",
+      "increment_floor": "79795897113/5000000000000",
+      "true_cost_increase_floor": "0",
+      "energy_floor_per_spin": "698709467113/5000000000000",
+      "gate_density_floor": "99815638159/5000000000000",
+      "anticommutation_weight": "7",
+      "midpoint_check": 0.02064921888581379
+    }
+  ],
+  "squares": [
+    {
+      "side": 36,
+      "exchange": "0",
+      "corner": "1/10",
+      "faces": 409,
+      "stabilizer_total_floor": "-1296",
+      "trial_total": "-1636",
+      "block_floor_per_cell": "85/324",
+      "boundary_penalty_per_cell": "7/45",
+      "bulk_floor_per_cell": "173/1620"
+    },
+    {
+      "side": 36,
+      "exchange": "1/10",
+      "corner": "1/10",
+      "faces": 409,
+      "stabilizer_total_floor": "-7128/5",
+      "trial_total": "-7362/5",
+      "block_floor_per_cell": "13/360",
+      "boundary_penalty_per_cell": "1/6",
+      "bulk_floor_per_cell": "-47/360"
+    },
+    {
+      "side": 96,
+      "exchange": "0",
+      "corner": "1/10",
+      "faces": 3009,
+      "stabilizer_total_floor": "-9216",
+      "trial_total": "-12036",
+      "block_floor_per_cell": "235/768",
+      "boundary_penalty_per_cell": "7/120",
+      "bulk_floor_per_cell": "317/1280"
+    },
+    {
+      "side": 96,
+      "exchange": "1/10",
+      "corner": "1/10",
+      "faces": 3009,
+      "stabilizer_total_floor": "-50688/5",
+      "trial_total": "-54162/5",
+      "block_floor_per_cell": "193/2560",
+      "boundary_penalty_per_cell": "1/16",
+      "bulk_floor_per_cell": "33/2560"
+    }
+  ],
+  "script_sha256": "d0385bd185460f4333d7837ea6fdd78d04799591b2904f3874d0d0d875b8edf9"
+}

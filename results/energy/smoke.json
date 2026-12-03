@@ -1,0 +1,38 @@
+{
+  "mode": "smoke",
+  "projected_stabilizers": {
+    "modes": 2,
+    "stabilizer_states": 60,
+    "trials": 8,
+    "max_residual": 0.0
+  },
+  "lattices": [
+    {
+      "side": 3,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 2.220446049250313e-15,
+      "ground_energy_per_cell": -0.7989350844248254
+    },
+    {
+      "side": 4,
+      "matching_energy_per_cell": -0.5,
+      "bogoliubov_max_residual": 1.7763568394002505e-15,
+      "ground_energy_per_cell": -0.8085148481335833
+    }
+  ],
+  "bulk_ground_estimate": -0.8120614828093318,
+  "bulk_stabilizer_energy": -0.5,
+  "beta_crossing_estimate": 0.8226877732198509,
+  "temperature_crossing_estimate": 1.215527971305786,
+  "interval_checks": [
+    {
+      "beta": 2.0,
+      "mesh": 32,
+      "mean_quadrature": "[1.481111302814492409508301024699818688165, 1.481111302814492409508301024699819533768]",
+      "lower_bound": "[1.284761761965130332104385813244849757304, 1.284761761965130332104385813244849757304]",
+      "upper_bound": "[1.677460843663854486912216236154788464629, 1.677460843663854486912216236154788464629]",
+      "below_stabilizer_energy": true,
+      "above_stabilizer_energy": false
+    }
+  ]
+}

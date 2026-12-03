@@ -1,0 +1,36 @@
+{
+  "passed": true,
+  "mode": "smoke",
+  "side": 4,
+  "cases": [
+    {
+      "variant": "onsite",
+      "branch": "internal",
+      "per_cell": -0.8970779395940962,
+      "matching_residual": 1.1102230246251565e-16
+    },
+    {
+      "variant": "displaced_real",
+      "branch": "interorbital",
+      "per_cell": -1.00081022407615,
+      "matching_residual": 6.661338147750939e-16
+    },
+    {
+      "variant": "displaced_imaginary",
+      "branch": "interorbital",
+      "per_cell": -1.0043431898462805,
+      "matching_residual": 6.661338147750939e-16
+    },
+    {
+      "variant": "internal_chain",
+      "branch": "internal",
+      "per_cell": -0.9899445075252926,
+      "matching_residual": 1.1102230246251565e-16
+    }
+  ],
+  "doubled_axial": {
+    "electron_excess": 0.04934403490572414,
+    "majorana_excess": 0.02467201745286174,
+    "factor_two_residual": 6.661338147750939e-16
+  }
+}

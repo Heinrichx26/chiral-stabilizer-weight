@@ -1,0 +1,78 @@
+{
+  "passed": true,
+  "mode": "smoke",
+  "mesh": 48,
+  "unit": "electron cell, J=1",
+  "rows": [
+    {
+      "mass": 0.25,
+      "cost": 0.8746620958904789,
+      "quadrature_remainder": 0.007139470776250983,
+      "chern_bound": 0.00016185904018144816
+    },
+    {
+      "mass": 0.5,
+      "cost": 0.9292093200767084,
+      "quadrature_remainder": 0.00428368246575059,
+      "chern_bound": 0.0012948723214515853
+    },
+    {
+      "mass": 0.75,
+      "cost": 0.7635350100148692,
+      "quadrature_remainder": 0.003331753028917125,
+      "chern_bound": 0.0043701940848991
+    },
+    {
+      "mass": 1.0,
+      "cost": 0.624122965619091,
+      "quadrature_remainder": 0.002855788310500393,
+      "chern_bound": 0.010358978571612682
+    },
+    {
+      "mass": 1.25,
+      "cost": 0.5083609931953283,
+      "quadrature_remainder": 0.003331753028917125,
+      "chern_bound": 0.0043701940848991
+    },
+    {
+      "mass": 1.5,
+      "cost": 0.41421635666237844,
+      "quadrature_remainder": 0.00428368246575059,
+      "chern_bound": 0.0012948723214515853
+    },
+    {
+      "mass": 1.75,
+      "cost": 0.3400519187298343,
+      "quadrature_remainder": 0.007139470776250983,
+      "chern_bound": 0.00016185904018144816
+    },
+    {
+      "mass": 2.0,
+      "cost": 0.28451777888793917,
+      "quadrature_remainder": 0.1308996938995747,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.25,
+      "cost": 0.24513400569998822,
+      "quadrature_remainder": 0.007139470776250983,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.5,
+      "cost": 0.21608947721670946,
+      "quadrature_remainder": 0.00428368246575059,
+      "chern_bound": 0.0
+    },
+    {
+      "mass": 2.75,
+      "cost": 0.19359226778624272,
+      "quadrature_remainder": 0.003331753028917125,
+      "chern_bound": 0.0
+    }
+  ],
+  "mass_one_cost_micro": [
+    621266,
+    626980
+  ]
+}

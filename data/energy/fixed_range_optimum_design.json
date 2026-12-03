@@ -1,0 +1,78 @@
+{
+  "smoke": {
+    "ranges": [
+      1
+    ],
+    "restarts": 4,
+    "grid": 48,
+    "final_grid": 128,
+    "iterations": 300,
+    "seed": 7
+  },
+  "range3_smoke": {
+    "ranges": [3],
+    "restarts": 3,
+    "grid": 48,
+    "final_grid": 128,
+    "iterations": 500,
+    "seed": 8821,
+    "source": "fixed_range_optimum_refined.json",
+    "seeds": 2,
+    "perturbation": 0.015
+  },
+  "range3_full": {
+    "ranges": [3],
+    "restarts": 12,
+    "grid": 64,
+    "final_grid": 2048,
+    "iterations": 2400,
+    "seed": 19931,
+    "source": "fixed_range_optimum_refined.json",
+    "seeds": 2,
+    "perturbation": 0.015
+  },
+  "full": {
+    "ranges": [1, 2],
+    "restarts": 48,
+    "grid": 64,
+    "final_grid": 512,
+    "iterations": 4000,
+    "seed": 2026
+  },
+  "seeded_smoke": {
+    "ranges": [
+      1,
+      2
+    ],
+    "restarts": 3,
+    "grid": 48,
+    "final_grid": 128,
+    "iterations": 300,
+    "seed": 11,
+    "source": "fixed_range_optimum_full.json",
+    "seeds": 3,
+    "perturbation": 0.08
+  },
+  "seeded": {
+    "ranges": [1, 2],
+    "restarts": 40,
+    "grid": 64,
+    "final_grid": 512,
+    "iterations": 8000,
+    "seed": 4049,
+    "source": "fixed_range_optimum_full.json",
+    "seeds": 4,
+    "perturbation": 0.08
+  },
+  "refined": {
+    "ranges": [2],
+    "restarts": 40,
+    "grid": 64,
+    "final_grid": 512,
+    "iterations": 10000,
+    "seed": 6151,
+    "source": "fixed_range_optimum_seeded.json",
+    "seeds": 6,
+    "perturbation": 0.05
+  }
+}

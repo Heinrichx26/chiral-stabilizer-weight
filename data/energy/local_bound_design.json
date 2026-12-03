@@ -1,0 +1,4 @@
+{
+  "smoke": {"cases": [["square", 1.0, 0.0], ["square", 1.5, 0.0], ["square", 1.5, 2.0]], "grid": 96, "energy_grid": 256, "side": 6},
+  "full": {"cases": [["square", 1.0, 0.0], ["honeycomb", 1.0, 0.0], ["square", 1.5, 0.0], ["square", 1.5, 1.0], ["square", 1.5, 2.0], ["square", 1.5, 4.0]], "grid": 256, "energy_grid": 2048, "side": 10}
+}

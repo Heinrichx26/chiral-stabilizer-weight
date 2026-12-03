@@ -1,0 +1,819 @@
+{
+  "mode": "full",
+  "passed": true,
+  "design_sha256": "e43477bf898807c8a1cb4d2d14143cd4cef3cb06fa25dde4070ba3ed979b92bc",
+  "units": "per primitive two-Majorana cell, H=i/4 sum h_ij c_i c_j",
+  "error_interpretation": "Quadrature change is an empirical discretization diagnostic. Floating-point polynomial stationary-point enumeration uses the exact analytic one-dimensional extrema reduction. Numerical values do not set or fit the exponents.",
+  "rows": [
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.0625,
+      "power": 1,
+      "mass": 0.15749013123685915,
+      "transverse": 0.15749013123685915,
+      "exact_stab_J_per_cell": -0.9212549343815705,
+      "ground_J_per_cell_quadrature": -0.9289179093251654,
+      "excess_J_per_cell_quadrature": 0.007662974943594865,
+      "excess_over_derivative": 0.007662974943594865,
+      "normalized_by_gap_power": 0.21456007708723346,
+      "mesh_difference_J_per_cell": 8.673617379884035e-19,
+      "relative_mesh_change": 1.1318864336277024e-16,
+      "single_particle_gap_J": 0.08215544771411193,
+      "minimizing_ell": 0.13606174859440912,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.08215544771411193,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.007662974943594866,
+          "grid_minimum_positive_energy_J": 0.08216933638980968
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.007662974943594865,
+          "grid_minimum_positive_energy_J": 0.08215874634005364
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0000000000000002
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.842509868763141,
+        "largest_displaced_weight_J": 0.5787450656184296,
+        "finite_exact_stab_energy_J_per_cell": -0.9212549343815709,
+        "matching_energy_formula_residual_J": 4.440892098500626e-16,
+        "finite_ground_energy_J_per_cell": -0.9291316510482397,
+        "finite_positive_band_gap_J": 0.15749013123685843,
+        "native_vs_bloch_eigenvalue_residual_J": 1.0658141036401503e-14
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.0625,
+      "power": 2,
+      "mass": 0.0625,
+      "transverse": 0.125,
+      "exact_stab_J_per_cell": -2.46875,
+      "ground_J_per_cell_quadrature": -2.474146844798196,
+      "excess_J_per_cell_quadrature": 0.005396844798195971,
+      "excess_over_derivative": 0.0008569548314812897,
+      "normalized_by_gap_power": 0.8667840306893021,
+      "mesh_difference_J_per_cell": 0.0,
+      "relative_mesh_change": 0.0,
+      "single_particle_gap_J": 0.0625,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297700415396751,
+      "gap_over_derivative": 0.009924257407862508,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.005396844798195971,
+          "grid_minimum_positive_energy_J": 0.0625023529567907
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.005396844798195971,
+          "grid_minimum_positive_energy_J": 0.06250058826549747
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.9375,
+        "largest_displaced_weight_J": 2.0625,
+        "finite_exact_stab_energy_J_per_cell": -2.46875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.473871567487392,
+        "finite_positive_band_gap_J": 0.06250000000000429,
+        "native_vs_bloch_eigenvalue_residual_J": 2.842170943040401e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.0625,
+      "power": 2,
+      "mass": 0.12139470621179964,
+      "transverse": 0.10588393682405502,
+      "exact_stab_J_per_cell": -2.4393026468941,
+      "ground_J_per_cell_quadrature": -2.4468413808058647,
+      "excess_J_per_cell_quadrature": 0.007538733911764334,
+      "excess_over_derivative": 0.0011970666274806025,
+      "normalized_by_gap_power": 0.8426782101037654,
+      "mesh_difference_J_per_cell": 1.734723475976807e-18,
+      "relative_mesh_change": 2.3010806539672915e-16,
+      "single_particle_gap_J": 0.07958254022316104,
+      "minimizing_ell": 0.3318234074263601,
+      "max_directional_derivative_J": 6.297672776686353,
+      "gap_over_derivative": 0.012636817288724707,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.007538733911764336,
+          "grid_minimum_positive_energy_J": 0.07958584688764897
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.007538733911764334,
+          "grid_minimum_positive_energy_J": 0.07958259848995768
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.878605293788201,
+        "largest_displaced_weight_J": 2.0529419684120276,
+        "finite_exact_stab_energy_J_per_cell": -2.4393026468941033,
+        "matching_energy_formula_residual_J": 3.1086244689504383e-15,
+        "finite_ground_energy_J_per_cell": -2.446532875382959,
+        "finite_positive_band_gap_J": 0.08290749562188951,
+        "native_vs_bloch_eigenvalue_residual_J": 2.842170943040401e-14
+      }
+    },
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.015625,
+      "power": 1,
+      "mass": 0.06250000000000001,
+      "transverse": 0.06250000000000001,
+      "exact_stab_J_per_cell": -0.96875,
+      "ground_J_per_cell_quadrature": -0.9698823224396169,
+      "excess_J_per_cell_quadrature": 0.0011323224396169106,
+      "excess_over_derivative": 0.0011323224396169106,
+      "normalized_by_gap_power": 0.19014111718839177,
+      "mesh_difference_J_per_cell": 2.168404344971009e-19,
+      "relative_mesh_change": 1.9150060699182357e-16,
+      "single_particle_gap_J": 0.021437323142813613,
+      "minimizing_ell": 0.05882352941176472,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.021437323142813613,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.0011323224396169104,
+          "grid_minimum_positive_energy_J": 0.021447960251870308
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.0011323224396169106,
+          "grid_minimum_positive_energy_J": 0.021437868825342377
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.9375,
+        "largest_displaced_weight_J": 0.53125,
+        "finite_exact_stab_energy_J_per_cell": -0.96875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -0.9704625296457656,
+        "finite_positive_band_gap_J": 0.06250000000000042,
+        "native_vs_bloch_eigenvalue_residual_J": 7.993605777301127e-15
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.015625,
+      "power": 2,
+      "mass": 0.015625,
+      "transverse": 0.044194173824159216,
+      "exact_stab_J_per_cell": -2.4921875,
+      "ground_J_per_cell_quadrature": -2.4929641247663743,
+      "excess_J_per_cell_quadrature": 0.000776624766374216,
+      "excess_over_derivative": 0.00012332046168656748,
+      "normalized_by_gap_power": 0.9978591499035141,
+      "mesh_difference_J_per_cell": 2.168404344971009e-19,
+      "relative_mesh_change": 2.792087554836186e-16,
+      "single_particle_gap_J": 0.015625,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297614813899199,
+      "gap_over_derivative": 0.002481098076293063,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.0007766247663742158,
+          "grid_minimum_positive_energy_J": 0.015626176411958275
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.000776624766374216,
+          "grid_minimum_positive_energy_J": 0.015625294128596055
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.984375,
+        "largest_displaced_weight_J": 2.02209708691208,
+        "finite_exact_stab_energy_J_per_cell": -2.4921875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.492876765028357,
+        "finite_positive_band_gap_J": 0.015624999999999858,
+        "native_vs_bloch_eigenvalue_residual_J": 3.552713678800501e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.015625,
+      "power": 2,
+      "mass": 0.0354893355851213,
+      "transverse": 0.035999424565749415,
+      "exact_stab_J_per_cell": -2.482255332207439,
+      "ground_J_per_cell_quadrature": -2.4833899933885935,
+      "excess_J_per_cell_quadrature": 0.0011346611811543993,
+      "excess_over_derivative": 0.00018017328081130633,
+      "normalized_by_gap_power": 0.9468403346444787,
+      "mesh_difference_J_per_cell": 2.168404344971009e-19,
+      "relative_mesh_change": 1.9110588966874531e-16,
+      "single_particle_gap_J": 0.020834587259216216,
+      "minimizing_ell": 0.18040367259202922,
+      "max_directional_derivative_J": 6.297610700349729,
+      "gap_over_derivative": 0.0033083320406037797,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.0011346611811543996,
+          "grid_minimum_positive_energy_J": 0.020834830131821396
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.0011346611811543993,
+          "grid_minimum_positive_energy_J": 0.020835761997804753
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0000000000000002
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.964510664414879,
+        "largest_displaced_weight_J": 2.017999712282875,
+        "finite_exact_stab_energy_J_per_cell": -2.482255332207442,
+        "matching_energy_formula_residual_J": 2.6645352591003757e-15,
+        "finite_ground_energy_J_per_cell": -2.4831623470767665,
+        "finite_positive_band_gap_J": 0.03548933558511777,
+        "native_vs_bloch_eigenvalue_residual_J": 2.3092638912203256e-14
+      }
+    },
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.00390625,
+      "power": 1,
+      "mass": 0.024803141437003122,
+      "transverse": 0.024803141437003122,
+      "exact_stab_J_per_cell": -0.9875984292814984,
+      "ground_J_per_cell_quadrature": -0.9877684973304406,
+      "excess_J_per_cell_quadrature": 0.00017006804894218364,
+      "excess_over_derivative": 0.00017006804894218364,
+      "normalized_by_gap_power": 0.177017546921365,
+      "mesh_difference_J_per_cell": 1.0842021724855044e-19,
+      "relative_mesh_change": 6.375107959603217e-16,
+      "single_particle_gap_J": 0.005457010739786289,
+      "minimizing_ell": 0.024202835094966214,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.005457010739786289,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.00017006804894218375,
+          "grid_minimum_positive_energy_J": 0.005458528294562223
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.00017006804894218364,
+          "grid_minimum_positive_energy_J": 0.005457702386120867
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0000000000000002
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0000000000000002
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.975196858562997,
+        "largest_displaced_weight_J": 0.5124015707185017,
+        "finite_exact_stab_energy_J_per_cell": -0.9875984292814978,
+        "matching_energy_formula_residual_J": 6.661338147750939e-16,
+        "finite_ground_energy_J_per_cell": -0.9880961698612903,
+        "finite_positive_band_gap_J": 0.024803141437001013,
+        "native_vs_bloch_eigenvalue_residual_J": 8.43769498715119e-15
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.00390625,
+      "power": 2,
+      "mass": 0.00390625,
+      "transverse": 0.015625,
+      "exact_stab_J_per_cell": -2.498046875,
+      "ground_J_per_cell_quadrature": -2.498157057027123,
+      "excess_J_per_cell_quadrature": 0.00011018202712300229,
+      "excess_over_derivative": 1.7495864313114837e-05,
+      "normalized_by_gap_power": 1.1325526076613872,
+      "mesh_difference_J_per_cell": 2.710505431213761e-20,
+      "relative_mesh_change": 2.4600250167732654e-16,
+      "single_particle_gap_J": 0.00390625,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297604116671746,
+      "gap_over_derivative": 0.0006202755726830976,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.00011018202712300226,
+          "grid_minimum_positive_energy_J": 0.003906838139549561
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.00011018202712300229,
+          "grid_minimum_positive_energy_J": 0.003906397060145465
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.99609375,
+        "largest_displaced_weight_J": 2.0078125,
+        "finite_exact_stab_energy_J_per_cell": -2.498046875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.4981603193930084,
+        "finite_positive_band_gap_J": 0.0039062499999970492,
+        "native_vs_bloch_eigenvalue_residual_J": 1.9539925233402755e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.00390625,
+      "power": 2,
+      "mass": 0.00999357203416008,
+      "transverse": 0.012354632967752353,
+      "exact_stab_J_per_cell": -2.49500321398292,
+      "ground_J_per_cell_quadrature": -2.4951678252742346,
+      "excess_J_per_cell_quadrature": 0.00016461129131488563,
+      "excess_over_derivative": 2.6138719302758337e-05,
+      "normalized_by_gap_power": 1.0590267757319136,
+      "mesh_difference_J_per_cell": 5.421010862427522e-20,
+      "relative_mesh_change": 3.2932193284710027e-16,
+      "single_particle_gap_J": 0.005338593987853719,
+      "minimizing_ell": 0.0963200277135179,
+      "max_directional_derivative_J": 6.297603543931654,
+      "gap_over_derivative": 0.0008477183345398056,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 0.00016461129131488557,
+          "grid_minimum_positive_energy_J": 0.00534204665343908
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 0.00016461129131488563,
+          "grid_minimum_positive_energy_J": 0.00533900350681136
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.99000642796584,
+        "largest_displaced_weight_J": 2.0061773164838765,
+        "finite_exact_stab_energy_J_per_cell": -2.4950032139829235,
+        "matching_energy_formula_residual_J": 3.552713678800501e-15,
+        "finite_ground_energy_J_per_cell": -2.495193479496038,
+        "finite_positive_band_gap_J": 0.009993572034164488,
+        "native_vs_bloch_eigenvalue_residual_J": 2.3092638912203256e-14
+      }
+    },
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.001953125,
+      "power": 1,
+      "mass": 0.015625000000000003,
+      "transverse": 0.015625000000000003,
+      "exact_stab_J_per_cell": -0.9921875,
+      "ground_J_per_cell_quadrature": -0.9922539104892714,
+      "excess_J_per_cell_quadrature": 6.64104892713906e-05,
+      "excess_over_derivative": 6.64104892713906e-05,
+      "normalized_by_gap_power": 0.1731405871004795,
+      "mesh_difference_J_per_cell": 4.502962672875421e-16,
+      "relative_mesh_change": 6.7804991685481855e-12,
+      "single_particle_gap_J": 0.002740806310334467,
+      "minimizing_ell": 0.015384615384615389,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.002740806310334467,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 6.64104892709403e-05,
+          "grid_minimum_positive_energy_J": 0.002741009757083572
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 6.64104892713906e-05,
+          "grid_minimum_positive_energy_J": 0.0027414950946988907
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0000000000000002
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.984375,
+        "largest_displaced_weight_J": 0.5078125,
+        "finite_exact_stab_energy_J_per_cell": -0.9921875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -0.9924748642894848,
+        "finite_positive_band_gap_J": 0.015624999999999712,
+        "native_vs_bloch_eigenvalue_residual_J": 9.325873406851315e-15
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.001953125,
+      "power": 2,
+      "mass": 0.001953125,
+      "transverse": 0.009290680585958758,
+      "exact_stab_J_per_cell": -2.4990234375,
+      "ground_J_per_cell_quadrature": -2.4990647354024036,
+      "excess_J_per_cell_quadrature": 4.129790240364436e-05,
+      "excess_over_derivative": 6.557717525044326e-06,
+      "normalized_by_gap_power": 1.2006614840723182,
+      "mesh_difference_J_per_cell": 2.0328790734103208e-20,
+      "relative_mesh_change": 4.922475368218528e-16,
+      "single_particle_gap_J": 0.001953125,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297603128821138,
+      "gap_over_derivative": 0.0003101378349901845,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 4.129790240364438e-05,
+          "grid_minimum_positive_energy_J": 0.0019535408385555906
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 4.129790240364436e-05,
+          "grid_minimum_positive_energy_J": 0.0019532289847936702
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0000000000000002
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0000000000000002
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.998046875,
+        "largest_displaced_weight_J": 2.0046453402929796,
+        "finite_exact_stab_energy_J_per_cell": -2.4990234375,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.4990722896765334,
+        "finite_positive_band_gap_J": 0.001953125000002346,
+        "native_vs_bloch_eigenvalue_residual_J": 2.842170943040401e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.001953125,
+      "power": 2,
+      "mass": 0.005254713803324051,
+      "transverse": 0.007254254239470303,
+      "exact_stab_J_per_cell": -2.497372643098338,
+      "ground_J_per_cell_quadrature": -2.4974347409272477,
+      "excess_J_per_cell_quadrature": 6.209782890950431e-05,
+      "excess_over_derivative": 9.860550072579e-06,
+      "normalized_by_gap_power": 1.1170446805048604,
+      "mesh_difference_J_per_cell": 1.3552527156068805e-20,
+      "relative_mesh_change": 2.1824478237103938e-16,
+      "single_particle_gap_J": 0.0026898558438325426,
+      "minimizing_ell": 0.07003815758359873,
+      "max_directional_derivative_J": 6.297602917933643,
+      "gap_over_derivative": 0.0004271237610381336,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 6.20978289095043e-05,
+          "grid_minimum_positive_energy_J": 0.0026902360782056546
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 6.209782890950431e-05,
+          "grid_minimum_positive_energy_J": 0.002690054961121594
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.994745286196675,
+        "largest_displaced_weight_J": 2.003627127119735,
+        "finite_exact_stab_energy_J_per_cell": -2.4973726430983416,
+        "matching_energy_formula_residual_J": 3.552713678800501e-15,
+        "finite_ground_energy_J_per_cell": -2.497466159829733,
+        "finite_positive_band_gap_J": 0.00525471380332474,
+        "native_vs_bloch_eigenvalue_residual_J": 3.019806626980426e-14
+      }
+    },
+    {
+      "family": "axial_nearest",
+      "control_delta": 0.0009765625,
+      "power": 1,
+      "mass": 0.009843133202303699,
+      "transverse": 0.009843133202303699,
+      "exact_stab_J_per_cell": -0.9950784333988482,
+      "ground_J_per_cell_quadrature": -0.9951044749414285,
+      "excess_J_per_cell_quadrature": 2.604154258035651e-05,
+      "excess_over_derivative": 2.604154258035651e-05,
+      "normalized_by_gap_power": 0.17043126301981296,
+      "mesh_difference_J_per_cell": 2.860082640556219e-14,
+      "relative_mesh_change": 1.0982769671692254e-09,
+      "single_particle_gap_J": 0.0013743206840841264,
+      "minimizing_ell": 0.009747190309736756,
+      "max_directional_derivative_J": 1.0,
+      "gap_over_derivative": 0.0013743206840841264,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 2.6041542551755682e-05,
+          "grid_minimum_positive_energy_J": 0.0013744763814178898
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 2.604154258035651e-05,
+          "grid_minimum_positive_energy_J": 0.001374360182684842
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 0.9999999999999996
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0000000000000002
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 1,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 1.9901568667976963,
+        "largest_displaced_weight_J": 0.5049215666011518,
+        "finite_exact_stab_energy_J_per_cell": -0.9950784333988468,
+        "matching_energy_formula_residual_J": 1.3322676295501878e-15,
+        "finite_ground_energy_J_per_cell": -0.9952492625769372,
+        "finite_positive_band_gap_J": 0.00984313320230395,
+        "native_vs_bloch_eigenvalue_residual_J": 1.021405182655144e-14
+      }
+    },
+    {
+      "family": "two_step",
+      "control_delta": 0.0009765625,
+      "power": 2,
+      "mass": 0.0009765625,
+      "transverse": 0.005524271728019902,
+      "exact_stab_J_per_cell": -2.49951171875,
+      "ground_J_per_cell_quadrature": -2.4995271519063875,
+      "excess_J_per_cell_quadrature": 1.5433156387575022e-05,
+      "excess_over_derivative": 2.4506398589722035e-06,
+      "normalized_by_gap_power": 1.2690897135973422,
+      "mesh_difference_J_per_cell": 0.0,
+      "relative_mesh_change": 0.0,
+      "single_particle_gap_J": 0.0009765625,
+      "minimizing_ell": 0.0,
+      "max_directional_derivative_J": 6.297602779564548,
+      "gap_over_derivative": 0.00015506892609500612,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 1.5433156387575022e-05,
+          "grid_minimum_positive_energy_J": 0.0009768565033602043
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 1.5433156387575022e-05,
+          "grid_minimum_positive_energy_J": 0.0009766360259204055
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.9990234375,
+        "largest_displaced_weight_J": 2.0027621358640104,
+        "finite_exact_stab_energy_J_per_cell": -2.49951171875,
+        "matching_energy_formula_residual_J": 0.0,
+        "finite_ground_energy_J_per_cell": -2.4995334249512116,
+        "finite_positive_band_gap_J": 0.0009765624999989257,
+        "native_vs_bloch_eigenvalue_residual_J": 2.398081733190338e-14
+      }
+    },
+    {
+      "family": "two_step_log",
+      "control_delta": 0.0009765625,
+      "power": 2,
+      "mass": 0.00275028015887482,
+      "transverse": 0.004264379131881497,
+      "exact_stab_J_per_cell": -2.4986248599205627,
+      "ground_J_per_cell_quadrature": -2.4986481674777297,
+      "excess_J_per_cell_quadrature": 2.3307557167117865e-05,
+      "excess_over_derivative": 3.701020573802996e-06,
+      "normalized_by_gap_power": 1.1758343785365324,
+      "mesh_difference_J_per_cell": 6.776263578034403e-21,
+      "relative_mesh_change": 2.9073246627468567e-16,
+      "single_particle_gap_J": 0.0013525671096625623,
+      "minimizing_ell": 0.05079742131373288,
+      "max_directional_derivative_J": 6.2976027023724725,
+      "gap_over_derivative": 0.0002147749188993797,
+      "quadrature_levels": [
+        {
+          "quadrant_midpoint_side": 512,
+          "excess_J_per_cell": 2.3307557167117858e-05,
+          "grid_minimum_positive_energy_J": 0.0013534568595352482
+        },
+        {
+          "quadrant_midpoint_side": 1024,
+          "excess_J_per_cell": 2.3307557167117865e-05,
+          "grid_minimum_positive_energy_J": 0.0013526600081108723
+        }
+      ],
+      "degree_checks": [
+        {
+          "side": 64,
+          "degree_d_hat": 1.0000000000000002
+        },
+        {
+          "side": 128,
+          "degree_d_hat": 1.0000000000000002
+        }
+      ],
+      "torus": {
+        "torus_side": 8,
+        "graph_vertices": 128,
+        "matching_edges": 64,
+        "observed_manhattan_range": 2,
+        "optimal_matching": "all intracell Majorana pairs",
+        "intracell_weight_J": 4.997249719841125,
+        "largest_displaced_weight_J": 2.002132189565941,
+        "finite_exact_stab_energy_J_per_cell": -2.4986248599205654,
+        "matching_energy_formula_residual_J": 2.6645352591003757e-15,
+        "finite_ground_energy_J_per_cell": -2.498671716665518,
+        "finite_positive_band_gap_J": 0.0027502801588727955,
+        "native_vs_bloch_eigenvalue_residual_J": 2.842170943040401e-14
+      }
+    }
+  ]
+}

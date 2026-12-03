@@ -1,0 +1,88 @@
+{
+  "query": "Anurag Anshu concentration bounds energy distributions separable finite correlation length states local Hamiltonians",
+  "retrieved_at": "2026-12-02T14:36:59+00:00",
+  "sources_requested": [
+    "crossref"
+  ],
+  "result_count": 4,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Concentration bounds for quantum states with finite correlation length on quantum spin lattice systems",
+      "authors": [
+        "Anurag Anshu"
+      ],
+      "year": 2016,
+      "venue": "New Journal of Physics",
+      "doi": "10.1088/1367-2630/18/8/083011",
+      "pmid": null,
+      "url": "https://doi.org/10.1088/1367-2630/18/8/083011",
+      "open_access_url": null,
+      "citation_count": 33,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Concentration bounds for quantum states and limitations on the QAOA from polynomial approximations",
+      "authors": [
+        "Anurag Anshu",
+        "Tony Metger"
+      ],
+      "year": 2023,
+      "venue": "Quantum",
+      "doi": "10.22331/q-2023-05-11-999",
+      "pmid": null,
+      "url": "https://doi.org/10.22331/q-2023-05-11-999",
+      "open_access_url": null,
+      "citation_count": 12,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Fermionic Hamiltonians without trivial low-energy states",
+      "authors": [
+        "Yaroslav Herasymenko",
+        "Anurag Anshu",
+        "Barbara M. Terhal",
+        "Jonas Helsen"
+      ],
+      "year": 2024,
+      "venue": "Physical Review A",
+      "doi": "10.1103/physreva.109.052431",
+      "pmid": null,
+      "url": "https://doi.org/10.1103/physreva.109.052431",
+      "open_access_url": null,
+      "citation_count": 3,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Characterizing finite length local cohomology in terms of bounds on Koszul cohomology",
+      "authors": [
+        "Patricia Klein"
+      ],
+      "year": 2020,
+      "venue": "Journal of Algebra",
+      "doi": "10.1016/j.jalgebra.2019.09.026",
+      "pmid": null,
+      "url": "https://doi.org/10.1016/j.jalgebra.2019.09.026",
+      "open_access_url": null,
+      "citation_count": 0,
+      "abstract": null,
+      "document_type": "journal-article"
+    }
+  ],
+  "errors": {},
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

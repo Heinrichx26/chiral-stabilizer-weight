@@ -1,0 +1,71 @@
+{
+  "query": "Arad Kuwahara Landau Connecting global and local energy distributions quantum spin models",
+  "retrieved_at": "2026-12-02T14:34:11+00:00",
+  "sources_requested": [
+    "crossref"
+  ],
+  "result_count": 3,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Connecting global and local energy distributions in quantum spin models on a lattice",
+      "authors": [
+        "Itai Arad",
+        "Tomotaka Kuwahara",
+        "Zeph Landau"
+      ],
+      "year": 2016,
+      "venue": "Journal of Statistical Mechanics: Theory and Experiment",
+      "doi": "10.1088/1742-5468/2016/03/033301",
+      "pmid": null,
+      "url": "https://doi.org/10.1088/1742-5468/2016/03/033301",
+      "open_access_url": null,
+      "citation_count": 53,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Local reversibility and entanglement structure of many-body ground states",
+      "authors": [
+        "Tomotaka Kuwahara",
+        "Itai Arad",
+        "Luigi Amico",
+        "Vlatko Vedral"
+      ],
+      "year": 2017,
+      "venue": "Quantum Science and Technology",
+      "doi": "10.1088/2058-9565/aa523d",
+      "pmid": null,
+      "url": "https://doi.org/10.1088/2058-9565/aa523d",
+      "open_access_url": null,
+      "citation_count": 16,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Place-dependence of renewable energy technologies",
+      "authors": [
+        "Deyu Li"
+      ],
+      "year": null,
+      "venue": null,
+      "doi": "10.33540/449",
+      "pmid": null,
+      "url": "https://doi.org/10.33540/449",
+      "open_access_url": null,
+      "citation_count": 0,
+      "abstract": null,
+      "document_type": "dissertation"
+    }
+  ],
+  "errors": {},
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

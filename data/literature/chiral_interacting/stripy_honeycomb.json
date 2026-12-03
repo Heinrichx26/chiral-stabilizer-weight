@@ -1,0 +1,129 @@
+{
+  "query": "Kitaev-Heisenberg Model on a Honeycomb Lattice Possible Exotic Phases in Iridium Oxides",
+  "retrieved_at": "2026-12-02T04:03:25+00:00",
+  "sources_requested": [
+    "openalex",
+    "crossref"
+  ],
+  "result_count": 6,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Kitaev-Heisenberg Model on a Honeycomb Lattice: Possible Exotic Phases in Iridium Oxides<mml:math xmlns:mml=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><mml:msub><mml:mi>A</mml:mi><mml:mn>2</mml:mn></mml:msub><mml:msub><mml:mi>IrO</mml:mi><mml:mn>3</mml:mn></mml:msub></mml:math>",
+      "authors": [
+        "Jiří Chaloupka",
+        "George Jackeli",
+        "Giniyat Khaliullin"
+      ],
+      "year": 2010,
+      "venue": "Physical Review Letters",
+      "doi": "10.1103/physrevlett.105.027204",
+      "pmid": null,
+      "url": "https://doi.org/10.1103/physrevlett.105.027204",
+      "open_access_url": null,
+      "citation_count": 1018,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Topological triple-vortex lattice stabilized by mixed frustration in expanded honeycomb Kitaev-Heisenberg model",
+      "authors": [
+        "Xiaoyan Yao",
+        "Shuai Dong"
+      ],
+      "year": 2016,
+      "venue": "Scientific Reports",
+      "doi": "10.1038/srep26750",
+      "pmid": null,
+      "url": "https://doi.org/10.1038/srep26750",
+      "open_access_url": null,
+      "citation_count": 21,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Spin-1 Kitaev-Heisenberg model on a honeycomb lattice",
+      "authors": [
+        "Xiao-Yu Dong",
+        "D. N. Sheng"
+      ],
+      "year": 2020,
+      "venue": "Physical Review B",
+      "doi": "10.1103/physrevb.102.121102",
+      "pmid": null,
+      "url": "https://doi.org/10.1103/physrevb.102.121102",
+      "open_access_url": null,
+      "citation_count": 52,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Zigzag order and phase competition in expanded Kitaev–Heisenberg model on honeycomb lattice",
+      "authors": [
+        "Xiaoyan Yao"
+      ],
+      "year": 2015,
+      "venue": "Physics Letters A",
+      "doi": "10.1016/j.physleta.2015.03.028",
+      "pmid": null,
+      "url": "https://doi.org/10.1016/j.physleta.2015.03.028",
+      "open_access_url": null,
+      "citation_count": 2,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Thermal properties of spin-S Kitaev-Heisenberg model on a honeycomb lattice",
+      "authors": [
+        "Takafumi Suzuki",
+        "Youhei Yamaji"
+      ],
+      "year": 2018,
+      "venue": "Physica B: Condensed Matter",
+      "doi": "10.1016/j.physb.2017.09.105",
+      "pmid": null,
+      "url": "https://doi.org/10.1016/j.physb.2017.09.105",
+      "open_access_url": null,
+      "citation_count": 15,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "High-temperature thermodynamics of the honeycomb-lattice Kitaev-Heisenberg model: A high-temperature series expansion study",
+      "authors": [
+        "R. R. P. Singh",
+        "J. Oitmaa"
+      ],
+      "year": 2017,
+      "venue": "Physical Review B",
+      "doi": "10.1103/physrevb.96.144414",
+      "pmid": null,
+      "url": "https://doi.org/10.1103/physrevb.96.144414",
+      "open_access_url": null,
+      "citation_count": 19,
+      "abstract": null,
+      "document_type": "journal-article"
+    }
+  ],
+  "errors": {
+    "openalex": "OpenAlex request failed: HTTP Error 429: Too Many Requests"
+  },
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

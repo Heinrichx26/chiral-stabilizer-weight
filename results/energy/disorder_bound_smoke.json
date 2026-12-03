@@ -1,0 +1,27 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "finite_torus_checks": [
+    {
+      "side": 5,
+      "open_side": 3,
+      "seed": 4172,
+      "gap": 0.9056282865270173,
+      "torus_bott": 1.0,
+      "reference": {
+        "strong": 50,
+        "weak": 50,
+        "row_sum_residual": 7.105427357601002e-15
+      },
+      "excitation": 17.906678720104217,
+      "distance_squared": 10.224225221247348,
+      "row_loss": 7.931820361840112,
+      "boundary_trace_norm": 20.447294023590715,
+      "cross_term": -7.877069988307987,
+      "bookkeeping_residual": 3.552713678800501e-15,
+      "open_excess": 1.6744188689376287,
+      "open_gap": 0.0
+    }
+  ],
+  "max_trace_residual": 3.552713678800501e-15
+}

@@ -1,0 +1,62 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "universal_lower": 0.06079177878354874,
+  "small_gap_lower": 0.07957747154594767,
+  "intracell_lower": 0.15915494309189535,
+  "upper_limit": 0.2335441386068288,
+  "textures": [
+    {
+      "radius": 1.0,
+      "range_in_each_coordinate": 24,
+      "target_abs_chern": 1,
+      "gap_sampled": 0.8689890941280018,
+      "velocity_sampled": [
+        2.866187301652898,
+        2.8661873016528983
+      ],
+      "normalized_sampled": 0.2583835023703406,
+      "normalized_analytic_lower": 0.15915494309189535,
+      "normalized_analytic_upper": 0.8707911583399709
+    },
+    {
+      "radius": 0.7,
+      "range_in_each_coordinate": 40,
+      "target_abs_chern": 2,
+      "gap_sampled": 0.8966500520633793,
+      "velocity_sampled": [
+        4.177603118173954,
+        4.1754282216768
+      ],
+      "normalized_sampled": 0.25205217210380504,
+      "normalized_analytic_lower": 0.15915494309189535,
+      "normalized_analytic_upper": 0.6203528102805508
+    }
+  ],
+  "models": [
+    {
+      "model": "square",
+      "hopping_range": 1,
+      "majorana_abs_chern": 2,
+      "cost": 0.6241229656190908,
+      "gap": 1.0,
+      "velocity": [
+        1.0,
+        1.0
+      ],
+      "normalized": 0.3120614828095454
+    },
+    {
+      "model": "honeycomb",
+      "hopping_range": 1,
+      "majorana_abs_chern": 2,
+      "cost": 0.6660744840963757,
+      "gap": 0.8657741844722397,
+      "velocity": [
+        1.2018504251546631,
+        1.2018504251546631
+      ],
+      "normalized": 0.7412756741368478
+    }
+  ]
+}

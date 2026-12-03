@@ -1,0 +1,71 @@
+{
+  "query": "Simulation of quantum circuits by low-rank stabilizer decompositions Bravyi Browne Calpin Campbell Gosset Howard stabilizer fidelity multiplicative",
+  "retrieved_at": "2026-12-02T14:42:10+00:00",
+  "sources_requested": [
+    "crossref"
+  ],
+  "result_count": 3,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Simulation of quantum circuits by low-rank stabilizer decompositions",
+      "authors": [
+        "Sergey Bravyi",
+        "Dan Browne",
+        "Padraic Calpin",
+        "Earl Campbell",
+        "David Gosset",
+        "Mark Howard"
+      ],
+      "year": 2019,
+      "venue": "Quantum",
+      "doi": "10.22331/q-2019-09-02-181",
+      "pmid": null,
+      "url": "https://doi.org/10.22331/q-2019-09-02-181",
+      "open_access_url": null,
+      "citation_count": 329,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Improved upper bounds on the stabilizer rank of magic states",
+      "authors": [
+        "Hammam Qassim",
+        "Hakop Pashayan",
+        "David Gosset"
+      ],
+      "year": 2021,
+      "venue": "Quantum",
+      "doi": "10.22331/q-2021-12-20-606",
+      "pmid": null,
+      "url": "https://doi.org/10.22331/q-2021-12-20-606",
+      "open_access_url": null,
+      "citation_count": 44,
+      "abstract": null,
+      "document_type": "journal-article"
+    },
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Special Case: Simulating Stabilizer Circuits",
+      "authors": [],
+      "year": 2009,
+      "venue": "Quantum Circuit Simulation",
+      "doi": "10.1007/978-90-481-3065-8_5",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/978-90-481-3065-8_5",
+      "open_access_url": null,
+      "citation_count": 0,
+      "abstract": null,
+      "document_type": "book-chapter"
+    }
+  ],
+  "errors": {},
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

@@ -1,0 +1,21 @@
+{
+  "normalization": "g vx vy / (abs(C) Delta^3), Majorana Chern number, primitive 2pi-periodic coordinates",
+  "smoke": {
+    "cones": [[1.0, 24, 128]],
+    "packed_cones": [[0.7, 40, 160, false, [[1.23, 0.47]]]],
+    "radial_nodes": 40,
+    "matching_tori": [4],
+    "audit_mesh": 32,
+    "intracell_mesh": 48,
+    "audit_cases": ["onsite", "shifted"]
+  },
+  "full": {
+    "cones": [[1.0, 32, 192], [1.0, 64, 384], [0.5, 128, 512], [0.25, 256, 768], [1.0, 128, 512], [0.5, 256, 1024], [0.25, 512, 1536]],
+    "packed_cones": [[0.5, 256, 1024, false, [[1.23, 0.47]]], [0.5, 256, 1024, true, [[1.23, 0.47]]], [0.5, 256, 1024, true, [[1.23, 0.47], [-0.48, 1.71]]]],
+    "radial_nodes": 88,
+    "matching_tori": [4, 6, 8, 10],
+    "audit_mesh": 64,
+    "intracell_mesh": 96,
+    "audit_cases": ["onsite", "shifted", "multiband", "opposite", "charge_three", "atomic", "internal", "moving_mixture", "negative"]
+  }
+}

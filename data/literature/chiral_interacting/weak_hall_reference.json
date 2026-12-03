@@ -1,0 +1,32 @@
+{
+  "query": "Universality of the Hall Conductivity in Interacting Electron Systems Giuliani Mastropietro Porta",
+  "retrieved_at": "2026-12-02T10:09:39+00:00",
+  "sources_requested": [
+    "crossref"
+  ],
+  "result_count": 1,
+  "results": [
+    {
+      "sources": [
+        "crossref"
+      ],
+      "title": "Universality of the Hall Conductivity in Interacting Electron Systems",
+      "authors": [
+        "Alessandro Giuliani",
+        "Vieri Mastropietro",
+        "Marcello Porta"
+      ],
+      "year": 2016,
+      "venue": "Communications in Mathematical Physics",
+      "doi": "10.1007/s00220-016-2714-8",
+      "pmid": null,
+      "url": "https://doi.org/10.1007/s00220-016-2714-8",
+      "open_access_url": null,
+      "citation_count": 58,
+      "abstract": null,
+      "document_type": "journal-article"
+    }
+  ],
+  "errors": {},
+  "verification_note": "Verify every cited work through Crossref and the publisher or DOI landing page before use."
+}

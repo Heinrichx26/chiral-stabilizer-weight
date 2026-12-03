@@ -1,0 +1,390 @@
+{
+  "10.1063/5.0021068": {
+    "title": [
+      "Classification of translation invariant topological Pauli stabilizer codes for prime dimensional qudits on two-dimensional lattices"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0002-1087-6853",
+        "authenticated-orcid": false,
+        "given": "Jeongwan",
+        "family": "Haah",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "Microsoft Quantum and Microsoft Research , Redmond, Washington 98052, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2021,
+          1,
+          1
+        ]
+      ]
+    },
+    "volume": "62",
+    "article-number": "012201",
+    "page": null,
+    "container-title": [
+      "Journal of Mathematical Physics"
+    ],
+    "DOI": "10.1063/5.0021068"
+  },
+  "10.1063/5.0022944": {
+    "title": [
+      "Hall conductance and the statistics of flux insertions in gapped interacting lattice systems"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0000-0003-3903-5158",
+        "authenticated-orcid": false,
+        "given": "Anton",
+        "family": "Kapustin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "California Institute of Technology , Pasadena, California 91125, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-8479-1924",
+        "authenticated-orcid": false,
+        "given": "Nikita",
+        "family": "Sopenko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "California Institute of Technology , Pasadena, California 91125, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          10,
+          1
+        ]
+      ]
+    },
+    "volume": "61",
+    "article-number": "101901",
+    "page": null,
+    "container-title": [
+      "Journal of Mathematical Physics"
+    ],
+    "DOI": "10.1063/5.0022944"
+  },
+  "10.1007/s00220-019-03444-1": {
+    "title": [
+      "Local Commuting Projector Hamiltonians and the Quantum Hall Effect"
+    ],
+    "author": [
+      {
+        "given": "Anton",
+        "family": "Kapustin",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-9313-7799",
+        "authenticated-orcid": false,
+        "given": "Lukasz",
+        "family": "Fidkowski",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2019,
+          5,
+          9
+        ]
+      ]
+    },
+    "volume": "373",
+    "article-number": null,
+    "page": "763-769",
+    "container-title": [
+      "Communications in Mathematical Physics"
+    ],
+    "DOI": "10.1007/s00220-019-03444-1"
+  },
+  "10.1103/PhysRevB.101.045137": {
+    "title": [
+      "Thermal Hall conductance and a relative topological invariant of gapped two-dimensional systems"
+    ],
+    "author": [
+      {
+        "given": "Anton",
+        "family": "Kapustin",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "name": "California Institute of Technology, Pasadena, California 91125, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-6099-7717",
+        "authenticated-orcid": true,
+        "given": "Lev",
+        "family": "Spodyneiko",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "name": "California Institute of Technology, Pasadena, California 91125, USA"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2020,
+          1,
+          31
+        ]
+      ]
+    },
+    "volume": "101",
+    "article-number": "045137",
+    "page": null,
+    "container-title": [
+      "Physical Review B"
+    ],
+    "DOI": "10.1103/physrevb.101.045137"
+  },
+  "10.1103/PhysRevLett.128.176402": {
+    "title": [
+      "Chiral Central Charge from a Single Bulk Wave Function"
+    ],
+    "author": [
+      {
+        "given": "Isaac H.",
+        "family": "Kim",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0689-9964",
+        "authenticated-orcid": true,
+        "given": "Bowen",
+        "family": "Shi",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "given": "Kohtaro",
+        "family": "Kato",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0002-0335-9508",
+        "authenticated-orcid": true,
+        "given": "Victor V.",
+        "family": "Albert",
+        "sequence": "additional",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2022,
+          4,
+          28
+        ]
+      ]
+    },
+    "volume": "128",
+    "article-number": "176402",
+    "page": null,
+    "container-title": [
+      "Physical Review Letters"
+    ],
+    "DOI": "10.1103/physrevlett.128.176402"
+  },
+  "10.1016/j.aop.2005.10.005": {
+    "title": [
+      "Anyons in an exactly solved model and beyond"
+    ],
+    "author": [
+      {
+        "given": "Alexei",
+        "family": "Kitaev",
+        "sequence": "first",
+        "affiliation": [],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2006,
+          1
+        ]
+      ]
+    },
+    "volume": "321",
+    "article-number": null,
+    "page": "2-111",
+    "container-title": [
+      "Annals of Physics"
+    ],
+    "DOI": "10.1016/j.aop.2005.10.005"
+  },
+  "10.1103/ybft-6cb4": {
+    "title": [
+      "Digital quantum simulation of the Kitaev quantum spin liquid"
+    ],
+    "author": [
+      {
+        "ORCID": "https://orcid.org/0009-0005-7172-1483",
+        "authenticated-orcid": true,
+        "given": "Seongjun",
+        "family": "Park",
+        "sequence": "first",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05apxxy63",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Korea Advanced Institute of Science and Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      },
+      {
+        "ORCID": "https://orcid.org/0000-0003-1863-4901",
+        "authenticated-orcid": true,
+        "given": "Eun-Gook",
+        "family": "Moon",
+        "sequence": "additional",
+        "affiliation": [
+          {
+            "id": [
+              {
+                "id": "https://ror.org/05apxxy63",
+                "id-type": "ROR",
+                "asserted-by": "publisher"
+              }
+            ],
+            "name": "Korea Advanced Institute of Science and Technology"
+          }
+        ],
+        "role": [
+          {
+            "vocabulary": "crossref",
+            "role": "author"
+          }
+        ]
+      }
+    ],
+    "published": {
+      "date-parts": [
+        [
+          2025,
+          11,
+          19
+        ]
+      ]
+    },
+    "volume": "112",
+    "article-number": "205123",
+    "page": null,
+    "container-title": [
+      "Physical Review B"
+    ],
+    "DOI": "10.1103/ybft-6cb4"
+  }
+}

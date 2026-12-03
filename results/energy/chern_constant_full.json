@@ -1,0 +1,968 @@
+{
+  "mode": "full",
+  "passed": true,
+  "analytic_lower": 0.06079177878354874,
+  "analytic_upper": 0.2335441386068288,
+  "upper_over_lower": 3.8417059556419777,
+  "fixed_charge_small_gap_lower": 0.07957747154594767,
+  "small_gap_ratio": 2.934802200544679,
+  "finite_range": [
+    {
+      "radius": 1.0,
+      "range_in_each_coordinate": 32,
+      "mesh": 192,
+      "chern_mesh_side": 192,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -1.0000000000000002,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9526740628872516,
+      "other_weight_max": 0.060042200263982146,
+      "energy_cost_grid": 0.021818816364889915,
+      "energy_density_quadrature_change": 2.7200464103316335e-15,
+      "gap_sampled": 0.9212887044204395,
+      "gap_analytic_lower": 0.7922349951940062,
+      "velocity_sampled": [
+        2.9763363910730103,
+        2.976336391073011
+      ],
+      "velocity_analytic_upper": 3.141592653589793,
+      "velocity_analytic_lower": 2.4888796408182348,
+      "energy_cost_analytic_lower": 0.015396261677277765,
+      "normalized_sampled": 0.2471769542792376,
+      "normalized_analytic_lower": 0.15915494309189535,
+      "normalized_analytic_upper": 0.46968523139435703
+    },
+    {
+      "radius": 1.0,
+      "range_in_each_coordinate": 64,
+      "mesh": 384,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -1.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9526740628872516,
+      "other_weight_max": 0.06077888230333682,
+      "energy_cost_grid": 0.023142147788670242,
+      "energy_density_quadrature_change": 1.1102230246251565e-16,
+      "gap_sampled": 0.9783275929602608,
+      "gap_analytic_lower": 0.9448342696834883,
+      "velocity_sampled": [
+        3.0961627562399,
+        3.0961627562399
+      ],
+      "velocity_analytic_upper": 3.141592653589793,
+      "velocity_analytic_lower": 2.968284400497524,
+      "energy_cost_analytic_lower": 0.021467993889087274,
+      "normalized_sampled": 0.2369181426245368,
+      "normalized_analytic_lower": 0.1891483174335689,
+      "normalized_analytic_upper": 0.27688667813501533
+    },
+    {
+      "radius": 0.5,
+      "range_in_each_coordinate": 128,
+      "mesh": 512,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -0.9999999999999999,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9881685157218129,
+      "other_weight_max": 0.015270780912807551,
+      "energy_cost_grid": 0.005782004724519563,
+      "energy_density_quadrature_change": 4.651834473179406e-14,
+      "gap_sampled": 0.97773253019573,
+      "gap_analytic_lower": 0.9431158339137391,
+      "velocity_sampled": [
+        6.189809225923949,
+        6.18980922592395
+      ],
+      "velocity_analytic_upper": 6.283185307179586,
+      "velocity_analytic_lower": 5.925771550615228,
+      "energy_cost_analytic_lower": 0.005349904875575475,
+      "normalized_sampled": 0.23701333189610366,
+      "normalized_analytic_lower": 0.18786067104278925,
+      "normalized_analytic_upper": 0.27840296950800875
+    },
+    {
+      "radius": 0.25,
+      "range_in_each_coordinate": 256,
+      "mesh": 768,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -0.9999999999999999,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9970421289304532,
+      "other_weight_max": 0.003828393086022919,
+      "energy_cost_grid": 0.001445022858324152,
+      "energy_density_quadrature_change": 8.082701175027296e-12,
+      "gap_sampled": 0.9774096148845938,
+      "gap_analytic_lower": 0.9422283928443813,
+      "velocity_sampled": [
+        12.376897715658348,
+        12.376897715658348
+      ],
+      "velocity_analytic_upper": 12.566370614359172,
+      "velocity_analytic_lower": 11.840391187854504,
+      "energy_cost_analytic_lower": 0.001335269334004946,
+      "normalized_sampled": 0.23706557869916456,
+      "normalized_analytic_lower": 0.18719790199175343,
+      "normalized_analytic_upper": 0.2791903550424155
+    },
+    {
+      "radius": 1.0,
+      "range_in_each_coordinate": 128,
+      "mesh": 512,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -1.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9526740628872516,
+      "other_weight_max": 0.06098039256727371,
+      "energy_cost_grid": 0.023524522925501112,
+      "energy_density_quadrature_change": 6.772360450213455e-15,
+      "gap_sampled": 0.9943213286898532,
+      "gap_analytic_lower": 0.9857789584784348,
+      "velocity_sampled": [
+        3.1296953018632045,
+        3.129695301863204
+      ],
+      "velocity_analytic_upper": 3.141592653589793,
+      "velocity_analytic_lower": 3.0969159340192483,
+      "energy_cost_analytic_lower": 0.023097131292856045,
+      "normalized_sampled": 0.23439301995878084,
+      "normalized_analytic_lower": 0.2215220063352415,
+      "normalized_analytic_upper": 0.24379811331105863
+    },
+    {
+      "radius": 0.5,
+      "range_in_each_coordinate": 256,
+      "mesh": 1024,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -1.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9881685157218129,
+      "other_weight_max": 0.015300305195914576,
+      "energy_cost_grid": 0.005880648929283139,
+      "energy_density_quadrature_change": 1.7208456881689926e-15,
+      "gap_sampled": 0.9942419876784256,
+      "gap_analytic_lower": 0.9855570982110954,
+      "velocity_sampled": [
+        6.259055760069513,
+        6.259055760069513
+      ],
+      "velocity_analytic_upper": 6.283185307179586,
+      "velocity_analytic_lower": 6.192437878866503,
+      "energy_cost_analytic_lower": 0.005772075938325088,
+      "normalized_sampled": 0.23440485081027074,
+      "normalized_analytic_lower": 0.2213376798450578,
+      "normalized_analytic_upper": 0.24396279567707668
+    },
+    {
+      "radius": 0.25,
+      "range_in_each_coordinate": 512,
+      "mesh": 1536,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 1,
+      "minimum_center_distance": null,
+      "occupied_chern_sampled": -1.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9970421289304532,
+      "other_weight_max": 0.0038386099201778855,
+      "energy_cost_grid": 0.001470098066970127,
+      "energy_density_quadrature_change": 6.468159341466162e-13,
+      "gap_sampled": 0.9941996258487582,
+      "gap_analytic_lower": 0.9854443488821343,
+      "velocity_sampled": [
+        12.517754895587231,
+        12.517754895587231
+      ],
+      "velocity_analytic_upper": 12.566370614359172,
+      "velocity_analytic_lower": 12.38345890787876,
+      "energy_cost_analytic_lower": 0.0014427386000026088,
+      "normalized_sampled": 0.23441122670694428,
+      "normalized_analytic_lower": 0.2212440429730125,
+      "normalized_analytic_upper": 0.24404654405562196
+    }
+  ],
+  "two_orbital_multiple_charges": [
+    {
+      "radius": 0.5,
+      "range_in_each_coordinate": 256,
+      "mesh": 1024,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          1.23,
+          0.47
+        ],
+        [
+          -1.23,
+          -0.47
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 2,
+      "minimum_center_distance": 2.633476789341421,
+      "occupied_chern_sampled": -2.0000000000000004,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9763370314436257,
+      "other_weight_max": 0.030052225609622188,
+      "energy_cost_grid": 0.011761297858498443,
+      "energy_density_quadrature_change": 2.7755575615628914e-16,
+      "gap_sampled": 0.9942425189072015,
+      "gap_analytic_lower": 0.9855570982110954,
+      "velocity_sampled": [
+        6.258804833259531,
+        6.258728924755602
+      ],
+      "velocity_analytic_upper": 6.283185307179586,
+      "velocity_analytic_lower": 6.192437878866503,
+      "energy_cost_analytic_lower": 0.011544151876650177,
+      "normalized_sampled": 0.23438283811535296,
+      "normalized_analytic_lower": 0.2213376798450578,
+      "normalized_analytic_upper": 0.24396279567707668
+    },
+    {
+      "radius": 0.5,
+      "range_in_each_coordinate": 256,
+      "mesh": 1024,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.23,
+          0.47
+        ],
+        [
+          -1.23,
+          -0.47
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 3,
+      "minimum_center_distance": 1.3167383946707105,
+      "occupied_chern_sampled": -3.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9645055471654386,
+      "other_weight_max": 0.04339304498533997,
+      "energy_cost_grid": 0.017641946137413378,
+      "energy_density_quadrature_change": 1.2212453270876722e-15,
+      "gap_sampled": 0.994241989425683,
+      "gap_analytic_lower": 0.9855570982110954,
+      "velocity_sampled": [
+        6.259055756865593,
+        6.259054898439909
+      ],
+      "velocity_analytic_upper": 6.283185307179586,
+      "velocity_analytic_lower": 6.192437878866503,
+      "energy_cost_analytic_lower": 0.017316227814975268,
+      "normalized_sampled": 0.23440480854379286,
+      "normalized_analytic_lower": 0.2213376798450578,
+      "normalized_analytic_upper": 0.24396279567707668
+    },
+    {
+      "radius": 0.5,
+      "range_in_each_coordinate": 256,
+      "mesh": 1024,
+      "chern_mesh_side": 128,
+      "disk_centers": [
+        [
+          0.0,
+          0.0
+        ],
+        [
+          1.23,
+          0.47
+        ],
+        [
+          -1.23,
+          -0.47
+        ],
+        [
+          -0.48,
+          1.71
+        ],
+        [
+          0.48,
+          -1.71
+        ]
+      ],
+      "number_of_majorana_orbitals": 2,
+      "target_abs_chern": 5,
+      "minimum_center_distance": 1.3167383946707105,
+      "occupied_chern_sampled": -5.0,
+      "radial_moment_refinement_max": 1.4432899320127035e-15,
+      "onsite_weight": 0.9408425786090643,
+      "other_weight_max": 0.06345317268310831,
+      "energy_cost_grid": 0.029403243879956797,
+      "energy_density_quadrature_change": 1.4432899320127035e-15,
+      "gap_sampled": 0.9942419896999233,
+      "gap_analytic_lower": 0.9855570982110954,
+      "velocity_sampled": [
+        6.259055527948748,
+        6.259054898226905
+      ],
+      "velocity_analytic_upper": 6.283185307179586,
+      "velocity_analytic_lower": 6.192437878866503,
+      "energy_cost_analytic_lower": 0.028860379691625446,
+      "normalized_sampled": 0.23440480230073696,
+      "normalized_analytic_lower": 0.2213376798450578,
+      "normalized_analytic_upper": 0.24396279567707668
+    }
+  ],
+  "pair_identity_tests": [
+    {
+      "name": "onsite",
+      "mesh": 64,
+      "fiber_dimension": 2,
+      "copies": 1,
+      "chern_from_pairs": 0.9999999999999994,
+      "chern_from_links": 1.0,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            0,
+            0
+          ],
+          "amplitude": 0.4911691581632459,
+          "curvature": 0.15915494309189526,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 0.0,
+          "direct_bound": 0.5000000000000002,
+          "moving_bound": 0.25441542091837716
+        }
+      ]
+    },
+    {
+      "name": "shifted",
+      "mesh": 64,
+      "fiber_dimension": 2,
+      "copies": 1,
+      "chern_from_pairs": 0.9999999999999999,
+      "chern_from_links": 1.0,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.6802162693876297,
+          "curvature": 0.15915494309189532,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 6.880334703052907e-21,
+          "direct_bound": 3.2229397855839195,
+          "moving_bound": 1.631747191538009
+        }
+      ]
+    },
+    {
+      "name": "multiband",
+      "mesh": 64,
+      "fiber_dimension": 4,
+      "copies": 1,
+      "chern_from_pairs": 0.9999999999999994,
+      "chern_from_links": 0.9999999999999997,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.4770912554000635,
+          "curvature": 0.1546586139333557,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 5.120436840517125e-20,
+          "direct_bound": 2.913776429376973,
+          "moving_bound": 2.4261002680859423
+        },
+        {
+          "orbitals": [
+            2,
+            3
+          ],
+          "displacement": [
+            1,
+            -2
+          ],
+          "amplitude": 0.9713379748520299,
+          "curvature": 0.004496329158539564,
+          "stokes_residual": 1.734723475976807e-18,
+          "phase_square_residual": 1.3471995245633252e-21,
+          "direct_bound": 2.913776429376973,
+          "moving_bound": 0.1398765294661164
+        }
+      ]
+    },
+    {
+      "name": "opposite",
+      "mesh": 64,
+      "fiber_dimension": 4,
+      "copies": 1,
+      "chern_from_pairs": -1.743934249004316e-16,
+      "chern_from_links": -7.067899292141149e-17,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.4770912554000635,
+          "curvature": 0.15016228477481613,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 1.7694637632628493e-20,
+          "direct_bound": 3.84182983715339,
+          "moving_bound": 3.0770924106463253
+        },
+        {
+          "orbitals": [
+            2,
+            3
+          ],
+          "displacement": [
+            1,
+            -2
+          ],
+          "amplitude": 0.4770912554000635,
+          "curvature": -0.15016228477481616,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 1.1886376246873044e-19,
+          "direct_bound": 3.84182983715339,
+          "moving_bound": 3.1185180032869737
+        }
+      ]
+    },
+    {
+      "name": "charge_three",
+      "mesh": 64,
+      "fiber_dimension": 6,
+      "copies": 1,
+      "chern_from_pairs": 2.999999999999998,
+      "chern_from_links": 3.0,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.4770912554000635,
+          "curvature": 0.15864847723920933,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 6.44952212001016e-20,
+          "direct_bound": 5.376671598003447,
+          "moving_bound": 4.049830016490106
+        },
+        {
+          "orbitals": [
+            2,
+            3
+          ],
+          "displacement": [
+            1,
+            -2
+          ],
+          "amplitude": 0.45578268492642443,
+          "curvature": 0.15057119783341474,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 5.62685520823645e-20,
+          "direct_bound": 5.376671598003447,
+          "moving_bound": 4.340705990116248
+        },
+        {
+          "orbitals": [
+            4,
+            5
+          ],
+          "displacement": [
+            3,
+            -2
+          ],
+          "amplitude": 0.46923181912645484,
+          "curvature": 0.16824515420306166,
+          "stokes_residual": 2.7755575615628914e-17,
+          "phase_square_residual": 1.9899547625934518e-19,
+          "direct_bound": 5.376671598003447,
+          "moving_bound": 4.989567359203754
+        }
+      ]
+    },
+    {
+      "name": "atomic",
+      "mesh": 64,
+      "fiber_dimension": 2,
+      "copies": 1,
+      "chern_from_pairs": 3.275708787022702e-18,
+      "chern_from_links": -2.0440846378909514e-15,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 1.0,
+          "curvature": 5.213452455842197e-19,
+          "stokes_residual": 5.213452455842197e-19,
+          "phase_square_residual": 0.0,
+          "direct_bound": 1.0000000000000004,
+          "moving_bound": 0.0
+        }
+      ]
+    },
+    {
+      "name": "internal",
+      "mesh": 64,
+      "fiber_dimension": 8,
+      "copies": 2,
+      "chern_from_pairs": 0.9999999999999994,
+      "chern_from_links": 0.9999999999999999,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            0,
+            0
+          ],
+          "amplitude": 0.4421165870180336,
+          "curvature": 0.13149679560428257,
+          "stokes_residual": 1.3877787807814457e-17,
+          "phase_square_residual": 0.0,
+          "direct_bound": 1.9500000000000035,
+          "moving_bound": 1.0878726553148366
+        },
+        {
+          "orbitals": [
+            4,
+            5
+          ],
+          "displacement": [
+            0,
+            0
+          ],
+          "amplitude": 0.4421165870180336,
+          "curvature": 0.13149679560428257,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 0.0,
+          "direct_bound": 1.9500000000000035,
+          "moving_bound": 1.0878726553148366
+        },
+        {
+          "orbitals": [
+            2,
+            6
+          ],
+          "displacement": [
+            1,
+            0
+          ],
+          "amplitude": 0.5155264766669385,
+          "curvature": 0.027658147487612677,
+          "stokes_residual": 6.938893903907228e-18,
+          "phase_square_residual": 0.0,
+          "direct_bound": 1.9500000000000035,
+          "moving_bound": 1.0658417513327372
+        },
+        {
+          "orbitals": [
+            3,
+            7
+          ],
+          "displacement": [
+            1,
+            0
+          ],
+          "amplitude": 0.5155264766669385,
+          "curvature": 0.02765814748761268,
+          "stokes_residual": 3.469446951953614e-18,
+          "phase_square_residual": 0.0,
+          "direct_bound": 1.9500000000000035,
+          "moving_bound": 1.0658417513327372
+        }
+      ]
+    },
+    {
+      "name": "moving_mixture",
+      "mesh": 64,
+      "fiber_dimension": 4,
+      "copies": 1,
+      "chern_from_pairs": 0.9999999999999994,
+      "chern_from_links": 0.9999999999999994,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.4657341697454528,
+          "curvature": 0.14910562015503087,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 2.763728389959549e-20,
+          "direct_bound": 3.654287266809342,
+          "moving_bound": 3.008868052591814
+        },
+        {
+          "orbitals": [
+            2,
+            3
+          ],
+          "displacement": [
+            1,
+            -2
+          ],
+          "amplitude": 0.9024810670236215,
+          "curvature": 0.010049322936864384,
+          "stokes_residual": 1.1275702593849246e-17,
+          "phase_square_residual": 7.492406964951114e-21,
+          "direct_bound": 3.654287266809342,
+          "moving_bound": 0.5603962074268645
+        }
+      ]
+    },
+    {
+      "name": "negative",
+      "mesh": 64,
+      "fiber_dimension": 2,
+      "copies": 1,
+      "chern_from_pairs": -0.9999999999999997,
+      "chern_from_links": -1.0,
+      "pairs": [
+        {
+          "orbitals": [
+            0,
+            1
+          ],
+          "displacement": [
+            2,
+            -1
+          ],
+          "amplitude": 0.4911691581632459,
+          "curvature": -0.1591549430918953,
+          "stokes_residual": 0.0,
+          "phase_square_residual": 1.8201106897395827e-20,
+          "direct_bound": 2.314858059064394,
+          "moving_bound": 1.9521180312793391
+        }
+      ]
+    }
+  ],
+  "supercell_test": {
+    "shape": [
+      3,
+      2
+    ],
+    "mesh": 48,
+    "supercell_matching": [
+      {
+        "orbitals": [
+          0,
+          4
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "amplitude": 1.5648648360409279e-18,
+        "curvature": 0.15915494309189773,
+        "stokes_residual": 4.163336342344337e-17,
+        "phase_square_residual": 0.0,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 0.7500000000000002
+      },
+      {
+        "orbitals": [
+          1,
+          3
+        ],
+        "displacement": [
+          0,
+          1
+        ],
+        "amplitude": 0.33298182947670346,
+        "curvature": 0.1591549430918977,
+        "stokes_residual": 1.9012569296705806e-15,
+        "phase_square_residual": 0.0,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 0.5002636278924725
+      },
+      {
+        "orbitals": [
+          2,
+          11
+        ],
+        "displacement": [
+          -1,
+          0
+        ],
+        "amplitude": 0.5664769037279226,
+        "curvature": 0.15915494309189776,
+        "stokes_residual": 2.345346139520643e-15,
+        "phase_square_residual": 0.0,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 0.32514232220405814
+      },
+      {
+        "orbitals": [
+          5,
+          8
+        ],
+        "displacement": [
+          4,
+          -4
+        ],
+        "amplitude": 0.0002053492166060134,
+        "curvature": 0.15915494309189776,
+        "stokes_residual": 2.958744360626042e-14,
+        "phase_square_residual": 7.060695115079155e-19,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 2.499486626958486
+      },
+      {
+        "orbitals": [
+          6,
+          10
+        ],
+        "displacement": [
+          1,
+          0
+        ],
+        "amplitude": 1.4561840254110882e-18,
+        "curvature": 0.15915494309189776,
+        "stokes_residual": 6.938893903907228e-17,
+        "phase_square_residual": 0.0,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 0.7500000000000002
+      },
+      {
+        "orbitals": [
+          7,
+          9
+        ],
+        "displacement": [
+          1,
+          -1
+        ],
+        "amplitude": 0.05804696366455141,
+        "curvature": 0.15915494309189776,
+        "stokes_residual": 2.6645352591003757e-15,
+        "phase_square_residual": 4.1673644921268573e-20,
+        "direct_bound": 0.5000000000000002,
+        "moving_bound": 0.9419530363354488
+      }
+    ],
+    "max_bond_error": 1.8912680274698617e-16,
+    "max_gradient_change": 8.881784197001252e-16,
+    "enlarged_torus_chern": 6.0,
+    "chern_per_primitive_copy": 1.000000000000015
+  },
+  "optimal_internal_matching": [
+    {
+      "side": 4,
+      "matched_internal_bonds": 16,
+      "all_bonds_optimal": true,
+      "gap": 1.0,
+      "velocity": [
+        4.0,
+        1.0
+      ],
+      "cost_finite_torus": 0.4495928316711213,
+      "flat_cost_for_same_signed_matching": 0.2637471703647474,
+      "elementary_bulk_cost_lower": 0.27323954473516276,
+      "universal_bulk_cost_lower": 0.015197944695887184,
+      "physical_fourier_discrepancy": 2.220446049250313e-16,
+      "flat_fourier_discrepancy": 5.551115123125783e-17
+    },
+    {
+      "side": 6,
+      "matched_internal_bonds": 36,
+      "all_bonds_optimal": true,
+      "gap": 1.0,
+      "velocity": [
+        4.0,
+        1.0
+      ],
+      "cost_finite_torus": 0.5162194273203953,
+      "flat_cost_for_same_signed_matching": 0.23350608931571232,
+      "elementary_bulk_cost_lower": 0.27323954473516276,
+      "universal_bulk_cost_lower": 0.015197944695887184,
+      "physical_fourier_discrepancy": 2.220446049250313e-16,
+      "flat_fourier_discrepancy": 1.1102230246251565e-16
+    },
+    {
+      "side": 8,
+      "matched_internal_bonds": 64,
+      "all_bonds_optimal": true,
+      "gap": 1.0,
+      "velocity": [
+        4.0,
+        1.0
+      ],
+      "cost_finite_torus": 0.5312397807969509,
+      "flat_cost_for_same_signed_matching": 0.22527396739988614,
+      "elementary_bulk_cost_lower": 0.27323954473516276,
+      "universal_bulk_cost_lower": 0.015197944695887184,
+      "physical_fourier_discrepancy": 0.0,
+      "flat_fourier_discrepancy": 1.6653345369377348e-16
+    },
+    {
+      "side": 10,
+      "matched_internal_bonds": 100,
+      "all_bonds_optimal": true,
+      "gap": 1.0,
+      "velocity": [
+        4.0,
+        1.0
+      ],
+      "cost_finite_torus": 0.5359399812543848,
+      "flat_cost_for_same_signed_matching": 0.2222802046862996,
+      "elementary_bulk_cost_lower": 0.27323954473516276,
+      "universal_bulk_cost_lower": 0.015197944695887184,
+      "physical_fourier_discrepancy": 6.661338147750939e-16,
+      "flat_fourier_discrepancy": 3.3306690738754696e-16
+    }
+  ],
+  "two_band_intracell_lower": 0.15915494309189535,
+  "any_band_intracell_lower": 0.15915494309189535,
+  "intracell_ratio": 1.4674011002723395,
+  "intracell_multiband": {
+    "number_of_majorana_orbitals": 4,
+    "mesh": 96,
+    "mixing_angle": 0.03,
+    "gap": 0.5,
+    "onsite_weight_floor": 1.2900078749114068,
+    "competitor_weight_ceiling": 1.2099921250885932,
+    "onsite_weights": [
+      1.4993250506234812,
+      1.4993250506234812
+    ],
+    "strongest_competitor": 0.9995500337489874,
+    "chern_links": 0.9999999999999989,
+    "chern_pairs": 0.9999999999999997,
+    "chern_trace": 0.9999999999999994,
+    "constant_reference_residual": 1.6190752470265442e-17,
+    "trace_weight_error": 1.1102230246251565e-16,
+    "slopes_sampled": [
+      0.9997750168744939,
+      1.0002247808151536
+    ],
+    "intracell_floor_using_sampled_slopes": 0.01989437291742054,
+    "flat_defect_times_gap": 0.08409545143168248,
+    "physical_matching_cost": 0.20778312770770802
+  },
+  "benchmark_models": [
+    {
+      "model": "square",
+      "majorana_abs_chern": 2,
+      "gap_lower": 1.0,
+      "projector_slope_upper": [
+        0.5,
+        0.5
+      ],
+      "new_floor": 0.12158355756709747,
+      "old_floor": 0.01599587764401774,
+      "fraction_using_cost_upper": 0.19480009246480096,
+      "intracell_matching_floor": 0.3183098861837907,
+      "intracell_fraction_using_cost_upper": 0.5099932630844712
+    },
+    {
+      "model": "honeycomb",
+      "majorana_abs_chern": 2,
+      "gap_lower": 0.8657741844722397,
+      "projector_slope_upper": [
+        0.6377407515865869,
+        0.6377407515865869
+      ],
+      "new_floor": 0.06470400287930755,
+      "old_floor": 0.008512642119099027,
+      "fraction_using_cost_upper": 0.09713903950669948,
+      "intracell_matching_floor": 0.16939727874619825,
+      "intracell_fraction_using_cost_upper": 0.2543133070630581
+    }
+  ]
+}

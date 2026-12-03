@@ -1,0 +1,54 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "mesh": 100,
+  "cutoff": 22,
+  "semiaxes": [
+    0.54,
+    0.43
+  ],
+  "rows": [
+    {
+      "charge": 1,
+      "link_chern": -1.0,
+      "curvature": -1.0000066198418207,
+      "subtracted_curvature": -0.999916368732923,
+      "sampled_gap": 0.8943571398632298,
+      "sampled_derivative": [
+        9.486115423314256,
+        10.45738094810359
+      ],
+      "onsite_weight": 0.9873637182524408,
+      "max_intercell_weight": 0.01482310064671896,
+      "finite_cost": 0.0062750252843867815,
+      "smooth_cost": 0.006318140873779601
+    },
+    {
+      "charge": 2,
+      "link_chern": -2.0,
+      "curvature": -2.0000077547141366,
+      "subtracted_curvature": -1.999838334563836,
+      "sampled_gap": 0.8913215135511982,
+      "sampled_derivative": [
+        9.486745193542012,
+        10.489149078841407
+      ],
+      "onsite_weight": 0.9747274365048816,
+      "max_intercell_weight": 0.02964620129343791,
+      "finite_cost": 0.012549465560698636,
+      "smooth_cost": 0.012636281747559196
+    }
+  ],
+  "scaled_cost_relative_spread": 4.661400141148242e-05,
+  "mixed_projector": {
+    "strong_rows": 2,
+    "completed_rows": 4,
+    "displacement": [
+      2,
+      -1
+    ],
+    "squared_distance": 0.857800509409192,
+    "row_loss": 1.7156010188183832,
+    "constant_curvature_integral_residual": 9.025110889766267e-05
+  }
+}

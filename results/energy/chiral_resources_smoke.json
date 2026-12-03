@@ -1,0 +1,212 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "rounding": [
+    {
+      "qubits": 2,
+      "stabilizer_states": 60,
+      "conjugation_error": 6.661338147750939e-16,
+      "cases": [
+        {
+          "nullity": 1,
+          "rotations": 1,
+          "energy": -0.6816889440874714,
+          "stabilizer_threshold": -2.7479180782005685,
+          "anticommutation_weight": 3.6893029217744346,
+          "erased_weight": 0.29519957603800795,
+          "commuting_pivots": 1
+        },
+        {
+          "nullity": 2,
+          "rotations": 2,
+          "energy": 0.8041188948540268,
+          "stabilizer_threshold": -2.7479180782005685,
+          "anticommutation_weight": 3.6893029217744346,
+          "erased_weight": 3.353582782874434,
+          "commuting_pivots": 2
+        },
+        {
+          "nullity": 2,
+          "rotations": 3,
+          "energy": -0.8698118980268074,
+          "stabilizer_threshold": -2.7479180782005685,
+          "anticommutation_weight": 3.6893029217744346,
+          "erased_weight": 3.353582782874434,
+          "commuting_pivots": 2
+        },
+        {
+          "nullity": 1,
+          "rotations": 1,
+          "energy": -0.8603164656087755,
+          "stabilizer_threshold": -1.20308948311283,
+          "anticommutation_weight": 2.264807129671172,
+          "erased_weight": 0.3265339790987416,
+          "commuting_pivots": 1
+        },
+        {
+          "nullity": 1,
+          "rotations": 2,
+          "energy": 1.1035055872088129,
+          "stabilizer_threshold": -1.20308948311283,
+          "anticommutation_weight": 2.264807129671172,
+          "erased_weight": 0.3265339790987416,
+          "commuting_pivots": 1
+        },
+        {
+          "nullity": 1,
+          "rotations": 3,
+          "energy": -0.14002969974371332,
+          "stabilizer_threshold": -1.20308948311283,
+          "anticommutation_weight": 2.264807129671172,
+          "erased_weight": 0.23762082085592473,
+          "commuting_pivots": 1
+        },
+        {
+          "nullity": 0,
+          "rotations": 1,
+          "energy": -0.21814775593425273,
+          "stabilizer_threshold": -1.6887544353684496,
+          "anticommutation_weight": 2.652288495418406,
+          "erased_weight": 0,
+          "commuting_pivots": 0
+        },
+        {
+          "nullity": 1,
+          "rotations": 2,
+          "energy": -0.8781365040077391,
+          "stabilizer_threshold": -1.6887544353684496,
+          "anticommutation_weight": 2.652288495418406,
+          "erased_weight": 0.16447722870715853,
+          "commuting_pivots": 1
+        },
+        {
+          "nullity": 0,
+          "rotations": 3,
+          "energy": -0.38262498464141115,
+          "stabilizer_threshold": -1.6887544353684496,
+          "anticommutation_weight": 2.652288495418406,
+          "erased_weight": 0,
+          "commuting_pivots": 0
+        }
+      ]
+    }
+  ],
+  "hexagon": {
+    "spectrum": [
+      -4.0,
+      -4.0,
+      -4.0,
+      -4.0,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -3.464101615138,
+      -2.0,
+      -2.0,
+      -2.0,
+      -2.0,
+      -2.0,
+      -2.0,
+      -2.0,
+      -2.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      -0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      0.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      2.0,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      3.464101615138,
+      4.0,
+      4.0,
+      4.0,
+      4.0
+    ],
+    "ground_energy": -4.0,
+    "degeneracy": 4,
+    "stabilizer_threshold": -3.0,
+    "magnetic_moments": [
+      2.934200827490229e-18,
+      0.0,
+      -5.578870698741412e-15,
+      4.9146578883893245e-17,
+      0.0,
+      1.0460382560140147e-15,
+      1.5468899575333454e-16,
+      0.0,
+      -3.722716579446228e-15,
+      -4.670117276505687e-15,
+      0.0,
+      -3.722716579446228e-15,
+      -4.625913706472904e-15,
+      0.0,
+      1.7763568394002505e-15,
+      1.7687848004398967e-15,
+      0.0,
+      -5.800915303666443e-15
+    ],
+    "tiled_trial_energy_per_spin": -0.6666666666666666,
+    "bond_threshold_per_spin": -0.5,
+    "excess_per_spin": 0.16666666666666666,
+    "positive_window_abs_kappa_over_j": [
+      0,
+      1
+    ],
+    "corner_pair_commutators_checked": 66,
+    "hexagon_charpoly_verified": true
+  },
+  "zero_flux": {
+    "degree": 8,
+    "interval_numerators": [
+      24864746,
+      30911501
+    ],
+    "denominator": 100000000,
+    "lower": 0.24864746007664734,
+    "upper": 0.3091150068138921,
+    "first_moments": [
+      1,
+      3,
+      15,
+      93,
+      639
+    ]
+  },
+  "script_sha256": "97e8c6ca94416a6bd7130c1673fa787511acf2e56df0294a4dc464ed88c8db25"
+}

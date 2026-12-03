@@ -1,0 +1,11 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "check": {
+    "qubits": 2,
+    "states": 60,
+    "local_circuits": 2,
+    "conjugate_state_fidelity_residual": 1.5543122344752192e-15,
+    "charge_commutator_norm": 0.0
+  }
+}

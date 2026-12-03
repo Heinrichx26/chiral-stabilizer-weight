@@ -1,0 +1,165 @@
+{
+  "2506.09156v2": {
+    "arxiv_id": [
+      "2506.09156"
+    ],
+    "title": [
+      "Digital Quantum Simulation of the Kitaev Quantum Spin Liquid"
+    ],
+    "author": [
+      "Park, Seongjun",
+      "Moon, Eun-Gook"
+    ],
+    "date": [
+      "2025/06/10"
+    ],
+    "doi": [
+      "10.1103/ybft-6cb4"
+    ],
+    "source": "https://arxiv.org/abs/2506.09156v2"
+  },
+  "2507.08939v3": {
+    "arxiv_id": [
+      "2507.08939"
+    ],
+    "title": [
+      "Probing chiral topological order of the Kitaev honeycomb on a trapped ion processor"
+    ],
+    "author": [
+      "Ali, Ammar",
+      "Gibbs, Joe",
+      "Kumaran, Keerthi",
+      "Muruganandam, Varadharajan",
+      "Xiao, Bo",
+      "Kairys, Paul",
+      "Halász, Gábor",
+      "Banerjee, Arnab",
+      "Lotshaw, Phillip C."
+    ],
+    "date": [
+      "2025/07/11"
+    ],
+    "doi": [
+      "10.1103/wj7x-kwdg"
+    ],
+    "source": "https://arxiv.org/abs/2507.08939v3"
+  },
+  "2604.08663": {
+    "arxiv_id": [
+      "2604.08663"
+    ],
+    "title": [
+      "Every Little Thing Heat Does Is Magic"
+    ],
+    "author": [
+      "Macêdo, Rafael A.",
+      "Junior, A. de Oliveira",
+      "Comar, Naim E.",
+      "Keller, Luna Lima",
+      "Brask, Jonatan Bohr",
+      "Céleri, Lucas C.",
+      "Chaves, Rafael"
+    ],
+    "date": [
+      "2026/04/09"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2604.08663"
+  },
+  "2605.15150": {
+    "arxiv_id": [
+      "2605.15150"
+    ],
+    "title": [
+      "Extensive long-range magic in non-Abelian topological orders"
+    ],
+    "author": [
+      "Zhang, Yuzhen",
+      "Kim, Isaac H.",
+      "Bao, Yimu",
+      "Vijay, Sagar"
+    ],
+    "date": [
+      "2026/05/14"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2605.15150"
+  },
+  "2606.20472": {
+    "arxiv_id": [
+      "2606.20472"
+    ],
+    "title": [
+      "Many-body chirality of topological stabilizer states"
+    ],
+    "author": [
+      "Ellison, Tyler D.",
+      "Lee, Dongjin",
+      "Li, Zhi",
+      "Moharramipour, Amin",
+      "Panahi, Yasamin",
+      "Yoshida, Beni"
+    ],
+    "date": [
+      "2026/06/18"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2606.20472"
+  },
+  "2607.26154": {
+    "arxiv_id": [
+      "2607.26154"
+    ],
+    "title": [
+      "Graph Theoretic Approach to Quantum Nonstabilizerness"
+    ],
+    "author": [
+      "Liu, Yingjian",
+      "Gasull, Albert",
+      "Hu, Mengyao",
+      "Zhang, Ruiyun",
+      "Baccari, Flavio",
+      "Tura, Jordi"
+    ],
+    "date": [
+      "2026/07/28"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2607.26154"
+  },
+  "2608.25929": {
+    "arxiv_id": [
+      "2608.25929"
+    ],
+    "title": [
+      "Magic of Kitaev spin liquids"
+    ],
+    "author": [
+      "Lamma, Eleonora",
+      "Bauer, Tim",
+      "Dalmonte, Marcello",
+      "Collura, Mario"
+    ],
+    "date": [
+      "2026/08/26"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2608.25929"
+  },
+  "2609.09019": {
+    "arxiv_id": [
+      "2609.09019"
+    ],
+    "title": [
+      "Modular commutator as a robust topological invariant and approximate Markovianity"
+    ],
+    "author": [
+      "Yang, Tai Hsuan"
+    ],
+    "date": [
+      "2026/09/08"
+    ],
+    "doi": [],
+    "source": "https://arxiv.org/abs/2609.09019"
+  }
+}

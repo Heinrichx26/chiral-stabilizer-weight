@@ -1,0 +1,24 @@
+{
+  "title": "Supplemental data and code for Chiral Phases Exponentially Suppress the Low-Energy Weight of Stabilizer States",
+  "upload_type": "dataset",
+  "description": "Code and data for the Letter. Includes the Gaussian bound on the low-energy weight of stabilizer states with its optimal coefficient, binomial large-deviation rates, opposite Hall sectors, matched Chern and trivial bands, variational repulsion bounds, honeycomb energies, published 22-ion bond sums, Hubbard thermal covariances, editable vector figures and reproduction code.",
+  "creators": [
+    {
+      "name": "Lu, Yanhong",
+      "affiliation": "Independent Researcher, Chengdu, Sichuan 610000, China"
+    }
+  ],
+  "keywords": [
+    "stabilizer states",
+    "chiral phases",
+    "quantum phase estimation",
+    "Hall conductance",
+    "chiral central charge",
+    "Chern insulator",
+    "Kitaev honeycomb model",
+    "T-gate count"
+  ],
+  "license": "cc-by-4.0",
+  "version": "1.0.0",
+  "language": "eng"
+}

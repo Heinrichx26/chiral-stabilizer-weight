@@ -1,0 +1,7 @@
+{
+  "mode": "full",
+  "passed": true,
+  "sectors": 128,
+  "max_spectral_residual": 7.993605777301127e-15,
+  "max_norm_ratio": 0.9538559182767652
+}

@@ -1,0 +1,66 @@
+{
+  "mode": "smoke",
+  "passed": true,
+  "records": [
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": 0,
+      "mesh": 5,
+      "dimension": 70,
+      "chern": -1.0000000000000002,
+      "minimum_link": 0.7836680880809175,
+      "maximum_flux": 0.48956198080054075,
+      "sampled_gap": 1.9999999999999787,
+      "max_residual": 4.975840935549113e-11,
+      "elapsed_s": 0.0470000000204891
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": 2,
+      "mesh": 5,
+      "dimension": 70,
+      "chern": -1.0,
+      "minimum_link": 0.7184286440456877,
+      "maximum_flux": 0.7892779309453373,
+      "sampled_gap": 0.6858461655543939,
+      "max_residual": 2.775114043397148e-09,
+      "elapsed_s": 0.0470000000204891
+    },
+    {
+      "shape": [
+        2,
+        2
+      ],
+      "coupling": 4,
+      "mesh": 5,
+      "dimension": 70,
+      "chern": 0.0,
+      "minimum_link": 0.8611081934456285,
+      "maximum_flux": 0.2905942562224877,
+      "sampled_gap": 0.19357614817688074,
+      "max_residual": 1.204112795437047e-08,
+      "elapsed_s": 0.0470000000204891
+    },
+    {
+      "shape": [
+        3,
+        3
+      ],
+      "coupling": 2,
+      "mesh": 3,
+      "dimension": 48620,
+      "chern": -1.0000000000000002,
+      "minimum_link": 0.4085542548203997,
+      "maximum_flux": 1.231199408565537,
+      "sampled_gap": 0.600631882119016,
+      "max_residual": 3.040439738755148e-08,
+      "elapsed_s": 3.0310000000172295
+    }
+  ]
+}

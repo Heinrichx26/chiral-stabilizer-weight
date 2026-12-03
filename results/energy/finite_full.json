@@ -1,0 +1,237 @@
+{
+  "coefficient_denominator": 1048576,
+  "interval_decimal_unit": 1e-09,
+  "rows": [
+    {
+      "width": 1.4,
+      "chebyshev_range": 12,
+      "construction_grid": 384,
+      "evaluation_grid": 288,
+      "gap_lower": 0.946030237,
+      "upper_bound_all_positive_energies": 1.051202545,
+      "squared_dispersion_uniform_residual": "7048228599996437/67108864000000000",
+      "gap_mesh": 0.9756542632037895,
+      "velocity_mesh": 4.12348620848157,
+      "velocity_certified_lower": 1.262603759,
+      "velocity_certified_upper": 18.706274032592773,
+      "exact_inversion_y_numerators": [
+        -1034396,
+        1050960,
+        1050960,
+        1048748
+      ],
+      "degree_certified_interval": [
+        0.606663061,
+        1.394307091
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -1.0,
+      "max_offsite_weight": 0.12514591217041016,
+      "stabilizer_energy_per_cell_exact": -0.4466724395751953,
+      "excess_certified_interval": [
+        0.053303649,
+        0.0533101
+      ],
+      "excess_mesh": 0.053304633551393255,
+      "smooth_operator_difference_mesh": 0.035241801577963375
+    },
+    {
+      "width": 1.0,
+      "chebyshev_range": 16,
+      "construction_grid": 384,
+      "evaluation_grid": 288,
+      "gap_lower": 0.933564514,
+      "upper_bound_all_positive_energies": 1.062288707,
+      "squared_dispersion_uniform_residual": "275859944762370677/2147483648000000000",
+      "gap_mesh": 0.970698567989444,
+      "velocity_mesh": 5.59981721257459,
+      "velocity_certified_lower": 1.949941635,
+      "velocity_certified_upper": 25.45240020751953,
+      "exact_inversion_y_numerators": [
+        -1047335,
+        1053053,
+        1053053,
+        1048641
+      ],
+      "degree_certified_interval": [
+        0.498119845,
+        1.498587667
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -1.0,
+      "max_offsite_weight": 0.06277942657470703,
+      "stabilizer_energy_per_cell_exact": -0.4727921485900879,
+      "excess_certified_interval": [
+        0.027187037,
+        0.027192694
+      ],
+      "excess_mesh": 0.027188080142420745,
+      "smooth_operator_difference_mesh": 0.046194391784766406
+    },
+    {
+      "width": 0.75,
+      "chebyshev_range": 20,
+      "construction_grid": 384,
+      "evaluation_grid": 288,
+      "gap_lower": 0.91251982,
+      "upper_bound_all_positive_energies": 1.080420093,
+      "squared_dispersion_uniform_residual": "11227821383200971/67108864000000000",
+      "gap_mesh": 0.9550247466065958,
+      "velocity_mesh": 7.182115315576016,
+      "velocity_certified_lower": 2.97469902,
+      "velocity_certified_upper": 32.491851806640625,
+      "exact_inversion_y_numerators": [
+        -1069576,
+        1052404,
+        1052404,
+        1048560
+      ],
+      "degree_certified_interval": [
+        0.303344236,
+        1.695594326
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -1.0000000000000002,
+      "max_offsite_weight": 0.035941123962402344,
+      "stabilizer_energy_per_cell_exact": -0.4846954345703125,
+      "excess_certified_interval": [
+        0.015284193,
+        0.015290508
+      ],
+      "excess_mesh": 0.015285680593022377,
+      "smooth_operator_difference_mesh": 0.06301477769398131
+    },
+    {
+      "width": 0.5,
+      "chebyshev_range": 28,
+      "construction_grid": 384,
+      "evaluation_grid": 288,
+      "gap_lower": 0.900097975,
+      "upper_bound_all_positive_energies": 1.090790372,
+      "squared_dispersion_uniform_residual": "407643149313614749/2147483648000000000",
+      "gap_mesh": 0.9469252105234185,
+      "velocity_mesh": 10.69451736443284,
+      "velocity_certified_lower": 4.814388275,
+      "velocity_certified_upper": 46.97958564758301,
+      "exact_inversion_y_numerators": [
+        -1085609,
+        1049395,
+        1049395,
+        1048543
+      ],
+      "degree_certified_interval": [
+        0.179285457,
+        1.8207811
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -0.9999999999999999,
+      "max_offsite_weight": 0.015974044799804688,
+      "stabilizer_energy_per_cell_exact": -0.4931979179382324,
+      "excess_certified_interval": [
+        0.006790289,
+        0.006794056
+      ],
+      "excess_mesh": 0.006791290872337263,
+      "smooth_operator_difference_mesh": 0.06911724171749611
+    },
+    {
+      "width": 0.38,
+      "chebyshev_range": 36,
+      "construction_grid": 384,
+      "evaluation_grid": 288,
+      "gap_lower": 0.898657878,
+      "upper_bound_all_positive_energies": 1.091977115,
+      "squared_dispersion_uniform_residual": "413205957553559259/2147483648000000000",
+      "gap_mesh": 0.9477852705213741,
+      "velocity_mesh": 14.028313183840854,
+      "velocity_certified_lower": 6.339408874,
+      "velocity_certified_upper": 60.91062545776367,
+      "exact_inversion_y_numerators": [
+        -1086395,
+        1048389,
+        1048389,
+        1048661
+      ],
+      "degree_certified_interval": [
+        0.163782748,
+        1.831822905
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -1.0000000000000002,
+      "max_offsite_weight": 0.009225845336914062,
+      "stabilizer_energy_per_cell_exact": -0.49607133865356445,
+      "excess_certified_interval": [
+        0.003921494,
+        0.003923826
+      ],
+      "excess_mesh": 0.003922122852213605,
+      "smooth_operator_difference_mesh": 0.06734766719079417
+    },
+    {
+      "width": 0.24,
+      "chebyshev_range": 62,
+      "construction_grid": 768,
+      "evaluation_grid": 512,
+      "gap_lower": 0.900630342,
+      "upper_bound_all_positive_energies": 1.090350855,
+      "squared_dispersion_uniform_residual": "405584468910677443/2147483648000000000",
+      "gap_mesh": 0.9521447818897272,
+      "velocity_mesh": 22.259770286058004,
+      "velocity_certified_lower": 9.623552322,
+      "velocity_certified_upper": 100.48009490966797,
+      "exact_inversion_y_numerators": [
+        -1076483,
+        1049609,
+        1049609,
+        1048517
+      ],
+      "degree_certified_interval": [
+        0.182178965,
+        1.818647022
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -1.0,
+      "max_offsite_weight": 0.0036792755126953125,
+      "stabilizer_energy_per_cell_exact": -0.49843263626098633,
+      "excess_certified_interval": [
+        0.001564894,
+        0.001565651
+      ],
+      "excess_mesh": 0.001565094965674363,
+      "smooth_operator_difference_mesh": 0.06564013860601992
+    },
+    {
+      "width": 0.12,
+      "chebyshev_range": 126,
+      "construction_grid": 768,
+      "evaluation_grid": 512,
+      "gap_lower": 0.886021317,
+      "upper_bound_all_positive_energies": 1.102255064,
+      "squared_dispersion_uniform_residual": "23081822703842099/107374182400000000",
+      "gap_mesh": 0.9539826730267514,
+      "velocity_mesh": 44.64923611002161,
+      "velocity_certified_lower": 18.923091888,
+      "velocity_certified_upper": 202.22027015686035,
+      "exact_inversion_y_numerators": [
+        -1071998,
+        1049030,
+        1049030,
+        1048634
+      ],
+      "degree_certified_interval": [
+        0.017584052,
+        1.982188424
+      ],
+      "lower_band_chern_certified": -1,
+      "chern_mesh": -0.9999999999999997,
+      "max_offsite_weight": 0.0009202957153320312,
+      "stabilizer_energy_per_cell_exact": -0.49960803985595703,
+      "excess_certified_interval": [
+        0.000391203,
+        0.000391394
+      ],
+      "excess_mesh": 0.0003912606465455437,
+      "smooth_operator_difference_mesh": 0.053266006449426216
+    }
+  ]
+}

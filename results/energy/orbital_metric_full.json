@@ -1,0 +1,31 @@
+{
+  "passed": true,
+  "mode": "full",
+  "mesh": 256,
+  "models": [
+    {
+      "example": "square",
+      "branch": "occupation",
+      "degree": 0.9999999999999999,
+      "matching": 0.6241229656190908,
+      "orbital_floor": 0.4490434506789205,
+      "metric_floor": 0.059900198733142375
+    },
+    {
+      "example": "displaced",
+      "branch": "translated",
+      "degree": 1.0,
+      "matching": 0.6660744840963759,
+      "orbital_floor": 0.09147721277033269,
+      "metric_floor": 0.01555699999942017
+    },
+    {
+      "example": "chain",
+      "branch": "internal chain",
+      "degree": 0.9999999999999999,
+      "matching": 0.8559578627966977,
+      "orbital_floor": 0.16936508500061337,
+      "metric_floor": 0.00745974403312804
+    }
+  ]
+}
